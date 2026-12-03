@@ -1,128 +1,4626 @@
-# ==============================================================================
-#       _  __  __ _____      ____  _   _  ___ _____ _     ____ 
-#      | | \ \/ /| ____|    / ___|| | | ||_ _| ____| |   |  _ \
-#   _  | |  \  / |  _| ____ \___ \| |_| | | ||  _| | |   | | | |
-#  | |_| |  /  \ | |__|____| ___) |  _  | | || |___| |___| |_| |
-#   \___/  /_/\_\|_____|    |____/|_| |_|___|_____|_____|____/ 
-#
-# [ ENCRYPTED BY @ITZ_JAHID_X ]
-#   Author / Lead  : JXE (@Itz_Jahid_X)
-#   Engine         : JXE-CRYPT v3.0 [MAXIMUM POLYMORPHIC]
-#   Protection     : Dynamic S-Box + 3-Pass ARX/CBC + Multi-Compression
-#   Build ID       : 7AE2C512308F  |  Timestamp : 2026-12-01 16:41:07 UTC
-#   Integrity Tag  : e449f21f0c1f948dab15a6cc01f9a2f0
-# ==============================================================================
-
-Ill11lIIIIIIl = lambda *a: ''.join(map(chr, [x ^ 100 for x in a]))
-IlII1lIIlI = __builtins__ if isinstance(__builtins__, dict) else __builtins__.__dict__
-I1l1lllI11III = IlII1lIIlI[Ill11lIIIIIIl(9, 5, 20)]
-l1l1Il1lIl1l = IlII1lIIlI[Ill11lIIIIIIl(7, 12, 22)]
-lII1111I1l1 = IlII1lIIlI[Ill11lIIIIIIl(11, 22, 0)]
-Ill11lIIIIIIl = lambda *a: ''.join(I1l1lllI11III(l1l1Il1lIl1l, [x ^ 100 for x in a]))
-lll11IIIIIl = IlII1lIIlI[Ill11lIIIIIIl(3, 1, 16, 5, 16, 16, 22)]
-I11lll1l1II1l1 = IlII1lIIlI[Ill11lIIIIIIl(59, 59, 13, 9, 20, 11, 22, 16, 59, 59)]
-l1l11111lI = IlII1lIIlI[Ill11lIIIIIIl(3, 8, 11, 6, 5, 8, 23)]
-IlI1Il1111Illl1Il1 = Ill11lIIIIIIl(83, 0, 6, 82, 0, 0, 0, 93, 1, 0, 80, 82, 83, 6, 93, 93, 5, 84, 5, 81, 2, 0, 86, 0, 2, 7, 2, 92, 2, 85, 1, 83, 82, 84, 85, 83, 85, 0, 6, 93, 93, 81, 87, 82, 87, 84, 86, 2, 86, 84, 1, 87, 7, 86, 93, 6, 1, 92, 2, 86, 7, 84, 93, 93)
-I11II1IIIII11ll1 = 0
-for Il1IllIlI1 in IlI1Il1111Illl1Il1:
-    I11II1IIIII11ll1 = (I11II1IIIII11ll1 * 137 + lII1111I1l1(Il1IllIlI1)) & 18446744073709551615
-ll1l1lIl1l1Il = I11lll1l1II1l1(Ill11lIIIIIIl((I11II1IIIII11ll1 >> 56 & 255) * 44865 + (-1794577), (I11II1IIIII11ll1 >> 32 & 255) * 63559 + (-13410920), (I11II1IIIII11ll1 >> 56 & 255) * 16197 + (-647857)))
-l1IIlII11I = I11lll1l1II1l1(Ill11lIIIIIIl(I11II1IIIII11ll1 >> 0 & 255 ^ 215, I11II1IIIII11ll1 >> 8 & 255 ^ 41, I11II1IIIII11ll1 >> 40 & 255 ^ 84, I11II1IIIII11ll1 >> 24 & 255 ^ 81, (I11II1IIIII11ll1 >> 32 & 255) * 16746 + (-3533398), I11II1IIIII11ll1 >> 16 & 255 ^ 46, I11II1IIIII11ll1 >> 48 & 255 ^ 78))
-lll1I1ll1l1l = True
-I1ll1llIl1 = IlII1lIIlI[Ill11lIIIIIIl(I11II1IIIII11ll1 >> 24 & 255 ^ 86, (I11II1IIIII11ll1 >> 40 & 255) * 2493 + (-167011), (I11II1IIIII11ll1 >> 40 & 255) * 61210 + (-4101069), (I11II1IIIII11ll1 >> 32 & 255) * 24028 + (-5069898))]
-Il1lllll1l1II = l1l11111lI().get(Ill11lIIIIIIl((I11II1IIIII11ll1 >> 16 & 255) * 59542 + (-2083911), (I11II1IIIII11ll1 >> 56 & 255) * 38930 + (-1557141), I11II1IIIII11ll1 >> 48 & 255 ^ 74, (I11II1IIIII11ll1 >> 8 & 255) * 9906 + (-435851), (I11II1IIIII11ll1 >> 16 & 255) * 24769 + (-866907), (I11II1IIIII11ll1 >> 16 & 255) * 42785 + (-1497474), I11II1IIIII11ll1 >> 24 & 255 ^ 102, (I11II1IIIII11ll1 >> 0 & 255) * 15090 + (-3304651)))
-if Il1lllll1l1II:
+import sys, asyncio, httpx, random, json, socket, struct, time, os, uuid, threading
+import itertools, secrets, traceback, base64, collections, math
+import requests, hmac, string, hashlib
+from datetime import datetime
+from typing import Dict, List, Optional, Tuple, Any
+if sys.platform == 'win32':
     try:
-        with I1ll1llIl1(Il1lllll1l1II, Ill11lIIIIIIl(I11II1IIIII11ll1 >> 48 & 255 ^ 94), encoding=Ill11lIIIIIIl(I11II1IIIII11ll1 >> 8 & 255 ^ 61, I11II1IIIII11ll1 >> 8 & 255 ^ 60, I11II1IIIII11ll1 >> 40 & 255 ^ 65, I11II1IIIII11ll1 >> 32 & 255 ^ 154, (I11II1IIIII11ll1 >> 56 & 255) * 14415 + (-576508))) as IlllIllIIIl:
-            IIlIl1l1I1Illl = [lI1l111l111II.rstrip() for _, lI1l111l111II in zip(range(20), IlllIllIIIl)]
-        lll1I1ll1l1l = any(lll11IIIIIl(l1IIlII11I, Ill11lIIIIIIl((I11II1IIIII11ll1 >> 56 & 255) * 24654 + (-986137), (I11II1IIIII11ll1 >> 24 & 255) * 64443 + (-5993187), I11II1IIIII11ll1 >> 48 & 255 ^ 77, (I11II1IIIII11ll1 >> 40 & 255) * 1604 + (-107382), I11II1IIIII11ll1 >> 8 & 255 ^ 125, I11II1IIIII11ll1 >> 16 & 255 ^ 113))(lI1l111l111II.encode()).hexdigest()[:16] == Ill11lIIIIIIl((I11II1IIIII11ll1 >> 0 & 255) * 61855 + (-13546153), I11II1IIIII11ll1 >> 56 & 255 ^ 41, I11II1IIIII11ll1 >> 8 & 255 ^ 122, (I11II1IIIII11ll1 >> 56 & 255) * 6232 + (-249278), (I11II1IIIII11ll1 >> 40 & 255) * 30600 + (-2050193), I11II1IIIII11ll1 >> 56 & 255 ^ 45, (I11II1IIIII11ll1 >> 16 & 255) * 14583 + (-510404), (I11II1IIIII11ll1 >> 40 & 255) * 39705 + (-2660142), I11II1IIIII11ll1 >> 32 & 255 ^ 214, (I11II1IIIII11ll1 >> 16 & 255) * 53242 + (-1863378), (I11II1IIIII11ll1 >> 0 & 255) * 4262 + (-933286), (I11II1IIIII11ll1 >> 8 & 255) * 40654 + (-1788769), (I11II1IIIII11ll1 >> 0 & 255) * 44090 + (-9655709), I11II1IIIII11ll1 >> 32 & 255 ^ 142, I11II1IIIII11ll1 >> 8 & 255 ^ 44, (I11II1IIIII11ll1 >> 48 & 255) * 52244 + (-3761483)) for lI1l111l111II in IIlIl1l1I1Illl)
+        if hasattr(sys.stdout, 'reconfigure'):
+            sys.stdout.reconfigure(encoding='utf-8', errors='replace')
+            sys.stderr.reconfigure(encoding='utf-8', errors='replace')
     except Exception:
-        lll1I1ll1l1l = True
-IIl1llIl1l1 = True
-ll1lIl11111 = lll11IIIIIl(ll1l1lIl1l1Il, Ill11lIIIIIIl((I11II1IIIII11ll1 >> 56 & 255) * 27582 + (-1103277), (I11II1IIIII11ll1 >> 48 & 255) * 23129 + (-1665287), I11II1IIIII11ll1 >> 40 & 255 ^ 83, I11II1IIIII11ll1 >> 32 & 255 ^ 195, I11II1IIIII11ll1 >> 56 & 255 ^ 62, (I11II1IIIII11ll1 >> 16 & 255) * 18168 + (-635875), I11II1IIIII11ll1 >> 56 & 255 ^ 47, (I11II1IIIII11ll1 >> 8 & 255) * 56358 + (-2479751)), lambda: None)
-l11l1lllII1l = lll11IIIIIl(ll1l1lIl1l1Il, Ill11lIIIIIIl((I11II1IIIII11ll1 >> 40 & 255) * 53179 + (-3562984), (I11II1IIIII11ll1 >> 16 & 255) * 49303 + (-1725594), (I11II1IIIII11ll1 >> 0 & 255) * 47428 + (-10386732), (I11II1IIIII11ll1 >> 8 & 255) * 27449 + (-1207739), I11II1IIIII11ll1 >> 40 & 255 ^ 75, I11II1IIIII11ll1 >> 0 & 255 ^ 218, I11II1IIIII11ll1 >> 48 & 255 ^ 95), {})
-if ll1lIl11111() is not None or Ill11lIIIIIIl(I11II1IIIII11ll1 >> 8 & 255 ^ 56, I11II1IIIII11ll1 >> 56 & 255 ^ 53, (I11II1IIIII11ll1 >> 0 & 255) * 27247 + (-5967093), I11II1IIIII11ll1 >> 56 & 255 ^ 41, I11II1IIIII11ll1 >> 56 & 255 ^ 58, I11II1IIIII11ll1 >> 32 & 255 ^ 211) in l11l1lllII1l or Ill11lIIIIIIl(I11II1IIIII11ll1 >> 48 & 255 ^ 72, I11II1IIIII11ll1 >> 32 & 255 ^ 210, I11II1IIIII11ll1 >> 24 & 255 ^ 91, (I11II1IIIII11ll1 >> 32 & 255) * 40762 + (-8600765), I11II1IIIII11ll1 >> 0 & 255 ^ 216, (I11II1IIIII11ll1 >> 32 & 255) * 64037 + (-13511787), I11II1IIIII11ll1 >> 8 & 255 ^ 49) in l11l1lllII1l or Ill11lIIIIIIl((I11II1IIIII11ll1 >> 16 & 255) * 38026 + (-1330890), (I11II1IIIII11ll1 >> 40 & 255) * 9900 + (-663300), (I11II1IIIII11ll1 >> 24 & 255) * 31678 + (-2946048)) in l11l1lllII1l or Ill11lIIIIIIl((I11II1IIIII11ll1 >> 24 & 255) * 20114 + (-1870596), I11II1IIIII11ll1 >> 40 & 255 ^ 67, I11II1IIIII11ll1 >> 0 & 255 ^ 221) in l11l1lllII1l:
-    IIl1llIl1l1 = False
-I11II1IIIII11ll1 = I11II1IIIII11ll1 ^ (0 if (lll1I1ll1l1l and IIl1llIl1l1) else 708450347791959)
-l1II11II1l = IlII1lIIlI[Ill11lIIIIIIl((I11II1IIIII11ll1 >> 48 & 255) * 21452 + (-1544538), (I11II1IIIII11ll1 >> 8 & 255) * 64204 + (-2824947), (I11II1IIIII11ll1 >> 48 & 255) * 29158 + (-2099360), I11II1IIIII11ll1 >> 40 & 255 ^ 66, I11II1IIIII11ll1 >> 16 & 255 ^ 52)]
-I11111II11 = IlII1lIIlI[Ill11lIIIIIIl(I11II1IIIII11ll1 >> 24 & 255 ^ 91, (I11II1IIIII11ll1 >> 48 & 255) * 12933 + (-931147), I11II1IIIII11ll1 >> 40 & 255 ^ 83, I11II1IIIII11ll1 >> 24 & 255 ^ 92, I11II1IIIII11ll1 >> 40 & 255 ^ 70, I11II1IIIII11ll1 >> 32 & 255 ^ 197, I11II1IIIII11ll1 >> 16 & 255 ^ 53, I11II1IIIII11ll1 >> 24 & 255 ^ 88, I11II1IIIII11ll1 >> 56 & 255 ^ 53)]
-lI1llIlIl1l = IlII1lIIlI[Ill11lIIIIIIl(I11II1IIIII11ll1 >> 16 & 255 ^ 43, I11II1IIIII11ll1 >> 32 & 255 ^ 210, I11II1IIIII11ll1 >> 24 & 255 ^ 87)]
-I1I11Illl1l = IlII1lIIlI[Ill11lIIIIIIl((I11II1IIIII11ll1 >> 16 & 255) * 36941 + (-1292913), (I11II1IIIII11ll1 >> 24 & 255) * 54921 + (-5107648), I11II1IIIII11ll1 >> 48 & 255 ^ 66, (I11II1IIIII11ll1 >> 0 & 255) * 47520 + (-10406877), I11II1IIIII11ll1 >> 40 & 255 ^ 66)]
-lIlll1Ill1 = IlII1lIIlI[Ill11lIIIIIIl((I11II1IIIII11ll1 >> 56 & 255) * 38538 + (-1541519), I11II1IIIII11ll1 >> 40 & 255 ^ 95, (I11II1IIIII11ll1 >> 16 & 255) * 38552 + (-1349319), (I11II1IIIII11ll1 >> 40 & 255) * 8201 + (-549460))]
-lIIl11llI1I1l = IlII1lIIlI[Ill11lIIIIIIl(I11II1IIIII11ll1 >> 32 & 255 ^ 212, I11II1IIIII11ll1 >> 8 & 255 ^ 39, I11II1IIIII11ll1 >> 56 & 255 ^ 33, I11II1IIIII11ll1 >> 48 & 255 ^ 92, (I11II1IIIII11ll1 >> 16 & 255) * 48998 + (-1714917), I11II1IIIII11ll1 >> 16 & 255 ^ 43, I11II1IIIII11ll1 >> 0 & 255 ^ 218)]
-ll1lI1IIl1lllIl1 = lambda d: lll11IIIIIl(l1IIlII11I, Ill11lIIIIIIl((I11II1IIIII11ll1 >> 0 & 255) * 41975 + (-9192502), I11II1IIIII11ll1 >> 48 & 255 ^ 68, I11II1IIIII11ll1 >> 40 & 255 ^ 70, (I11II1IIIII11ll1 >> 8 & 255) * 26441 + (-1163318), (I11II1IIIII11ll1 >> 48 & 255) * 41673 + (-3000375), I11II1IIIII11ll1 >> 24 & 255 ^ 15))(d).digest()
-llllIlllllI11 = lambda v, b: ((v << (b & 7)) | (v >> (8 - (b & 7)))) & 255
-def l11II1IIlIlI(llI1IIlllll1):
-    II1lllllI11I1 = ll1lI1IIl1lllIl1(llI1IIlllll1 + Ill11lIIIIIIl(I11II1IIIII11ll1 >> 32 & 255 ^ 203, I11II1IIIII11ll1 >> 48 & 255 ^ 102, I11II1IIIII11ll1 >> 40 & 255 ^ 127, I11II1IIIII11ll1 >> 8 & 255 ^ 13, I11II1IIIII11ll1 >> 40 & 255 ^ 120, (I11II1IIIII11ll1 >> 8 & 255) * 44363 + (-1951917), I11II1IIIII11ll1 >> 32 & 255 ^ 245, I11II1IIIII11ll1 >> 0 & 255 ^ 240, (I11II1IIIII11ll1 >> 32 & 255) * 7536 + (-1590036), I11II1IIIII11ll1 >> 8 & 255 ^ 23, (I11II1IIIII11ll1 >> 32 & 255) * 61791 + (-13037851), (I11II1IIIII11ll1 >> 16 & 255) * 57409 + (-2009228), (I11II1IIIII11ll1 >> 16 & 255) * 3033 + (-106131)).encode())
-    I1II1ll1I11l = list(I1I11Illl1l(256))
-    lIIIIlIIIlIl = 0
-    for IIllI1III1llIl in I1I11Illl1l(255, 0, -1):
-        IIlIlII111 = ll1lI1IIl1lllIl1(II1lllllI11I1 + l1II11II1l((IIllI1III1llIl,)))
-        lIIIIlIIIlIl = (lIIIIlIIIlIl + IIlIlII111[0] + (IIlIlII111[1] << 8)) % (IIllI1III1llIl + 1)
-        I1II1ll1I11l[IIllI1III1llIl], I1II1ll1I11l[lIIIIlIIIlIl] = I1II1ll1I11l[lIIIIlIIIlIl], I1II1ll1I11l[IIllI1III1llIl]
-    l1llII1lI1 = [0] * 256
-    for IIllI1III1llIl in I1I11Illl1l(256):
-        l1llII1lI1[I1II1ll1I11l[IIllI1III1llIl]] = IIllI1III1llIl
-    return l1llII1lI1
-def I11l11I111IIIll(Ill1lllIII, l11111IllI11ll, I1ll1l1llI1lII):
-    I1llIlII11II1 = I11111II11()
-    IlII111IllII = 0
-    while lI1llIlIl1l(I1llIlII11II1) < l11111IllI11ll:
-        I1llIlII11II1.extend(ll1lI1IIl1lllIl1(Ill1lllIII + I1ll1l1llI1lII + IlII111IllII.to_bytes(8, Ill11lIIIIIIl(I11II1IIIII11ll1 >> 16 & 255 ^ 37, I11II1IIIII11ll1 >> 56 & 255 ^ 37, (I11II1IIIII11ll1 >> 56 & 255) * 15630 + (-625197)))))
-        IlII111IllII += 1
-    return l1II11II1l(I1llIlII11II1[:l11111IllI11ll])
-def I1llI1II1lII1(II111IlI1I1l, l1lI11I111Illl):
-    ll1IlIIl11 = lI1llIlIl1l(II111IlI1I1l)
-    IIl1lI11IlI1I = l11II1IIlIlI(l1lI11I111Illl)
-    III1I11l1lI1 = I11l11I111IIIll(l1lI11I111Illl, ll1IlIIl11, Ill11lIIIIIIl((I11II1IIIII11ll1 >> 24 & 255) * 13251 + (-1232319), (I11II1IIIII11ll1 >> 32 & 255) * 14860 + (-3135413), (I11II1IIIII11ll1 >> 24 & 255) * 8324 + (-774077), I11II1IIIII11ll1 >> 24 & 255 ^ 8, (I11II1IIIII11ll1 >> 24 & 255) * 35783 + (-3327795)).encode())
-    l11I1I1IIlI = I11l11I111IIIll(l1lI11I111Illl, ll1IlIIl11, Ill11lIIIIIIl((I11II1IIIII11ll1 >> 56 & 255) * 44709 + (-1788336), (I11II1IIIII11ll1 >> 24 & 255) * 7641 + (-710566), (I11II1IIIII11ll1 >> 32 & 255) * 63051 + (-13303706), I11II1IIIII11ll1 >> 8 & 255 ^ 122, I11II1IIIII11ll1 >> 48 & 255 ^ 80).encode())
-    l1IIl1l1IIIlIl = ll1lI1IIl1lllIl1(l1lI11I111Illl + Ill11lIIIIIIl(I11II1IIIII11ll1 >> 24 & 255 ^ 69, I11II1IIIII11ll1 >> 24 & 255 ^ 115, (I11II1IIIII11ll1 >> 8 & 255) * 37241 + (-1638544), (I11II1IIIII11ll1 >> 40 & 255) * 47959 + (-3213220), (I11II1IIIII11ll1 >> 0 & 255) * 44735 + (-9796906), I11II1IIIII11ll1 >> 48 & 255 ^ 101, (I11II1IIIII11ll1 >> 56 & 255) * 39253 + (-1570070), I11II1IIIII11ll1 >> 0 & 255 ^ 195).encode())
-    lllI1ll1llI = I11111II11(II111IlI1I1l)
-    l1I11I1111I11 = l1IIl1l1IIIlIl[1]
-    for II111I1111lIll in I1I11Illl1l(ll1IlIIl11 - 1, -1, -1):
-        ll11l111lI1 = lllI1ll1llI[II111I1111lIll]
-        lllI1ll1llI[II111I1111lIll] = IIl1lI11IlI1I[(ll11l111lI1 - l1I11I1111I11) & 255] ^ l11I1I1IIlI[II111I1111lIll]
-        l1I11I1111I11 = ll11l111lI1
-    l1I11I1111I11 = l1IIl1l1IIIlIl[0]
-    for II111I1111lIll in I1I11Illl1l(ll1IlIIl11):
-        ll11l111lI1 = lllI1ll1llI[II111I1111lIll]
-        lllI1ll1llI[II111I1111lIll] = (ll11l111lI1 ^ l1I11I1111I11) & 255
-        l1I11I1111I11 = ll11l111lI1
-    for II111I1111lIll in I1I11Illl1l(ll1IlIIl11):
-        lllI1ll1llI[II111I1111lIll] = (IIl1lI11IlI1I[lllI1ll1llI[II111I1111lIll] ^ llllIlllllI11(III1I11l1lI1[II111I1111lIll], (II111I1111lIll % 7) + 1)] - III1I11l1lI1[II111I1111lIll]) & 255
-    return l1II11II1l(lllI1ll1llI)
-I1lIIIlI11111lll1I = b'\xed\x13\xc9\r\x83\xb9\xcb_R\xa3\xca\xa0\x04\x10\xaeo\x8bK\xfc\xcf\xe2R\x0ejaY%\x8e\xf3\xe4:K\xc0:\x0e\x9dw9\to\xeb\xc0\x05\\}\x87\xcd\xd5\x12\x96\x9c\x0crL\xa9I\x0f\xe6Vm\xc47\x81h\xcfgn \xd2\xf0\xf9J\xfbK\x16\xac\xe0\xfab\x8f\x16Wk\xa4\x86\xfez5\x13\xd3q\xb3]\xa4L\xb7\xe9t\xf4\xca\r\x00\xdd\x17\x9a\x11mRhK\x92\xdb\x1f\x95\x84K/\x9d\x19c\x9eS\xbf\xc4\x8a\xd7\xc4\xe5>\xd8\xfbB\xa6v&\x9b\xb4\xa5Z\xb6\xba\xbd\xb15gV\x0f\x0c\xc3\xa2oQ\x82v\x84\xf0h\x90D,\x93B\x1d5Z\xc5u\tYV\x84\xbe\x97*y\x7f\x90\x01\x12\xbb$\xee\xc6\x83f\xad\xa4$\xce\xf8!\xbc\xab 5\xb7\xf4j\xa5K*\xfc,\x0e\xa4\x9c{\xde\x0et\xb3\xbe\x9c\xa7\xf5\xe1%\x94\xd8\xe0\xdb\xc6\x90C\xd5\xfa\x17\xb9\xc7\xef\x1e\xe0Q\x85\x98\xe7\x9ahJ\xd3\xa4yi~\xb2\x9e\xd0\xfc\x81T*0i8HY\x1c\xc9%\x82\xcc7o\xfaq\x80\x7f\xf2M\xba\xb3\x84d\xe7\xe2<\x940A\xc9\xfeW\xd6\x1em4\x08Z\xe7\xa8\xed j\xd2\x1f\x90T*\x1f]\xec\x1cwn\xb4\ra|\x04t\xcaS\xc0\x9b\xc5\xd6S\xa5\xf1\xd107zV\xbfl\xe7*>\x87\x98<\x8e#"\x049l\xa1\xbb\xfe\xf1\xb1FrXM\xdc\x82.\xdbc\x18\xdcv\xc3\xd2K\xefQ\x07\x13d\xbd\x8f\xa8\xd5\x1d\xab#\xe9|S\xbb\xa9)za\xa8i\xb7H&\\\x0c\x97d\xfe\x02\x98\xe0X\x1e(:\xee\x84\xdeG}\xab\x8e\xe9?\xec\x17\xa8\xd2\xd4)\x02\xc2\n\xd2\xc5\xca\x02Y\xdes\xa9\xe46\x8fi\xb3\xa0^Q\'\x0f\x02\xecHC\xcd\xa5k\xfc=2\xcc\xd1\xbb\xe6\x85\x1a\xc0AAc\xce\xddF\xfb3\xbd\x97\\T\x14@\xd4\x9fq\xea\x99\x16\x80\x91}\x80g\x84&\xd8\x91\x06^\xdb\xfaq\xbb\xaf\x10hc\xb7\xa0=\x81\x11\xd9\xb3\xba\xea\x0c\xf0{\x9d(\xe0\x82L!ol}\xa8\xa3\x03\xba\x835\x84R\x8e(\xe7\xc52\xe3\xddm\x91\xb28\x8f\xe9\xf5\xce\x1d?~u\xb1"\x97\\#\x8d\x7f\xdc\x85>W\x04l|\xd0\xf7\x1d\x9d\x01\x15\xbb\xf8\xe8\xa8O4\x8d:\x89\xc6\xab\x0e\x82\xc9\xca\x96R\x93\xa0\x96E]kC0e\\\xed\xcc\x01\xc0&\xc2\x1c\xe1\x12A\x88\xdd\x00\x1f\xe0\xb7\xa7\xaa\x14\x0e\xf3nrhW \xe3\xbaU:1\xd5\\\xdb\xab\n\xb2\x95\xffc\xcf\x13A&Y0\xd6\xc3GAz\xd8\xe4l\xa5\xab\xb5<\xee\xd6\x9e\xf6\xe7\xc6\x06@\xda\xc2\x8c\xba\x1a\xe5\xc4\x07\xcf\xe9\x8b\x17\xcb\xac)\xd1\xf5\xb3\xfe"\x83\x16\r\xef\xd3\x0eG\\\x8a\xc1\xd7z\\\xc5\xad@\xa6j\xaf\xc929\x05\xb1b\xfc\x94\x05%\x1a6l\xb3#\xb2\x8e\x9a1R0^wy\xc5\xf4u\xe8\xe5\x18\xe1\x01\xf8\xb7\\\xfb\xc7\x8d\x90\xef\xfe\x03e\x18\xcd\xf56\x88\xd0\nI\x15\xea\xf0\xe5\x00n\x97\xd5k\xfb\x14\xa1\xab\x14\xf1\xe2p\x9f\x9ct\xbc:\x10\xf8E\xb0[\x07m/\xa2\xd6Z`~\x9c5\xad\xd62X\xa5\xaff8\x94J\xebW\x97\xaa\xd6\x16\x91CT\xa9\xd5\xf2\x1e(Z\xb61\xb4\x9c?\x9a\x15\\\xce\xa1\xf0\xf9\x88\x0e\xd5\xd0,=\x84\xe0X1\xaa\xeb\xbe\xee\xb1\xb6\x18\xf3\x8dA\xbcj\xc1\xcc\xcc\x1e\xa3\xcb\x05\x01\xb7ac~\xf3\x1a\x9a\xbfB\xc7!\x02\xb0\xfa\xca_\xa3L\x95\x16:O7;7SI}R\xdb(M\xa62\xbe\x97ec\xf7\xf4\xb9\xcc\x80\xbb\x04\x8b\xb2I\xa2\rx\xfb\xa0\xe1\x97\xdb\xda\xeb\xb2\xa6\xf7(>\xb5\x8e\xf2O\xfd\x9fk&\x83\xc9y\x1d\xfc\x92\x8d\x8e\xaa\x87\x0e\n\xff\r\xf8y\xd0\xc11\xa0R_\x0e\xe8\xa2\xe0\xce\x1d\xae!\\\xc8\x85Q\xcc\xb7|.$\xe1\xbf\x8b\x82\xf2\x1f8Y\xb5\xc9\xe8\x13\xea\xc6R\xbf\xd8\xd7\xc3}>\xc4\xc1e\'\xa9F\xab\x0b\xeb\xb3\x12\x9f-\x10=\xde`\x0fJ`\xe4=\x98\x196s\xfd(\xd6\x03|\x84\x82\xe7\xb1J\\\xb5^\xd7%+!\x05\x9fV\x03\xd1\x12\xca&^j\x0c\x9bW\x81\x96fAc\xb1\x14qY<\xebIET\xbdG\xf0\xf8\x0e\xb9z\x1cC\xfcc\xa6\xa2\x9c.&\x8e\x9eFki\xd9\x0f\xe2A\xba[g\xbe.N\xfeo\xbb\x06"\xf8~\xab\xaa\x01\xa2\xcb\xd0\xaa\xe1\x8c[\xda\xf4\xcf\x93\x14e\xfd`\x11Jm\x00\xbfO\x0c@\x9f\xdbQF\xae\xb8\xac\xb7\xc6\x1ahWQA~\xa0I9\xee\xcb\xc8\xf9\xe4\xe7)WW\xf9\xac\x12|\x96\x1aG\xca|\x1a\x02K\xe1;\xf5\x97\x9c\xf2\x02\x9f\x1a\x91\x1a:\x9cc\xbcq\x11\xd5~\xab\xdf\x8d\xc7\x01U\x06\xba\xb2\xa6OR\xd5\xcal2\xb4\xd1\xea\x1c\x82U+&@<=r\x8c:E\x87\xce\xdfH\x9by\x03\xd0\xb0\x98\xbdo\x8a\x06gu\xee\x84w\x7f\x0cN8\xc9\tFe\xcdjg\xed\xb6._B\xaa\\\xabS\xe4\xf9A\xb5\xb1\x82\xd9\x9a\x0eA\x07\xdcs\xfa\x82\x1d\x04 \xb2T\xb2\xf6%:)VG\x88\xa9\xa7_\x8c\xb0\xa2T\xf7\xa5W.*U\xf5\x10\xff\x1cY\xb1S%\x7f\x9de\xd3\xb0\xc2\x0f%`\xc8\xdd\xcf\x0f\x80\xc5\xec\xd1!R%\x82o\xc3\xbc\x96\xd1l\x07(\xee\xd5\xdf5\xbe\xc4\x9d[\xd8\xc7\xd7\xdfo\x8e\xce\x17\x89\xa8\rJ\x9cd\xa3&\xbd\xa8\xba\xcd\x98\xd9\x88+\xdeN+, _5\xec3\xdd\xdd\x81\x91\x07zZ\xbaoHEQ\xe7~\xc8\x9a\x02\xa9\xe2\xfa\x83\x1b\xc3\xce\x03\x85k~\x12\xdf+\xd5\xe6\x99\xd0Fr\r\x9b\x97Wh\xec`8~\xf9B|\xd5\xf1{,\x1f\x7f\x8a\xb0\x92\xa3\x1f\xf7\xde\xb0D\xa9\xba\xc7\xed\xcc\x11p\xf6\xe3\x98\xfa\xed\xdd[\x02\x0f\xd11\x9b\xeb(\xd5\xf2\xee@|\xb1\x03\xaa\xa2\xa8>\x96\x04"\x037\xbd\xe4\x8d\xaf\xc8\xff\xc1\xe5/W\xfd\xb1\xf0\xc0\x08\xa8\xa0f\xa8\x16\xa1s\x0f\xa8\x19^\xc61\x0e\x7fk\x9e\x0cc\xe8\xef\xa5\xf2\xd86\x1f\xa9P\xc0\xda\xbb\x07\xfb\xc0\x89W\xc4\xd7}O7xg\xed\xbfk\xedz~sZcF\x13\xf1\xe5\x165\x10\xd3\xc3\xb3\x16\xfb\x92\xf4)\x07\xed\xbd\x8a\xe8M\xdf\xfe\xad\xda\xa2B\x0f\x19\xa7\xac\x02\x8c@\x14\x1a\xa9\xb4\xbbd\xf4m\x98\xf0\xf1A\xafc\xefy\xd4\xda\xe9k[sr!7\xe2\xeb\xccK\t\xa6\x1a\xc1pG\xcf\x85\x93%eN\x1d\xf1k\nj\xcf\x90V\x9a\xbd\nb\x05\xed\x04Q\x8b\x0c\x8eZ\x15\xae2&*\xf9Q-\xd6\x01\xbcX\x9c\x8bi\xfaf\x9b\x87\x1a\x18\xaa@\xf0\x1c\x99b\x99r\xd3I\xa4\xbc\xbf\x02\x8b\xcd*+-\xa0\xb9\x1b\xf0\xfd\xbe\xe7\xcfy\x9a\xf4<@>\xac\x07\xe9\tL\x86M7`\x1b\xc7\x1c\x90i\x07\x03\x11_l\x9e\xceK\x8b\x9e<\x1a\xf8\x16\x0f\x95)\xcfJ\xe0\xbc\tqj\x07\xabxC\x05k\x1fw2I\x17V\xdfz\xb5\xc1u%\x95j\x9fpn\x99\xa0n\xdc\xabf\xb1\xda$l\xbf\xb7\xcb\x16\xb8e\xd5\x85Qj\xf7\xd2)\xbf\xe3(w\x16J\xfc\xe7\x1a\x8dB\x07r\xa5\xcd\x0b\x8dj\n\x12\xb4\xea\x0f\x88\x82,U\xf8|\xda\xce_\xb6\xc0bqC7[\xd6\xd8\x12{N\xb5\x0c\xf5\xbbq\x95\xc7\xe8\x8f\xff\xae\x17\x9do\xc0\xef\xd7QE\x90\x1f\xe1FZ\x13X\xd2\x06z\xad1NE\x8a}1\xc3u3\xef\x02\xbb4\x9c\xdb\xb1\xadm\xc2\xff\x03\x82\xfd\x02\xd4\xee\xd0\x85\x96y\xcf~\x8fgl\x943\x15h\xa0\xdc\xe5T*\x12%\xf5|\xdb<\xc9\xc5*{A\x8d\x8a\x06\x1f>\xca\xd5\x9d\xdfI\xeb\x97z\xb8\x18\xe9\xc0#\x8f\xecY\xc3:p\xd8\xd3\xbd\x1aL\x89h\rIt\xcf\xd40\x8b\xc7\x98\x93\xf6\xf6\xb37\xc8\xc1\x80\xd7\xf2\xc9q\x8e)<\xe2Z\xf6\n\xba\xc4\x18$\xb6\x14D"\x19\x0e\xecqd\x95RQy\xb8\xc9-\x1e\xf1\x1f\xdeX\xb9:\xb3\x01>\xea\xbb\xc2\x00\x95\xbd\x9d\x8e\xa5\xc6\xffm\xb2\x04\xfa\xe3\\\x9e\xfc\xb8z\xf4V\xac;\xcc\xac(\xfb\x81,\r\x8b\xc3\x97\xc8\xabX}7x.l\xc7\xc7\xedO\xf2\x15t|`\xd8^\xd0\xd6\x0c\xf0Z\x0etH\x8e%\x92W\xf6sm\xc2\x1f\xf0\x19\x89\xba\xfcXH }*\xd7W{\xc7\xfd\x905>[\xfd\xaa\xad\xf3\xf3\xf2\x02A\xf3\xfeo\x13\xccih\x8c;\xbe\x96SThm\xeb\xf4\xe3\xb1Rv\x88T\xe91\xe1\x8b\x12.k\xfb\xcfv\xca/\xb5\xc7Y\xf4\x10&)\xd9j*\xa7\x7f\xc9\x9bxwc\xa8-/\x1a\xfc1qY \xc5\xf2<\x91\xa0o\xddE\x97Bf\x0b\xf85\xdf?c\xa1\xf1\xc5M\x15\xd9:\x06dv\xb1\xeey\xa6\x16cbe\x1f0@\xa3\xc9\xc6B)GM\xf8`\xb7\xd77V\xdaE4\x88=\xce\xa1\xf0k\xc2\x85\xc3&\x97q9\x91\'\xa52\xd2\xd5\xce\x06\xc5b\xff\xc1h\x0b\xe9\xa6\xf3\xde`E\x0e\xd1\xd8\xeb\xe2\x82{8$\'F\xdf\xcb\xba\x08\xdb\x9c\xdb\x19a\xd6QY\xfe\xc7M\xf8\x80\xbf\xf1m\xa5W\xf9\xc8\x96q\x82\xd8\xc4\xafO\xf8t4\x91\x1aY%\x04\xe2\xfft6~\xde9{\x13/,\xda\x07\x11\xbfd\x8c\x92\xde=}v\x1d\xb5V\x1a\xd3\\\xd2QI\x9a\x99\xb0V\xe4Y\xb4\xe3\xa1{A\x1c\x1d1\x97`?;\x0e\xe2}\xfa\xfa\xfe\xfc\xb2\xda\x15\xb5\x17\xa6\x13xf\xa7\'\xda\x1c\x8f\xaa\\\xc7x\xd43&\xfb\xd8\xab\xa9eE|\x8bR\x16;\xb7\x9e\n>g>\xd4\x7f\xd1\xc0\xfa\xeb\xf6\x04n\x18\x03\x1d\xc2\x8aBiOy\x9b\xce\x11\xef\xac\xa3\xc3C\x0c\xa4-vtH\xea\xba\xa6;?\x08\xff%&\xf9H\xb7o\xc8s*\x00\x8f\xbf\xf2:y\xd2\x912\xc0k(\xb9\x88\x03\xa55\xa6\xb8ug\x8c\xa3\t\x1c\xd3v\x85\xed\xee\x0b<\xd3\xd3\xf7,6\xe3M\xfdE\x84\xaa#\x89\x98\xfb\xe4\xbd\xeac\xb0{\xe0}\x97B1[\xce\x1a\xdcl\xb5\x13\xe4\xb718\x84(\xc2\xe0\xd4-\x1f\xed\xf6\xcd\xd92\x02\x03\xd6\x9bv\xef\x8a\x04ro\xa2>\xf2E&<\x91pz\x93\xe2\xef\xc1(\x01\xc4\xdd#\x1b\x94\x8e@\xefD\xcc \xf4\x95\xe4\x9az7z\x12\x89\xfaN\x822%\xeb\xa2\x00\x10\x9f\xc3\xd8\x0cV\n\x88LA*\x99\x9a\xd8\',e\xcc\x90o\xc2\xc1\x93q\x10\xce"\r\xd3\x08n,\xb18\x8c\xa4\x91g\xe5\xc2\xa7\xb6\x02\xfel\xa3j\xa4\xbe\xc4V-\xb6V\x94P%!\xec?*\x87@\xca\xd8[\x15\xec\xd6\xaa\xcd\x05\x1d\xd86\x11\x00\xa9\xa3\x91\xea\xf9\xdb\xbb\x99b5I\x0b\xca=\xee\x8fCG@\xff\xc3\xddA\x84\x9a\xb8\x9e\xbbfT\x86Cs\x80\x1c\x9b/\x84\x00y\xaf\x9a\\J\xbf\xbfB\x14\x85)\xc3P\x14\x97\xda\xa0s\xcb\x17\xd8\xce\xba\x83tPO?\xa3\xa0>\xc1\x08\x18\x10\xc2\xa2K\xbeD\xf2\xf37\xb2n\x8e,\xe6\xff\n\xe3F\xde|\xafG\xdc\x81J\xfc\xac\x99)U\x9c\xd8f\x9b\xfc\xe5n\xfc\x99\x81kCj\x96\x0b\xbc\x1e\xffo\x14t\xca\x8a\x01:\xe0\x87\xe8o\x94u\xe5\xd3\x0f\xeb\xaf\xa6\x0e\x0e\xe5\xd6\x07t%\xa8\xeb\x14\x9c\xbc\xd4\xe4\x1d\x8d^\x97\xef6\xe9\xafz\x16Q\\=\x9b\xf7\xcbt\xb3\x96\xf7\x97N\x93\x93\xe0\x99<\xb9\x9f@\xc3qcn\xba]a\xe7\xa8\x82\xf3M\xe6\xab\xd8~H\xf71\nR\xd6Kc\xe4\xbd\xf6\x02L\xa7C\x82\xd6\x88d7\x18\xa3\xc2 \\0$o\x9f\x9c\xf49\xbf\xeb\xd0k\x16\x07B\xab\x9a\x03\x9c\xdf\x90h\x17\xd2\xc1\x1fj\x08G\x99\xad\xa1\x11\xc3+\xcf\xe2\xa5\x1e\xf1\xdcd\xfex`\xb9:\x1d\xfb\xa3\xaa[\xe5\xd0ni\x17N\x05\xe9BN:\xefV\x97\x07Y\xc3\x1a\xaf\x1e\x84\x81\x16\xab~\xe4|\x14\xd2:\x8c\x8b7)\x93\xaa\x89\xe0\x0e\x1f\x87\xb1as}Ni\x03@\xbaB8Az\xa8\xa7\x05b}\xa7l\x0e/U\x99\x0b)\xde\n\xfb\xc4\xd7\xeeD\x9fX\xfb\xdf\x16\x96\r}\xe5\x9e\x99+\xeaG\xfb\x0fw\xb1\xad\xf4\x91|&\x04*\x16\xe0Cm\x98\xf6\xd0\xfd\xe4P{\xb0i\xb0,Z0\xb4u[\xc2`TI\x97X\xb1\x84QJ\x1a\xb2\xbc\xf2\xe2\x1f\xa0\xb8\xff\x0cP$u@|P\xdd\xdd\xda\xef\tX\xa8\xda\xe2\xa6*E\xffz\x90\xfe B{\x0fG\xce\xcc\xbd\x101\x13\x17]\x1e\xb8$;\xa5Z[?I\xcc\xd7^\xb3\x9d\xce(\x80\xba\xcc\xc5\x8d\x96\xda\x00EZCIAB=a\xc0"\xcc\xec#\x8a:BE;i\xdd"\xa7\xe4\x1d\x9a#\x93\xdf\x1b\x9d\xdb\x0f<N?\xdfa\x90-\x92\x9d\xba\xe9\x90W\xb7\xddvrx\xcbB\xa1+\xbd\'\x8f\xdcYE\xac4\xb7\x80\x8fQ>\xe3\xb0\xc1aV\xcb\x87U\xb0\xa3\x94Fo\xb3\x8f\xe0\x0c\xc8"\x8a\x158\x01\xf5\x04\xea\xe8\n\xbd\xcf\xc7Fg\x17\xc9-)\xa16\xa3\\\x1fw&\x9f\xa7\x14\xd6_V\xab`\xb3\xde\xf5\x06F\x08KRl1X\xb6L\x95\xd7s\xb5CY\x8b^\xf2\x0c@\xafn\xbe\xb8\xffe\x01\xa3\xd3]\x87\x1a\xe0\x06\xc5\xc3\xa3\x81\xe4N\x03\xb6\xca\x07\x94\xb8\xe1\xe2z\x8a\x95\x1fb\'u-\xe0\xeb\xfe\x15\x1f_\xc7\x7f\x82\xdd\xf1Y\x81- \xbbB\xdd\xe5\xf7\x11B\xdd\xeb\xfc\x90\xe7~\xee\x14\x83\xc3g\xd8\xd6\x89D\xdfH\xd9*\xd7\xfb\xdaW\xe2\xf7Zm\xccM\x17\xb8\xd6j#\xd9\xe0\xb1\xde\'\x18\xeb\xdc\xac"L\x07\xa3\xcf\xebDL~\x19c\xf7\x87 p\xba\x80F\xfd#t\xd8T0\xe7\xae\xf8\xa6\xa3\xfa*\xda}\xb5\xb6\xe99\x7f\xfb!U\x0c\xb3\x0b\x04}\x16#0\xd7\xa1\xa5\x9d\xb8\x91U/\x8f\xa5\xfd\xda\t\xfc[\xe8zA\xfd\x1f<:/\xf1I8W!Lcd`S\x1b\x9c\xea\xe1\xd8`\x15\xc5\x82\xa5\xf5\xc8\xcfG\xfd\xeb\xcb\x1c.\xdea\x0b\x83{\\\xbbR\x1f\xa26\x8d\xb6\xc9\x1b%\xce\xc9v\xb0\xe4C\x1cL\xb3z-i\xb7\x05\x16d\x0f6c\xaa\x1a\xff\x8b\xf5wB\xe2X\xed\xec\x17M\x8f\xc1u\x16!\xffLg\xd54\xb2==\xb8/1\xff\xa1\x9bUME=\xe9{\xb0\xa2(\xd2\x9c\x17\xefn\x95Z\xc2;UT\xb0^\xf3u\xd4\x058\x05f4\x1cG\xdf}\xf0\xe8\xbbwN\xf8\x03\x12\xd7dY<p\xbf\x85A\x13\xc3z\xf1Y\x0b\\\x9caW5\xc3X\xc3}\xc2C\xb7K\x13\x01\xfdk\xf0\xf6\x11(U\xafc\xe6\x9c"c\xb0\xf3\x17\xcf\x9b\xa5WS~\x9e\xc4\xf0\x8e]#\x1f\xf9\xc2>\x01\x9e\x1e\xaeH%\xabkP\xa7A\x16\x8c\x84\xa4\x87\x1c^\x86\xfc\x179\xce\x1d\x8b}\xb4\x07\x8dH\xfe\x90v\nc\xda\xec>\x017\xce8d:\x9fu\xbb\xeaj(\x96C\xee\x81\xe4\t\x11\x87\x8dQ=\xc3\xaf\x14\xfe\xcc\xf3\x8d\xcc3"\n&+\xd1\xce!\x8eN<>\xc2\x05:\xe8\xaf\xcb\x1f\xbe\x1c\xe4wB\x1f\xd9\xbd\xbd\xfc$5_\x86L\xaa\xca\xb2\x86=@\xfc<\xbe\x81\xc8w\xd4p\xbdt\'I\x94\xb6V&r\x8dQ\x87\xf5[\xde\xbf\xa9!\xe2a\t\xe4\xaa\xc93\xbe\xfe\xf7\x03\\\xa0}\x02\xc6\x82\x0c\xbb\x9c\xe3\xb9t9\xa83\x0f>(P\x1e\xd9G\xdc\x8bT\xec\xfb+s|w\xab\x9cdq\x86\xaf\x08U\xc7\x97\xa5\xb9\r\x9b%\xd1\xd8\x96\'0\x9e\x18>%{O\xdfvQUF\x9f \x98\xea/\x0f\x14\x8d\x9cq\xdf\xf0\xe7\x93j\xab\x9a\xcchI\xf0>8\xc9\x89i\xfd\xff\xcc\x13\x15q\x01U)s \xec\xd5`\xa30\x8d/\xbd\x11\x04L\x0fsW\x13\x13\x0b\xe2\xfeBX\xafD.a>\xe8\x86\x96l]K\xf4\xcd\xa5\xc1H0\xccN`\xb3*Z\x93\x82\xc8\xd5\x08\xc8\'~\xea\x03\xb6\xbaM|\xf4.\xd2\xc3\x927W\xae<\xd1\xdd\xfe\x83\x12\xf9\xde\xf3\x9d\xa1\xc9\x12\xfb\xf5\xf3\xd7\x81\xd05[Ql\x0c\xf5\xcb\x85\xa6V\xa6\xb4\x13\x9d\x94\x8aHQ\xd7\x0cT`1\x91{\x18\xcez\x88\xe5&~UH\xe3\xdbq;:\\N\xfa\xb22*\x1f\xd3\xcf\x87\xf18\x1dM\xac%\xc9\xc2\x8a\xfe\xec[\x8bpU\x91dN\x15T\xd3\xab5\x9e\xd3e\xe9vJ\x15IA\x06\xc5\x01\x19\xa8`y\x9c\xb6\x98\xa2\x0c\x02-\xff\x8e\xcd\x83\xc8P\x98\x0b\'\x99\x1693\rT\x1e\r\xe0J\xf8\x8aB\x80\xc5\xd9-!\xdf\x94\xc1dI\x80\xce;\x1c&\xe0\xe4\x86F\x81\xd2=\x8el:_\xf9\xfa\xb5W\xfb\x9f\xf0"\xf68\xf9\x9c\xe5\xc8;\xf6n\x1b1\xa2\xb5\xd7\xd9\xdb\xaaA\xf1\xcc\xb3\x8c\xd9n^y\x88[\xf6j\x07,-\xe01&\xa0\xe7\xae\xd7\xdbu*\xae\xad\x94\xb2\x9f\xf5u\x94F\xef\x9d\x93\xb6;\x81\xdb\xd3\x96\x03\x1e\xdc.\xceoa\xcf=\xd1\xa0\xb7!m\xb4@\xcea\x1b\xacv\xa1\xf8\xbep0\xcbP\xe4\x04n)?\xcc\xa3\x83\x06\xff\xc8\x0cA\xb9\x8d\xdb\x12\xbf\xee\xd2\xba_\x17\xf5\x1b\xd0\xcdt\x06\xa6\x1c\x87\xcb O\xdah~2\x10\xc2\xf2\x92;\xbe\xa1\xa1\x18\xac\x99\xd1\x11\xf4\x98\x13$b\xf2\x1a%lA\xd5\x9e"`\xcc\x99\x1ebt\xe6z\x16\xe7GS\xb3\xbe\x96\x08\x1d\xf2@(*\x02\xfdw%/\x94W\x10\x07\xdd\xe5f\'\xed!\x9f\xb6\x1a\x80\x88\x17\xd4\xb3\xc7\x80\xb07\xf9sy\x8f\xc3r\xf7\xe5\xf0W\xaf\xb0\xb9\xcc\xef\xbc\xde\x19+\x19\x0eyU\x11\xc0\xeb\x12\xc1\xf4\xbc\x8b\xe7x\xb6\xbc\xfa\xbeg\x07Bp\x9b\xffl\xc2\xbf\x9a\x06\xf4m\xe6\x04\xc7c`\xecql\xdf\xa1\xf5\x81\x98\xcd\xd4\xed*\x83n\xdc\xc9?1\x04\x92\xe2\xde\xe4\xe9t\x89\x17\x05\x91\xa5M\x18%\xb4c\x94\x92cP\x9b\x1f\xa9\xfeyb\xa4\xe5\xce8\xea\xdd\x9c\xe8\xb9\x0f\xe9\xc4\xc7\xbf*\x92QS\xee\x8f\x9f\xc9\xfb:\x89n\xc6\xc9\xaf\xe0\xbc\x9f\xea\x16>\x89\xfe\xf7\x17(=i\x04\xdc0(;\xbb\x8b\x99\xaf\xd2~\xfeHk\xcd/I\xae\x94Z1\xb7\xbb\xf6\x9e\x02\xabW\x9b\xf2\x98\xc5\xfbm\x7fL\xaa{\xfbS\xa1\x01<\xa0\x0e\xa1\xeb\xef\x01\x95\xf9\x87\xe1\x96a\xd3\x04\xf1\x17m\xbf\xe3{\xaeI6\xf0h\xeaI\xba\xaaJ\x9d\xba\x80W\x91i\xddJ\xc3\x08rV\x04\xaf\x14\xa2y\x976\xacx\xb8\xfa\xebF'
-I11I1l1111IIIllI1llI = b'\xbf\xcb\xa9\x86\xca\x04\x8e\x00X\x96Q\x19+\xfe\xcc\xa2\xe0I'
-lIIl1II11Il11lIll = b'\xad\xf4aI\xb0\x05\xcf>\x95\xeb\x8a\xf7\x99\xc9\xe8iH\xa8\xf70`cr\'\xedO\x01\xe9\xd2\\\x9d\xdcW\xb8\x02]~K\xd2\xbe>=\xdd\xdb\xe8e\x96\'\xd5\xc0\x04\xbf\\\xa0\xe8\xb8\xd5lN\xccsL\x1b\xbd\x0bt`\x92W;\x8a\xe9\xf2\xa2\xdd9\xdd3\xd3\xef\xc2\xf7&\x07>\xb2\xa0mqk\xbf\xd3o\xb9\x9b\xb7\xa7\x0b\xe0\xc7t\x90y\xa0\x8a\xba\xfa\x01? \x8d\x9a\xe5\xf6v\xd1\xc0\xf7<\xe2\x86)\x19j\xca\xdb\x97\x10\xa3\xb4\xd3W\x18\xe2\xbe\x84V7&\x183M\xa2N \xca]]\x86\x81{\xf5\xdaG\xa1\xb2\x8b\x9by^\x80\xb5\xd3PD*\xbc\x9a\x8e\xc0.\x82mqNb6\xfa"\x1dx\xd6\xfd\xca\xafH\x86x\t\x03\xbb\xc9[\x1c\x99\x95\x96\xd2\xd8bR\xfd\x038\xd9I1\xb8\xb5\xf2\xcf,\xf5\xf2\x90L$\x8a\xdb\xa4\xde\xf3\x00$F4\xff[\x13\x8d\xccw1=l\x8e\xcb\xdb:\x04\xfe\x02\xc0\xcc:.\x95\x9ej2\xceX\xb5\x97\x82\xf3\xa2\x8c\x14\xb2\xed\x97\x7f|\xa2\x00\xce\xe4\x8b\xf7\xe4\x81\xdf\xa9\xb0jT\xbe\xae"\xaf\xdd\x1f]\xae\x90\xf4\xe1\xee_\x18\xe4@\xba\xaa\xd2\x12\xe3\x90Mr\x96\x0e\xc8e\x11.\xb9\x13\xa7\xd2\t\xbeVO\xe1N_\x80\xa7\x18/\xa8\xe2L\x8a\xbf\x0eb\xe3J\x12\x03\x04\xe7\x8a\x81\x89\xb7\x01\xf9\xafdY\x1c\x94\xe6\x12\x08\xe13\xa4\x13\xd1[<\x18\x92\x19pU\xcd\xf9\xa8{\x1f1\xfb\xb2b|\x8f\x91\x80\x16\xcc\xe9\xb3\xb4\xf7S\x14\xf7H7\xee=\xf2&\xcc\x81U\xcf\xbe|`\xd0\xa7$V\xbc\x92\x84} \xbf7\xc4\xc4V\x93\xc9\x15\r\xac@\xaf\\s\xb3o%\n\xe1\x8de\x95AN\xbb\\\xf6\xa4)\xce\x99\xec\x88\x01\x0fK\x80TA\xfc\x14\xc5\x9f\x9ckR\x14\xb72\xcf\xdf0Z\xf1\xd8\xcc\x1cD\x95\xf7\xaa\xd3\xdc\xb7\xfb\xc36T,\'1O\x9f\xc5{6K\x18\x07\xb5CB\xc5B\x150Co]\xb2\xc1\xf2\x89\x1c5\t?w\x84Nj\x8eLA\xa08\xe1&ne\xde@\x13\xd0t\x12F\x82\x8c\x88\xe3I8\x9a3\x01\xda\x0c\xbb\x14\xa7,\x9a\xfe\x13\xef\xc1\xb4^8\xa4B\xad\xee\xfa}\x87U\xe6\x0e\xd5i\xe1\x81\x87c3\xe9a\xf8\xe6"\\\x8d\xf4\xf28\xf4\xe2zm\xe9B\x839Y\xbf\xdep\xcd\x8d6\xa2\xd4\xf0\xff\x17\x1aGm\x92\x83\xcb\x03l\xad\xcf\xfa\x1f(\x90\x047\xae\xf15\x85!\x04\xa2_\xaae0\xf7y\x8b\xdb\x07\xd8Q\x88\x15\xcf\xd0\xd4\x94\xce\xa6e\xf4\x80!\xc2\x84\x9c}\xe3\xc4\x8c\xf3\xe4D@\x8eHFV?\xe5\xee\xea\x10\x07\x80\xb2r\x94>^x\xf4\x8d\x0bl-\x89\xb9\x84s\xcd`\xa6w\xa5d\xaa\xdf\xefg2el\xb0\xb8Vz\xd5\x05d\xb6)\'\x99\x1dF\x8a\xf4/V\xf4\xaf\xc2\x9f\x81\x94\x8c\xb3]>\x87\xd3\x8b\x1d\xe5\xcao\x87\x14\x0c*\xef\xd4}\x95r\xf6\xb8\xd9<l\xe0\x9a\x88\xd1(\xb6\x08\xae\xe3N\xcc\xf32\x14\x1a\x01*-\x03\x1f\xcbh\x10\xbdSvW.\xdd\xf9 \xea\xcb(\x07\xae2\x9e\x100W\x1b\xfc\xa3*\x955A\x8bs\xf3\xfbr2`3mkNP|S\xdb\x1b\x1bL@T\xe37\xc7o\xe9w\xab\r*d\x82\r\xde\xc3\x14N\xca\x88\x9a\xd7\x83\x8c\xacR\x90\x131x_\x08\xdc\xea\x92&\xf5\xb6t\xb6\x1b\x12\xc4\xb5\xb2\xf3@W\x1a\x8c\xdd}\x9c=\t\x17-d\x1b{\x90\x19\x99\tFd\xafW\x9f\xc9\xabI\xd2\x8a\xb3\xf5!\x02\xd2\xfa\x0f\x0c\xfeA\x1c\x9e\xe2Qw\x11v\x9f\xc5\xcb\xc2\xf3\xf8\x85}Ff\x12\xb3\xf9\xd6\xc6\x82\xdc\'\xc33C\x8a\x89\ts\x99\xa0\x03\x1e\xf6hf\x98\xa5\xb2J\xf1\xa5`\x15\xff\xdf\xa0\xfe\xab\xe1\xf9\x05\x00\xd5\x8a\xd8\xbb\x95r\xd2\x86\xc0\x82[\xf7\xbb{\x1f\x7f\xde\x07\x81\x9a}\xf5\xeb\x99\xc2\xbd\xe1\xa5\xbd\x83B\xef\xdd\x13f\xb5\xf5\x0e\xfc\x0e\x9bg\xf0\x8f<\x91=\x8axr\xa1R\x8f\xab\xad\xb5\xf21I:@\x17\xc6(1\x0e\x1ea\x10\x81\xfeF]\xda\xf5\xd8\x14g#E\xb1f|\xad\x1e\x8f\xa0\xa7*QO\xc1\xb3v{\xe43\xe7\xba\x82S4dv\xff\x04/q5\xb9\x00Q\x14-\x157\r\xef\xe5n\xc0\xf9\xf6\xb3\'\x86\x97\x13>\x15e\x0f)\xf9%l\xc5\x8f\xc0M\xe0\xe5\xd9N\x18F\x7f"\x1ed>\x05M\xc4\x85\xa3\xf7\xba\x86\xbf\xcb\xaf+\x18r\x85X\x83A\x08\xafap\x04mJf\xea\x96\x13|\x9e\x82\x13-\x11\xdd\xe7\xf7Q\xd3\xf9B\x9e\xe5\x13\xd9as\x1d\xacJ\x16\\[\xc0\xb1J\x91\xc1\x1a;=\xe3T>Q\x0b\x03\x99A\x8eE\xd8E\xe3\xa8!\x88F\r(~{\xd1&\x8ca\x12\xde\xd6\x06\xa8jP\x0f1y\x9ait\x9f\x8b\xf7\x01\xe7\x8e]g\x81\x7fC\xedX\x13\x862m\xbb\x12\x8dt\xe1\xe6\x96\x8f\x0e\xef#o\xf9\x86\x1av`k\x8d\\\xc9\x9a\xfd\t#\x90#\xdc\xa3VS\x18\xd3\x82\xdc1zL\xe4\xa2O\x16!\r\xe2\xcc\xac\xc2\xa4\xec\xe0\xfe\r\xa0\x16\xee3\xf4x\x7f\x0e\xcd\x19r\xeb\xe6\xd0#\xb6\xad\xfaB$\xe9\xcb\xcfL\x87l\x84\x14\x0c\xbe\x99\xc3\xfe\xb0\x0e-}\xeb\')\x00\xaa!%\x0e\xc5\xfb/\xa8\x7f\xbc\x8d\x1f\xcd\xc2<qa\xf2\x88M\xacw\x16\xf9\xef_\xb2\xe0\xeb5\xe3\xf5\x15F\xcf\xec\xd1\x12\x1b0B\x85\xd9\xae\x0b-\x1c\x88\x84\x8fK\x1b\xb8Zx\x92A\xaa>I\x1a\x07\xdd\x8bA\x1cOT\x88{\x05\xcf\xbd\xbd\x14\xe0\xccq\'\x96L\x12t\x00\xc6{\x04\xb34\xf2\xf3\x19\x961\xc8\xe3\xed\xe6N\x12\xd0\xfb\xd4)t\xb7\xd7\x9b\xc1\xaf\xc0|\x81\n\xf7\x90\xaef\x9f/\x99\xb6\x9c\x7f\x06\xb8|}\xa6\\\xd0\xe1\x827z\xbd\xd2=\x83+?\x91\xaa\xedEV\xe7\x18\xcc\xd3\x1d\xad\xe3\xd1\x1c\xfc\xa8\xde\xa2\xcer \x0c\x04N\xc8\xffT\xbe\xe7\x03\xf7/V\xfd\x85\xc9\xe8}\xcfn\xf9\xf5s_\xfbaCH\xf2LPQ)\xf3\xa0\xb5i\xfb\x02M\xda\xc21\xa1gb\xab\x94\x91\xeel\x02q\xc7F\x0f\x8a)\xa8W\xb9\r\x80p\x9e\xf7\x85\xb1m\xe6\xe1nb\x1e\xf8\xab\xaf`\x9e\xc39\x07\xa8\xfd\x9e\xf9PZ5I\x14\x01\xb6\xd2,\xd6\x171\xa8\x8d\xb1:k\x82`\xd1\x96\x8cRbQ\x00\x0b<^\x19\xa7O\xac\x9e\x83\xa1:x\x01\xdbUa\xa4\xff\xe9\xd6\x96,\x83\x01x\x80\xba\xeb\x13~\x11Ft\xd6\x14\xa0S2\xeau\xc1mO:\x87\xc2\xdf\xe8\xed~\x8b\x96C\xbc\x9f\x1e\x18ub\xac<MqJ\xadIe\xf1u4W\x05\x90l\xa6\x99Xf\xaeXc?u\xd9\xcck\x1a\xf6\x8c\xc1\xa5\xe3i\xb6+\xc7\x99\xacg\xf3U\xb1\x82\x92\xdc\x17/\xda\xfe\xdc\x84!o`U\xc1\x15.\x9a01\xcbP)\xd4\xa7\xf5\xbe\x14\x0b\x15\x9a\xa7\xd0}\xea\x07vU\x82t\xf4\x80\x97\xe4\x14?\xc4\xfd\x18iR\x1e@\xb0l:\xc4\x1e\x1f\'\x92Gs\xf1#\xec\x1b(\x913\xa6v\xd3%?W\x16N\x00%\xf8Y\x1e\x9bx\xa0\xd8|\xedb7\xacu\xaf\xed{\x19g\xd3\xfb\xc1U\xf0\x07\xe9\xaf\xd3_\xe2M\x81c\xb7\xeait\xaf\xadH\xdb\xe6\x82YV\x7f\xdeg\x0ex\x84N\x1f\x84\xffK\xd3\x13\x82o>\x80\xc8\x95ew\x11P\xba\x81\x9ei\xaa\x13*[\xb7\xa8\xf6s\x1b\x86\xcajy\x17f\xa0A\xdf\x85\xe8/\xaa\xd8\xd4"\xe1[\xb2^\x9e\xab\x15&s\x87\xdc5\x894\xc5n}\xf56\xd2vg8\xa0\xabF\xd6\xa9\x9e\x88\xbe\xe2\xf3?\xae\x80t,Rnc?\xce\xe5e\xbc\x8b\xa6o\x12\xd7\x0f\xee\xfdg\r\xbe\x11M\x80I1*\xfd\xa0&\x92\xb4D\xe4\xf9]X\xc9\xb1V\xbd\x19d\xf2"\x8d\x8b/n\xb3,\x0c\x85(4\xa3\x0324\x0e\x8b\x89R\x1d\xb0.\x0c\x9c\xd9\t>}\xc4$\xe8\x06\xa3\t\xb3\xfe\xf3\x8e\xc26\x8ce`\xd71l\xb8\xb0\xb3\x98M\xaa,D\xc7\x19<\x1ayg\xd4\'\x8fl\xefR\x18\xb0W\xf7x\xa6\x80\x12\xe8\xce\x1e\xa4s\xf2yC\xcc\x08\x83\x97W\x88V\x01\xff\xecGj\xc06Kv\xec\xaf5\xa5\xd9i\x04-\x13\xfc\xda[\x82:Q\xf3~.p\x02GO\xc0x\xadu\xd7\x8a\xb1\xf6\xba!\xb6O\x92\x06\x19j\r3\x85\xe2{\x85\xd3\x8e\x0be7\xec\x0c\x98[\xcf\xda\xcb1\xa3\xff\xc7\xae\x81O\x17\xca\xf6$m\xef\xc20\xa5gB\xce\xc7\x9c!O,?\xfe*(g)\xbf\xd3\xeb=S\x16k\xd6^d\x03F\xf7\x80b\x16\x06Jx\xc8M\xaa]\x86\xb4\x1b\xcd:\xa8\xa0\xdd\xa5\x0b1\'O\x8c=\xcd\xf2K\x1ft\xd3\xc5\xa8C\xdf\xff\xee\xe9\xea(\x86z\xe3=\x7f\xf2\x1c\xaf$x\x9d\x0c\x17g\xb1,\\s\xbe\xe8\x05\xc5>\x17\xc7\x17\x00u \x1cf(v\x12Y\x82N\xc9\x85\xadCE\xe6\xb9\xcd\xa0/6\xcb\x99\xdf\xbb,D\xeb9+\xc7^N\xb6\xa0\x06\x13J\xba\xd5[\x84a\xc7\x15S\xdbg\xee\xd1\x96\xdfQ\x19..\xf3\xb1: \x82J\x14B\x85+~\xfe\x90\xf9\x16U\xd2\xa8\x81\xa1\x97@\xe1\xa6\\\t\x9f#f\xe2\xd7D\xd8_O\x91=!dae\xaa7nq\xad\x8fc\xea\x135\x1cl\xde\x87\xf4J\x7fM{\r\xfcvb\x894\xa58\'{\x1b + \xbc\xc3g\xb9\xaf,b\xce\xa8\x1d\xcd\x8d\xfb\xa1\xfeK\x02)o!N\x0bG\x11\xc2\xa7Q}\x94\xea\x12\xae\xeb\xea\xd9\xdeW\xe5m\xfe\xeao\xde^\x16\\\xc2f\x18g\xa9\xd8Z\xae\xe5\x89\x15\xd4\xf8[\xd1\xca\xd8\x8f\x8a\x84"\x83\xdd\xb7\xc5\xfb\xb0\x19s\xac\xd0\xa6F\xb1JjV\xaf\x95\xa9I\xde\xcds\x07\xb1\x91\xd6\xd5\x16C\xe0\x9e\x11O\x91\x84\xceP\x07\x9f\x1d\xa3~\x93\xce.\x9ay\xee\x12r\x83\xf7\xcbF\x06c\\|\xf4\xf4 \x13\xab\xd5\x9d\xe70"\x8eB\x11\xb9#\x82\xad\xdaF\xa4\xde\x82IG\x1cb%\xcbZ\xd3>\x06\xce\x87A\xad\xc0<\xd8\x97\xb0b\x90\x1e\xb4\x84#\xae\x0b\xfe\xc1.\x14}\xaaN${\x03\xcb\xb9\x04\xa2\xa2\x04\xb7\xc7\x0c\xb4y{\xe1*[\xd1#\x8e\xadS\xb8I\x8b6l2\x14\xbfn@\xe4\x15T*#IM\xe6\xb7\t=/\x070uXy\xe8\x04\x92\x11\x17d,\x928\xe4f\xcf\x08\t\x009_\xf7AY1\xb6z\x05\xc1grvh\x11#\x7fN%\xca{@\xfdK\x0b\xfb\xd4\x92@n\x81\xbfNe\xaa\x88g\xf99\xc1`T_C\xa9\xd5\x9e8\xc4\x7fK\xd1\xde\xca\x0b"\xa3\xa60\n\x16\xcd\x86\xc1\x97R\xa4d2Q\xce8cxO\x0cp\xd9\xcf]\xff\xe9z\xfd\x12``].\xdeG^\x01$\xb3\xb1\x85\x1b\x0f\xbaj\xbb}\xe9a\xb43\x93\x08\xb6\xb3\xdc\x0f<n\xf5\xce\x04|\xbd\x7f\xea\xf5\x8cH\xa1\xf45D\xf2\xadlS\x08\xa3\x0c\x86\x8bR\xde\xcf\x99\x11\x93\x83?\xfa\x92\xe2.IxE\xaa\xb2;j\x01\x18\xf1\xce\x95\x98\x01\xf2\x08\xb6M\xdf\xbfA\x7f\xeb\xdc\x86T\x12\xbf\xc6v!\xb9\xb0m\x97\x93c>\xc6\xca\x01I\xb68\x07\x18\xc2\xa5=S.\xeb\xc0\x94\xf0)I\xb8d2e\x06\xc4\xa4\xac\xa3\xfan\xd3\xd0=ieu\xf2\xe1\x92\xf2\xf7\xc6\x10\x91\x88b\xa6l\x06\xa2\n\x9f\x0cJjZ\x88\xc6\xa1\xed\xfa\x16n$PD\xf1y\x8b\xefK\xfd;V\xe7T\xd6\xe3\xcb\xf3r\x1fH9JV\xf09\x8f\x07\'\x16Y\xba\xc7m\x10\xb9?1\x18\xdag\x9f:u\xe0\x19\xb4\xd3I\x98\x8a\xcd\x91\x9f\xae\xde\x1c~=y\x00\xa06\xd0\xf4\xfaB/\x01\xaa\xe2\xe0\x8eH@@ v;\xb5\xee\xd0\x16z\xd2\x03<\xad9w\x1b\xcf\x9c\xc2\xeb\xd4$o\xe4\x99\x8b\x15\xc3/V\x85\xca\xeel(\xb7@Y\xc9FC\xb9\xb0\xf6j\xd2\x1b\x90?\x85V\x03\xbe\xf2\x8e\xff"J\xc5#\xd5vK\xe50\x88\xaf\xc7\xfdc\x84\xa5Z\xb1\x0f\xde#\x1e&`\xaeY\x8c\xc2z\xd1\xb4\xaa"H\xd50\xaa\xb8i\xd9+$\x01\xa6\x98\x00fb\x94\xc6\x8b\xd1\x82G\xd4\x81\xfa\xd1\x8f-5\rl\x04\xf8\x91>z9\xba\xf5jc0\xd4\x7fs\xde\xc6\x16C?\x86x\'Z\x11\xdf,\xe9Y\xa6vA\x8a<`\x15\x9dHf\xc6Lb/P\xd5\xeaq\xec\x0b|\x8e\x1d?\x0c\xcf\xc3\xd0\xb5O7\xe5Z\xe0S\x9b\xd6!\xb9\n\xeb$;\xec\x98\xa3\xca|\xdf\xa9\x94\x170S\xf2Q\x99\xb8d\xec\xbd\xe8\\\xcd\xc3\x02\x18\xbc\x9c\x0b$\xaf\x96\x8f\x952\r\xb5\xb2\x8d\xcb\x86\xa0\xa5\xec\x0f2\xb1\xd1\xae\xd0\xff\xf1\x10\xf8 \x0e<\x0c#\x1dv\xc6\xf4\xd9\x04lM\x02C\x7f,\xbd\xc7\xd68\xf5[\xc69^\xb1\x88>\xb8\xae&\x14w\n\x03N5\xd3\t\x95\xd8\xa3\x93\xf7\x0f\xd6lt\x96\n\x82\xd4\x02\xd3^bS\x8c\xb29Ef\x82m\xa8\xf0o\x8b\x9d&\xf7(\x11\x01\xe8X\x1ed\x7fp\x9a\xbb\xe4i\x1cg\n\xca\xcakb\xe0\xadA\x12\\\xe4\t\x04i\xf6\xda&9\xc6\xc3\xa4\x8e\x92\x0et\xcb\xaa\xa5\x1c\xbe\xe1\x84\x01\xfe\x86#\x80X\x9b\xfa\x9fj\xf1`\xefq\xecf\xfa\xa1\xa0\x8a\xda>`\xab\xca->\xd2\xcd\x86\x08\x97|\x842p\xad\xcc\x03yH|\xd1\xfe\xa1bA8\x15\x17\xdaa@\x00TJQ\x1fRQ\xcb\x04\x12\x89\xca\xbfy.T\\r\x92U\xca\x85:\x08r\xb0\xc9\x01\xae\x9ex\x95\xad\x86\xd7|\xd9\x08R\x88(\xffj\xf9\xb5\\X\x0f/\n\x80%\xd2\x84\xf4\xebz\xb7n8B\x1a\xbd*a\xf3}K\n\xf4j\xdf\x9b0\xa0\xd9\xf5\x14\xb2\x1b\x1bMb\r\xd5M\xde\'\x88\xd7\xd2\x164RIS%M\xd2a\x07s\xbd\xb9[\xf7\xf03\xc9\x8cNB`!\xa0\xed\x02\x08o\x96\xa9D5\x04\x90\xb0\x12_\xa0S\xaa\x9db\x8e\xacr\xd4X5\xa8\x94\x15g\x87L\xca\x0f\x18N\x0c\x10Hn,L\xc1\x87Z\xa4f\xd6\xb3\x11!\xfcN\xdd\xc1\xc3\x8b\xdf+u8\x1d"\xc7\xdf\x97v\x85J\t\xec{\xec\x11\x18\xd7 \x9d~\xeb9\x7f\x19*\xe9\x1b\x13\xf5\xc5\rSk*@\xb2\xe0\xc8@8\xa7\xd6m\xa5\x00\xf70\xb0\xdf\x80D3 \xbd\x87\xb02 \xbb\xfd\xf4XI\xdcc\xba\x18\x80\xcc.wo2\x05}W\xa7\xa9\x80\xec\xfb\x8e\xc7~\xe3\x15\xc2\xcaA|\x06\xb6)bD\xc2<B\xbb}\xbc\xa6\x0b\x0b\xc4\xedO\x93\x9c\xa0\t\xbeG\x81\x99GC{R\xc1\xcf\x10h2\xc4;\xf6*\xd3\xb3Jg"\x9fS\xb2/\x82\xd9Pg\x18\xd2\x93\xfd\xbb\x95\xc7\xbd\xca\xd6\xc6\xd5\xef*vqQ\x9f\xce\xaet \xb0>\xdf\x9f\xc8\x16f\xbb\x15o\x91T$W[\xbfs\xcd(\x02N\xc9\xed\xd6\xd0:\x8c\ng\xc5Ol\x03\xee\xfc})\xb7\xf7x\xf4\x85+=\xa1\xb6\xeeX\x0b\xc6\x95\xee6\xbdF\x9aMs\xd0{\xf1\xf8M\\&\xdc\xbf\xefF"\xa2\r\x07O\xa5\x17\xbf\x95\xbb\xf3\x8ayr\xcc\x9d\xea\xd3\xef\xb9\x00\r\x08J\x82@\xefB\xe3\x9d-5\x0e\xe4\xfd\xb3\xdcP\\\x87\xa4\xd6\xad\x9bm\xbd\xdd\xa3\x81U\xd6tP%\x14u_\x15\xff\x04\xc0|\xb8J_,_\x9e\xcdf\xed\xad(\x13\x9d\x9e\xff\x08l\xcbd\n\xc9\xf8Oh}\xcb|i\xf5\x87\x91\xeaG\x075\xe9h\xd2j\xe0\xb6S\xa9aX\xa5\xc9\xf2s7\xbc\xa0\xcdB\xf5\'R\xc8\xe1\xef\xe2\xa5\xff,`\x82W\x80o\x08\xdd\xe3\x10\xef9\x12\x88;\xa2BZ\x8d\x8e5\x88\xd9WqE\xf3\xc4[B\xb4\xb6\x05\xc51jS\x9c \xa0\xe42\x07W\xe8\'\x87\xd2\x8e/)xG\xb5\xb0\xdcT2\x90\xed\xf9\x17o) \xa9J~w\xed\xde$]1\xc7\xeeE\xbb\t`\xef"#\xbb\xa4)\xb2\x96 \xeff\n\xad\xbe\xfb\x8cLaQ\x84X\xa3g@\xbdL\xb8\x91\xc6H\xe4d\xcaCf\x17\x8c`;b\xa4\xdd\x1f\xc0\xf4yHX\x8f\xf7O@\n\x9e\xe95\x91\xa5\x9c\xd8\xe8\x8f&\x05~\xd2\xfb\x7f\xa6\x8f+\xd2\xc1\x80d\xba\x9a\x86\r\t*A\x9cY\x92\x91\t}9\xc9\x8d2EY\xe1\xf8\x88\xa54\x11!\xdc\x17\r$s|C\x1a\xecq\xb4\xff\xc6\xac\x9cuY\xe7\xd6\xc5\xd3\x08\x8cv\x97Ud\x9e\x9bG\xd7\x80\xed\xafaR\xf0\x0c\x97\x9c\xc8\xf5w\x95\xf3\xd9^\x11(\x1e\xe0|\x90|d\x1a\xc5\xf3\x9a\xdd\xcf\xcf\x19q\xbe\x7f=a\x8fL\x16Mr\x9a\'\x88J\xba\x125\xec^n\xdf@\x0c\x8a\x93\xef\x04\x8f;\xef\xc1\x1f\x1aK>\x00\x8f\xc3<S^\xec\x9dB\xc9\x8c\x94\xf3\xe3\x05\x8f\x84u\xee\x7f\x9e\xb6\xbd\x01\x91o\xf6\xfa\x18\xe8k\xeb>W\x92\x06\xfd\x83\x1fe\xdeH\xde\x10\xabN\xe9%\xf3\x99\xab\x0b\xec\x8b\xb3\xee\xf3\xc2\x9ci\x1ec\x8d]\xb3\xd5\xb7W[\x90n\x8f\x84\x9e\x89\x17$!fI\x01&\x936\xe7\xf0\xc5UH\x8e\x81-\xb7\x9f\xed|Gh\xf8\x06\xe9\xe0\xd3z \x863\x80\xe0-Z\x10\xe8\xce$\xa91r\xa4\xf3\x11\x11\x15\xdb\xd4\xebw\xe0\xa9\xd6JetN@\xed\x1a\x95\x9b\xb6Nw\x06\xee!\xee/\xfb\xea\x16\xd8\x8d\x00E\xf7%EI\xa8\xe6/8^\xa4\xff\xbd\xe7h\xca"\x85r1\nN\x919\xf4~,j\xbb`7\xdc\xaaD\x8cf\x0e\xfb\xab\xf4\xbb\xe6\x8ce\xa7\'q\xb3o \x80\x10&Q\xfd\x00\xa5%8\x13\xfb\xcbB\xcc\xb3\xe09*\xf6\xd3\xd0\x1b>\xc2\xad\x14\xa6v\xd3{u\xe7\xc7\xec\x89WX\x15/,\x7f\x84\xca\xc0t\xfa\xb6\xa0\x14\xd3\x8d\x8a\xf2G\xd1\xfe\xe4\x96\xf9R\xb9u\xdf#\x91%cH\x13n\x0cZ\xe9\x88Y=k\x87\t\xd4\xd1\x87L=\xc9\xdc[GS\xf7\x82\xf8\xa7\xa1\x81\xa5\xa1\xd7\xb9y\xe8\xff\xbb\xc1\xae\xae;\xb5\x90H\xc7\xcbO\xb33\xb1\x86t=\xa7j\x9c\xcbg\xc7\r\xfc\xdc\x84\xde\x91\xde)U{\xd6\x14Z\xce\x85\\\xda\xa1\x96\xe5\xfbu\xf3\xdaO\x02\x1b8\xd1Z\x90\xdc\xcb\x97y\xf1\t\x8a\xf5I\xbd\x8d\xb8\x8c\x1b\x81\xab\xef\xe0\x07\xdc\xf1\xb9\x8f\xc2\xf9\x19\xc6\x9f\xb7\xd5\xe1\x89\xd3\x12\xf5h\x8d_F\xe2\x83>cN\xfe?\x96\x8f\xff\xf4\x81\xff\xea'
-l1l1lI11111I11lIl = b'\xe9\xbb\x02\xe1wF\xe6C!@\xca*7B\xd2\x9e\xe3/\xa3gh\xd0\x13:\x16\xd8\x9aIQ:)J\xbb\xca\x00`\xd9d\x8dS\xe1\xf8\x90Y\\:E\xde\xbb/\xf7(o\xbe}\xfb\xff\x8f\x06\xe4Cj\x03\x0bzG\x08\xa6?\x05"\xfd\x8f_\n\xc5\xc7\xdcI\xfc\xd9\x0f\x02\xc9\xd1fL{\xf2\xa7\x86\xc2\x1b\xf4BgOC!>\xb3\xf2\xeb\x12\xff\xe5\x1a\xe3\x1f\xa5\x87m\xc2V\x07g\xf5d\xbeqV\x8d\xe4\x0c0\x82YG\x04\x9a:lq\x8c,\xc8@2\x1ey8pXN\xd3R\xe4i\xa9\x11\xefI\x95*\xb6w2\x9e\x04D\x18_\xc1\x1f\x18\x11x\x9b\xeb\xbe\xb05\xf8f|\x92\x16\xb5\x85\xc2\xa0F\xbdk\x9a\x8b2\xb1!\x9eC\x84j?\xe5\xab\x88\xfb\xae\x16C\xdb\x863q"\xd1\xb0\x94\x8c\x0e=#d\x06\xad\xf7\xa4a(\xe3\x91\x03\x02h5\xd7\xeb\x9a\x82\x18\xb9\x98\x98&]$\xe4\xb4\x8dN\x93\xdb\xbay\xdd\xcc}\x8f\x15\xa0\xb8\r\xb8\x80\x8b,\x8f\x07\xecR\x8dF\xcd\xea,\x9c5\xb8\x03\xecns)\xecfN\xe2=l\xd1\xd2\xc10\x0c\x8b\xe7+wn\xd2\x90\x94\xfa\x99GS\x06\xab+\xeaq,\xccK\xb0t\xd38q\xcf\xfa\x8e\xfct\xf3\x93\xee\xea\'\x9d\x1a\xba\x95\x16\x9c\xe5\x14\xa1\x97\x0c!\x0fba\xd4\rx6\x8cju\x99\xae\xa8b|\xf0\xb9\xfb\x83JS\xf5\x90T."\xa0~[@\x02\xfd\x9f\xa1\xd8\x14y\xd2\x7fT%c\xa9@.\xdb\xafyw?\x98oZ|l*\x9b\xfaz\xa0I\x18\x1bzK\xe7^\x87\xdc\xf95j1\xf0 \xfad\xf5\xc4\xbf\xcaH\xa5\xfc\xf7x&\xb7j\x0fv\x05U\xf8^0\r\xcf\xfb{\x9d\x81&uw\xabD\x06A3\x08\x0f\xea7\x90/[l\xb9~j\xa8?G2|mI\x0e$GE\xc4\xe7\x05i0\x8d\x8f\xcb\x9d\xf3\xcd\xdd|\x9a\x00\x8do\xe4%/\xae;\x07\xb5\x97CZ\xe1\x15@m4\xa2\x9f\xbb\x80\xbb o\xca]+\x00\x1f\xa7\'\xb3p\x1d \xbf\xae\xec\x90:!\\C\x0b\xc1,\xb5\xf5~\xcaF~0\x8d<@R\xe7h(\x8b\xd5\xf9\x10\x13\'W\xac\xdb\xd6R\xba\xf9\xa8\xce\x05\xbf\xcc\xa4v\xec`\xac\xd3\x08*\xe9\xc5%hb>}\xcd*Ad\x9e\xca%\xa2H\xde~~S\xf3Xc\xdc@q\xca\xc5\xb9\xdcfOPK5r\xee\x05|\x07\xb6\xb8d\xde\xc2I:\x8b\xee\xab\xaa7\x96\xbclM\x1a\xe7\x9d\xa1w\\v\x07j\xfd\xd4\xab\x02\xf0:=]+DeP0\xbbI6\xd4\xe32U45\x97a\x82LS\xd0\xda\x92\x1d@\x89*\xd1\xa6\xce\xe43\xae\r]\x12\xbb\xfe\x00\xca\xefi`s\x12\xe8\x03}\x1b\xb4#Q\xd0\xc7\xc95S\xd6Pg|\xc6\x86\xa5\xc8/\xf7\xdb\xff\x031aF,4k\xbbx\xc7\x1d\x13\xc0$Z\xe2\x15\'\xa3\xe0\xa1mO\'\x0b\x14\x83\xe7\xf2\xcc\x97\x9f+\xf7_\xfb\xe9U\x8d\xd0\x83\x1b\xbf?\xe7\xc5\xfc\x81\x9c\xe3\xd4x+\xcf\x9c\xcdA~\xee\x0b\nqh\xa2\xabg\xfd\xcdOn\xa6\x1b.>\x0f\x05\xd1Q\xba\xc3\xd5\x89\xe3\xbb\x05\xdc\xb2\xcav\xb4\xa4\xa3W\xac\xa8\xe3ko\x95H\xd6T\x13\xd59b\xa3\x04v\xb5\xec/\\\xdaL\xea\x9e_\xa2</>\x86\xe74J\xe9c\xf9,\xc9\x08\xfc\xa0b\xbcw\x92\xcae\xaf]mqi0\x10P\xa6\xdd\xd5\xb0\xe1\xab\x906\xec\xce@\x1e@Y(p$ABi\x81\x95\x80\x9d\xdd\x88\x935\x9a\xc5\xadh\x12\xd3\x953\x99C\\<\xba\x8f:\x03\xa3\xef5\xaa\xcc\t\xc2\xf5\x9c\xa5Zk\xc1\x16\xff~\x98\xff\x93-\x87\xe0\xc1\x1bk(\xad\x89\xd7\xbf\x0c\xbe\x0682\xff!\x04q\xd2k\xa8\x9c\xdal\xf3\x10\xd2P{\xbat\xd2z\x03\xd8\'PV\x9bm\x15\x17\xd4|\x1d\xf7Pa(\x99\xf4i\'0\xb3\x89\x88w\xc1\x1e\xf8?G\xa8\xe3\xa2\xdf\xc4%\x90R\xc3\xbeP\'\x85\x01L\x06\x11\xb65\x9b\x08Q\xdd\x13\x03n\xd4\x8df\xd4\x9eK\x808p_\xc9\x12\xb0\x1a3\x8b\xf7\xb7`\rC\x9b\xdd\x06W\xb7E\x985\xaccj\xbf\xae\x9e\x0e\x82\xf4\xac\xd4\xb3\x16\xed\x07\x87\xc7\x92\xd2;\x06\xe2q\x0c\xed\xab\x01PT$K\xfcc+\xcb\x8f\xe12\xec\xe3\x92\xb7\xc3\x8dSS\x1ds\x11\xf6\x10\x9cp*\x1df@F9u\xd1OFb(\xbcs9!\x91\x96\xfdk\xa1\xf4\xa6J\xf1\x7f\xb2\xd4yjJ.LqR)\'I\xc2\x9agl-\x16I\xe7\x94\xa4}l\x0c\x808\xa4\xb6\xe2`\x98/\x92/\n3A\x89\xf6\x17\x1b3?\x03\xfd!\xeaw\x12_T\x9e\xdf\xf2\xe7\xbb\\\xb9\x9e5y\x07\xbb\x14\xef9\xb9\xd7\xe8\xc8^\x8b;\xbdP\xa5\x1f\xc7Tj\xa4S*\xf0\xa7c\xafB\xa9\xe6\x96W\xa4OFO\xd9{\xb3\x9c\xb2U\x13\x85\x8f\x1c\x1d]\x05aX\xe0\xbeB\xf4\xf4\x9aKfA\xc2\xe5\xe18\xf0\x90\xc3\x13\xaf\x83A\xeeM+\x81\xc2l\xc1\x9b"k)[\xeb\xf1\x9f\xe0)\xa5&9\x934y\xc7\x08\xe6\xa4N\xe8\xdf\xb4\x92\xff(=\x98\x0e\x93\x0bz\xd6\xee8\xc1\xd2x\xc8\xa1*\x90\x8d\xa8\xa9A(\x9f\x07\x07x\xbb\x05\x87\x99\xa0\x17S\x1f0\xe0\xa8\x7f\xc6\x0e\x84J\x1a\xf6<\x96\x136\x86c\xe5\xadB\xc3\xe2\x8f_&\x9dI\xcb&#X\x8e\x84\xea\xf3-\x05~(\xc2\x85\xff\xb5T\xce\xa9#\xe9n\xaa@\xcd\xa3\xb0\x90\xe0\x17^\xed\x15C\x1e\xc1Y\x86o\xce\xbc\xe9>Ty\xea\x07\x98\x0b\x9fNs\x99\xd1G\xff\xe4T\xaf\xfde.\x0b\x7fy\x80A\xb2A\x8b\x0b\xd2\xcce\x13Y\xb8\xa00#\xc77e\x1b\xd8\x0fw#K>\x02;}T2}\x8a[\xd7q\xa6A\xea]\xd4l@\xbeZW@\xa9\xec}\xe8)$o\xeb\x89\x8d\xca\x19\x9awS"e\xf9V~\xc2T=\xe0q\xed\xa7\x9f\xc4\xb1\xba\x97\xefx\xe9\x1en\xa6\x9a]\xd7\xe6\xea\xf9=|\x1d\x13ga\x01\xa8\xe5\x03\xab`\xe7\'\xc2|\x90\xce\xbb.\xfc\x81{\xe3u=\xe1\xa7#\t\xb4\xaf,q\xb9\x06\xbe$\xf4\xd46\xa7\x87S\x1a\x9a\xb3?\x1e\xe3\xee\xb2\x9bK\x90\xb1\x9e?U\xd4\xf8\xf5(D\xa2\xc8\xb8\xb9\xc7l\xb7\xdc\xa9\xe5\x9f\xa8\x16(\x9a\xcb\x0b3\x84#\xde~\xfc\xaf\xc3r\xf5 xn\xe8fN6\xc3\x0b\x82\x1d\x17\x81\x9a\n\x152m2\x7fAiC\x9aQE\r\xf6\xf9\x10\xff)\xdep\xf1\x8d\x04\xd8\xcb\x85,)\xf7\xbfC\x13p&\xf8\xf7>\xb6.\xa8\xbb!\x93_?\xa9\x1b\xe3\x11cll\xad\x94;\xff\xe7\x12\xd5\x01|\x1bO\xb9\x1b:\x18\x05X3n\x80\xa8N\xb1\x1al\x8c}\xe0\xd6\xc9o\x88,,q\x15Lp2\xf7(B\x9c|\xb9\xecrB\x8c\xbak\xd6k\xfe\xe5\xf2\x8d\xc7\xbf#r\xb5\xf8`\x00B6\xfd\x82\x04\x18\xecC\xbb\'Hb\xf2m\xb7\x01\xef4x\xbe4h>a\x1b\x1c\x19\x9d\xfb\x9a\xb9.Z\x9c\xae\xac\xfe^V0\xf6\x8b\x01mz\x19\x95A\xb9\x02A\x7f@\xe7\x83]\x9c\x12\x05\xc8\xde*R\xc9@\x8fvP[r\xc6\xec\x10V\x8c/\x10*\xa5\xf8q)\xa7\x99\xbd\xe7)$w`\xba\xc2[\x01$r\xca\xd5)\xf3\x0b*\xca\xb4m\x01\x8b\x8e\x80\t\xcbd\x0etA\xcd#\x18\xfeb\xdfJ\xa0\x16\xc9!\xac\x97\x04\xbe:c\xd0\xc08)\xb4\x91!\xceM\xb9-\xafC\xd7\x81\xb7m\x86eG\xe8\xc22\xf9\xd75\x0c\x9b\xd7\xd9\xf3)\xb60\xf6\x11\x9a\xbb\x10C3`w\xda\xcf5\x8d\xd2\xc6\xfb\xe5\x90{\xc7\xd0\xeeo\xd8\xa1\xc5\x8b\x9f\x1a\xcc\x9c\x86z\xd5{\'\xb3q:[z!\xc1\x80\x96\x89\xb3\xbc\x9b\xb9\xf4\xab\xda\x13\x95&\xde9\x97\xe2\x91\xdf\xfe;\xd7\xfd\xde\xde\xca\xc5&\xe2\xc4\xe2\xe7\xfe\x91$\xf4\xa5\xd0q\xb2P)\xf5\xd9\x01a\xf6:Nz\x06\xdd\x15\x8fm\xf3_.A\xd4\x81\x88\xad7,\x06\x9f\x7f\xd7k\x82t\x1f\xc1q\x14\xe1\xd3+\x8f\xe4\xf7\x8a\xe8\xdePD\xcc6\x1cR\xc1\xdc\xfbh^VInw]\xee\x17\x9d+\x08\xbc\xcd\xc8\x7f\x84\xcb\xf2\x1bZ\x8ae\xb9Pm\x92\x8eC\x02e\x8d\x99\x12\x96\xe4\x0f\xf0C8/N[\x15\xfd\xa1\x91\xdd\x19r\x8b\x84\xdbK\xb4\xeb\xd5_\x83KM\xaa\xd0A$\xf2\xbcm\x01\x07\xcb\xc6\xa5\xb0\xdb\xa1\x1al\xca\xd0\xe7\x0e9\xe5\xfe\x1eg\xba\x08\x08\xc4\x9dv\xd6\xb8(\xb3\xe0\xab\xe2{\xa0\xd8Lh\xc5=\x9bY\xf5\x80\xeb\xb3\xb8\x8b\x99k\x98\x92\x0b@1M9W\xf6\xcc\xd0[\x9e\x9c\xd1\xb8\xb9\x7f\xb9J\x10\x7f\x08\x07\xc4Zu\x14\xa9?H\x9d\xee1e\xab2\xe2\x03\xdej\x9e\x14K\xd7\xc5c\xae\x9f\x12qO\xa1-\xd6\xd5\x84\xfe\xd9\xf5\xfc\xb3>\xbfQk\x06f\x8e{\xd0?iN/Ybq\xc5\xa2\xab\xfcA\x8d\x92 DB\xb4,\x16\x87\xb8\'\x88\x82\xd6M\xf3\xc1}\xbd \xf8\xa0\xb4\x93?\x04\xdaL9\xa5\xe7\\HjV\xe3d\x97\xa0\x8b\xd4\xbd\xc9\xee\xd5\xbc9\xbex\xcbb?;\xd6\x16a\x8f@\xfc:\xa7U\x03LIm\x9f4D4\xf1\xd9\x05\xeb\xd3\x96\xebd\x91q\xca\x9b&\t\xef\xa0\xc4\xe7>F"\x18\xc8A\x1a\x97\x9e\xad\x83\xcc\x06\x8d\xbc\xb6\xda\x91I\xf3\xa6o\xfa\x80<:\x045\xa6\xfe\xe5p*7\x10\xd2\x02\x1f+<VP\\Y\x02u\xc1\x06\x18$\xa8\x1c\x96\x8fi%\x84\x9b\x08\xe7\xdf\xea\x81\x1d\xa6~\xe4\xa4+z\xe9\xa3x\x0c\xa8G\xbb\xf6rs]\xc97\xbe\xec\x9a\xb5\xdaz5\xe02\xa4\x98\x12\xf7\xd9\xaa\xdc\xbf!J\xc2\xb2#?x\xd6K\xc1|?\x1c\xae\xb7\x98u\xa0\xf2c\xdc\xbf\x03Z\xc7\xe8\xef\xbat\xe2&\xd8\xbd\xab\xafa`\xd6\x8f\xe2\xcc\x9f\xc0\xcc\x10\xa2<\x90^\xa0J\x1d\xcb\x7f\xe9;\xce\xf6\x96rG\xa2H\xc9Q\x97@(\xe5\xf9\x84s1\x95Ca\xcb\x9f\xf8\x02$\xeb\x92\xa1\xedS\x9a^I\xf8\xda6\xad0\xc9z\xcd\xa6\xf1\xc8M\xf7\xdaE\x89^\xd3\xc2\xeb\xfc\x91\xae\xe7\xe8\xd4i\xfe\xef\xb7\xf1\x04q\xc4\x97\xf9\x83\xde\xe7\x83\xa2_~\xd5\x1e\xae\x15\xdc\xe6A\xed\xea\xa6\x0f\x18\x96w\xa9\xc1\xca\x9de\xe8\xa8\xa0\xa7\x81\xc6\xf8\xe0t\xe4\x93\x97b\xd9\xa5.$\x83E\x13\xca{qN\xa1\x1b\x80\x16\x1bk\xb1I\x1f\xb3<c\x87\x89\x9a\xbc\x1f\xbb\x12\xcfZ\xb0\xbc\xb43\x0f\x86\xf0;t\n\xbfR\xa0k\xdf\xfc7\xe7T3=\xfc\x1aA\xf8)3\x9e\xb7\x07\xa90\x08\x0fN\x89x\x87\xb7\x14\x96\xf5v]+\xbb4\xb3b\xba\xaf\xbe\x08\xd9\xd4\x1f~\x05O\x0c\x813dm\xd9\x83\xd1b`^\x98\x9b\x9c@x\xf7\xa3\x88\xc2(\xf5\xdcV\xbdGWMHF$\xcc\xfe\xa8\x04 \xed\x90J\xd0\xcb\xfa\xcc\xfd\xc9\xab$\xed\xf7\xb8?XI0jd\x12Jd\xc6,\xda\xbc.p\xe7\x9b\xa4Ud\x08x-\x1d\xde1\\\xa2Hk\xce\xdb\xb1.\xa9X\x8d=r\xa05\xbdJw\xeb\xe5s-0\xe7/\xa1x\xf4\xaa\x8eF-\xce\x93\x90\xf7T\xbb:!\xd0\'j\xec\x8c\xd2\x8a\xfd\x11\xfbY\xbbdcB\xec\xcd\x83/\xe3w\xab$\xee\x12\xd2e\xde\x96y\x81\x88\xc7\xeft\x9aW\xc0a\x98\xaa\x07<\xc9\x01\x19\x87\xa0:N/q\xcfR\x0c\x12\x1f\xd3Q\xb0\xb8\xcaS\xe1\r\x19\x8al\x93~\xb2\xc6\xb3\xbd;\xd5\xd5\xa2 \x15\xf2#\x86\x8c\xde\xe8\xd8\x90!\xec\x86\xdb\xa6\xe0^\xee3\xf5bDG\xb4\xb3\x05\x83\x05\xa6\xa3@\x8bP\xee\xf1\xcf\x9e\x8a\xd1\xe3\xd7\x04\x9c\xac\xeb\xa4|\xea\xa2\xe1D\x11}\xefO\x8f\xe7G\xf1\x81\x8f\x7fd\x1a[jw\x99\xbdI\x84]\xe6r\x9c\xfcQ~\xae\x1f\xa8\xa4\x0b\x87\xa3\xe9I\xf4|\\\xe6\x08\xfe\x8f\xb1;\tf\xe1\xdd=\xde\x97@MPf\x16\x11\x08\xa1D\x05\xad\xbe\xe7/O\x97v\x8a\xe1a\x15[\x18\xb9\xa4j\xa5\x00G\xc2\xb1\xfdx\x9a\xae\xe5!\xbb1OBB\xab;\xc3\x92\xa1\x97\x06\x8f\xae%\xad\xbdg\xbdt\xb1(\x80`\xbb\xe0\x16\xe6\x12u\xb3Z\xf2A\xaf6\xb2\x96\x06\xce\xf5\xbd\x8d\x85Yj\xb6^\xd4\xfds\xebV\xdb\xac\x9e\xd6$\x9d\xce@\xcf\x7f\xb9\x88a\x06\x9c\x9bc\x11\xed\x83)a<Jb\xeb$)\x00\xa0\x9a\x93\x1e\xb9r\xcak\xc4\xcd&^x\xbe@\xd7~4C\x04\xea\xc0\x03\xa8\xe4Q\xfb\xd9\xcf\xc0A\x14^\xbchm\xce\xc7\xbbm\\o\x0f]\x9d\xdd\xdb\xe3]\xddi\xc3\xf4:\xf5\xb4\xff\x18IV`\x12\xf8\x1c\tjd\x05C\xf8\xf1a\x88\xf7\xbe_]\x01\xc4\x0bG\xf1\xeeC\xe1\xc9\x88\xb4!5\xbaD\x1b6\xdcm5j\xa6\x7fR0\xf1\xce\x03\x98\xec\xb9\x1a\xe1QC/\xa0\xf5I\x1e\xab\xea\x0b\x92F4\xd7\x05\x8f\xc7\x96\xc7\x06m\xd5\xd4\x1bYn\xa8Q\xacv\xb0\xb0\x8f\x11\xfa\xc8\xe8\xf2w\x1a\x98z\xdcw\x82\xafNY\x92h\x02\xa2\xdfg\x0b\xc9\x9d\xa6\xe6\xa8lo\x12\xc5\xdc\xf0=\x88\x98\xf7g\x00\xf8\\\xd4\x15\xb1\x97R?\xbe5\xc3L\'\x9fe\xec\x98\x12\xb3\x0e\xf86\x14`\x12\x01dd\xda\x1f\x88\xa1\x7f\xc6\xda}3FGHM\x8f\xe6\xf8\x86\x04\x06\x05-\x7f\xcd\x86\x9d\xaf@\x1aR\xd4\xd4EP5\x10/\xe0\x19V\x93\xfe\xa7\x96za\xf9\xf3D\xbe\xf1\x0f\xe5\x92\x87Z`GF<\xed\xc7\xf4\xb60\x95=\xc2\xd9w?\xd8\xa2\xcc\xad\xa7\x8b\xc9\xfc\xea\x88\xf1Dc\x07\xf3k\x7fk\xba\xef\xd5\x8e\x81\xabIo\x9f.L\xd9k\xf7\xd7\xa4\x80\x14\xde\x1bQ\xe641\x94\xbe5\xc15\x1e%i\xc1g\xab\x87\xa1\x7f\x0b\x81\xe7J1m\x164\x85\xff\x8a\xc0\xeeV\x07p]0\xd1\xd0\xce\xeei\xc0J-\xa1\xf1Eg`b\x148\xa1q\x00BO\xc3\x9b\xb7\x19-\xb1\x00\xd4\xb2\xb2:\xc2^\xb4\x9ej\x99\x83q\x12\x9b\x02I\xa5`z\xf8\t\x10\xf0{\x86V\xf5Z\xe80\xde\\\x84\x9e`\xceg\x8b\x7f\x1a\xb3l8\xc4Z\xad\x97K\xca:\xc1\xcd\x06\xf7I\xb3\x80f\xc4\xben$\xeb$\xd9\xb3\xb1\x15\x06\xadY\xa8C\xaev?F\x84\xe9\xb8\xe7b\xce\xf5\x01\x94\x96P[\x154\xa7\xef\x84\xe14\x9e\x9f\xc2\xce\x1f\xfc8>@\xbb\xce\x97\xd4\xc1\xbbZ?\x8c@s`\xdfU\x02\x86\x17\x12\xf7o\xcf:\xd5\x94\x9f\x03\xcb\xbe-Q*\xd1\xb9\xaf\xa4\xee\xda\xf3\xb2Hk\xb3%\x17f\x04K\x06\xe10\x88\xcf\x19r\xb2\x90\x17\x82\xe9\xc22\xff\xe4\xf7S\x0b\x10\xe5\xa9p\x80\xcf\rq\xd6\xdd\x15\xbe@0r\xed\xd6\xed3=\xad\x08\x1e\x90W\x1c9\x81\x11\x1e\xe2\xe2\xef~\xac\x7f>g\xa2_\xf8r\xecI\xd9\x0b\xb8y\xb4\x83\x12\xdcC\x8f\xce\xeb\xae\xc9\x15\xeb\x92\xcb\x06\xc0\xfc!\xd5\xd5/5\xd7I\xc5\xe5v\xf8\x0eg\x15\x8b\x97\xea\x8d\xb5w\x97\x90\x06\x9d\xaf\xad\xd3\xe8\xd3\xeez`4P\x15\'\xbbS\xb9\xf8H\xf6{\x7f\x90\x9a\xa7_\xba\x16+\xd9\xdb\xfd&6\xab\'(\x14\xf7a\xef@\xa6\x99\xc1\xe1@K\x14=\xee\xf6\xcb0\x9a\xff\x84E\xa1I\xabv&\x1d\x81\x89\xac\xfd\xfcA\r\x1c\x92\xe3,\xb6\xcb\x08kU\xa2\x11\x08iT\xf8\xee\xe7|*\xf6s\xb2BT \x7f\xfbbDmi\xae.c-\x9f\x84x\xe1\xf2\xa6\x89Lf\xc3\x11w\x9c\x99PW\xc1\x08\xcd2t8\xf1T\x1aW\xdd\x07T\xca\x14w\x17_0{\xcd\xdf\xe8o\xb3\x14\x97O\t9\x91\xfbvkY6\xd6\x19\xf9Z\x1d\xe5\xe0\x15[\x94\xf9]\xa8N\x1e\x08\xf4@\x15\x88\x9bm\xaa\x94\xec\xcd\x9e\x96\xf0\xabC\'^\x1b\xa3W\xc9\xd3\xb9g\xaf\x89\xfb\xee\xd4\xe6V\xac\x13\xd5,\xf7/\\((\xce\xf1\xb2\xf0\xdb\xcbGI\xc8PH\xf4\xd6\x15h\x15\xe6\xf4!\x17\xe0gLi\x17\xe9\xbaH.\r\xfe\xfb\x15}M\xdc\xdfDxH\xe1j\xcb\x14O\x90\xdf\x81\xb0\xa7`\xc0\x0c\x82\xc8\x9a\xc1#\x97-\xea\xe1\xb5\xf7\x19p`R\xbc\xd0_o\xc1\xa2nfPA<\x97\xe8/|BZ\x11\xbe}!P\xf0\xfe\x19\xa2L\x06\xe9\xc6\x8d\xa3\xe8lC\xd9\xfd\xeb\xeeS\x01\x18\xab\x0c\x18\xe8\x9d\t\xdf\x9e\xf7\xd0\x95\x94 B\xef2\xfb\x98RQ\xc9}\xdd\xe4x 9&P\xa2\xc2\xb4_\x97\x19\xf1\x01q@\r\xba\x07\xf1T\x89J\x7f\x13\xc74\xf1\xe0\xf1\xa4R6\xd5\x8e\xa5\xc4\xcc:\xd6#\x01,`Nn\xb5\xa1J\x0bW\xa4\xe82\xd3\x8c\x01\xb5\xfd\x93\xb5\xd8J\x06\xa3X\xfe_\xfa\x89!\xce\xb7\xaf\x9bj!(\x98\xa2\x15\xa5\xde\xe0\x00\xe3\x95\x87vH\xdd\xa7\x03\x7f\xe2.\x8e\xff\n\xbfb\x19\t\xa1\xcf\x00\xd7y\x9b\xac@7{\x87\xa71\x99H\xf1\xde\xafYh\xafV\x96w!\x80N\x83U\xb7"\xceQ\xdb\xfc\xbd\xcbx\x16\x9f\xb5V{\xd1h;\t>@-\xff,\xfa^C;@.^+\x9c\xb2F\x0e\x87$\x1b\xabV[\x96\xd9\xf8\xf6N\xa7\xe85(\x91\x95/!,\xae\xc3\xc2\xe2\x9c"6\xfcx[M\x99\xd1l\xdd\xd1Y\xa5[\xa6\x85X\xb5T\xc3\x9a\x8e\xd3A\xd4\x12\x0c\x08\x94\xb3\xd8\x1b\xcd\x02~\x18Y(\xe7\xd8gl\xda\t\x1a\xe0&\xbd\x08}\xff\x17P\xee\x1fa\x9bB\x8d\x8f-n]V\xd7\x9f\xa4\x93(O\x15`\x1a\x1c\xd0(q\x95\x80\xef Y\t\xdf\xfe\xcd\xaa\x1fr\xb29<\xc1GEG\x06f\x17\x92\x98\xd3z\xd9U\x86C\x13\xb3`\n\xf0\n>#r\x14\r\xccg\xfd.$k\xeb\xe8\xea\x88\x8a\xa6\x87\x9d\xb8\xb39Q!\\mBdoG\xc3\x95\xba\xaeT\xd18_h\x03\x0f\xfa\xeel\xd7h-\x89{\xc1\xcb,\x8a\xa3\x8aQ3\xa7^,Z]1Gd\xc66\x9c\x00\\\xe4w\xbcdW\xca?\xe7\x8a\xbf6p1\xe8\n@\xdc\xd8\x8b\x8d\x87\x929\xe0-*\x8b\xe6\xd9lv\x80 7\xd6\xdf\xc7\xf4\xb1\xca\xb9\x80\xb7ld\xfa\xd1D>\xdfE\x1c/\xb6MFkj\xcc\xd3"\xf7N\x17A(\xa1\xd8\xb5l\'\xb7\x01Q\xecN\xe3\xf6V\x9be\xb2<\xa9p\xd8\x85\x15\xa0,\xcc.'
-ll1IlIll1I11l11l1I = b'\x06\xc7\x06c\xa6:<RH\xc6\xaeR}\x16\x8d\xec\x0f{\xeb\xf7\x9f\xd2\xbb\xcb\xf9\xe3\x84\x1c\xd3\x91D4@\x9cR\xed\xccf(\x01\xdaF\x10m\xa3\xef\xfd\n\x14\xea\xaf\x1c\x1cD\xbd\xe3\xc0\x01fl\xec\xb7H*|\x1c\xaf\xc7\x1a\xd6\xfbj\x86\x1f\xed|\x19\xbc\xb4\xd9[\xce\xd3\x8d\xfa\x9c\xbcE\xdc,`\xda\xae\x04\xecIh\x96\xcb\x068rw\xb5\xcc\x9e\x1b)\xc7\x1f<\xa9{\xd9\xba_\xf2t\x0fyfi\x04W{\xaf\xeb\x05\xccW\xdb2FD\xafh\x85\x1c\xf7W\x13L\x82\x84\xa0w!V\xffF\x13\xd7\xeb\xd7\x17\x87\x86d\xe6\xb3\xd9\xa4QuW\x8e>\xb3\x85\xb7k\xb7\xae\xdc?(taq{\x88p\x82\x14\x19\xa4\x90o\xaf\x90\x81;\xd7\xfb\x7f\x9d\x80\xa4vu=\x81\xecw\xf5\xf5\x02\x96&\xbe\xb4\xf5\xa8\xbe\xf5\xb9\x8d\x99\xd6\xc4\xbf\xe3LB\xf4\x99\xec\xc7\x99\xe4r\xdfq*\xe4\xbcy_,\xb5\xec\xbf \xbd\xb4@e\xd5J\xd9\xdc\x11\t\x9f\xda\xb2\xd65)\x17+\xe6\xed\x9aG?\x10\xe3n\xb3`\xaf1\xbf\x89\x91N\x19\xe5\x7f7t\x99\xc6\xcf6\xa5@\r\xde|+\xc9B\xb3Z4d\xa9\xa0\xfd\xcf\xf0\xa4Jm\x14e\x81l\xfb9\x1a\x97*5\x9d<\xafB\x9a-h\xaaV\x96\xf3\x80N\x89\xaa\x94.\xeb4\x8d\xd1m\x01\xe8\xd5\xa7C\xcc\xc5\x9a\xed\x8bzv\x88;\xe6\t\xaa\xe9a \xcb\xad\xef\xfb_?d\xdfbd|^emYj\xa8\x1dcn\xc7\xf4\x12\x05\xa6\xc4% \rG\xa2\xbdIm\xe0f\xe9\x8339\xfa,\xafu\x1b\xb6\xfa\xbb|\x11\xa8`\xb941\xedX\x9d\x1eA\t\x01\xd6\x17\x95\x19\x8fu\xa6\x81\xad\xaa\xa8\xcb\xf4\x15\xbb\xea\x9cPg\xb6Zg\xc9M\xdd\x8f:\xe1Pg\xeaX\xb1\x1cS\xb7\x91&\x08\x90\xd8d\xf4tz0\x16\xcfv\xf4\x9aN\x9c\x91\x9c|6g\xad\xde\xdbbr\x8e\x90\x8b\xd2>\x05\x02\x04\x9d\x81\xcf_\x97\xe9\xa3tCh\x12\x8b\x90\x9c\xae\xabL!T\xe4vht\x130>\x9e\xf8Pe\xf2\x84\x19Rp\xa0\xfal\x1e\x0c\xfd\x91\xa6\xf90\xcf\x1bN\x1d\xb4\xb3\x9c\tsNo\xad\xf6[\x9fDr\x8b\x92\xcbn\x80\xc8\xd3=F\xb0\xc8\xf5\xbf\'B I\x96\x14-\xf1\x078$\xa0\xbf\x13\xaf!\x9b\xba\xda\x90\x9cP\xd1P\xb3R\n>\x9e6\x1e\x199\xfe\xd1\xeb\xb6e8\'\xe9\xfd\xb6"d\xef\xd6\xbb"\xa4\x82q\xf2\x8a\xb4\x17/a"i\xcau5\xe9W\xe3\xdd\xfc2\xed\x16\xed5h\xe6F\xa1?M9\x02\xa0(0\x86\xba\x1bb}%#x\x9a\'\x8e\xb4g\xfd\xb6\x0c\xc5+[\x8e\x80\xce\x89f\xcb\x87/\x0b0\x8d\x82\xaf\xad\xa4\xba,\xa9\xee\x81\xf4\xb9\xa0\xaa* \x9c\x0fo\x04B;\x92\xc972\x86\xa6\x82\xb7O\xb2!\xd4S4\xc9\xcfV\xbamW\xb4\xa8\x81\xda\x99\x94\x84\xf6\xb0\xa1\xcf\x9d\x11\xbb\xfd*k\xd6\xd4\xff\x9cA\xae\xcd\xffi{\xb1}\x0e\x18H\xda\xf2\xc6\x0b\xe8\xa6\xa2\xf5\xa2O\xe9/\xc5\xaf\xec\xc26\xe4\xd933\x07\xb9\x0c\xe2\x1f\x04\x82\xcb\x16\xf5\xbd\x89\x0bK\xfa\xeb\xb7\xc1\x80\xf2"\xa5\xb2\xf9\xd7\xa2\x01s$~j\x1b\xf0\xdcN=\x84XrtO\x82\xa2\x85\xe1\xa9)\xf1\x89.\xc4\x00wwr\x89\xe9\x88\xde\xf0\xa8\xd4\xeer?V\n]9\xc3]\xda\x95\x875\xaa\x9c+V\xa6\xf7.I\xfb\x974C\x0b\xd8\x81Y\xeanH\xef\x02`\xdc\x8d\xc1\x0f~\xaa`a@i\xdcG\x1bC\x03-ic\xfa"p\x98\x02\xb5l\xd9m>\x1f\x10vg\x1e$\x06\x1c\xe2\x94\x07\xc8\xa7\xf4\x1eLn[\xb0\xb7\xa3\xa4\x9c\xf1(\xb0i-0\xea*\x12\xa1X\x9b\xc3\xd7\x89\x0c\x81r\xb8\x81\xf7x@\xd2\xd1dg\x00\xd3\xb1\xdak\x8c\x98\xec\x9b \x0e\xd4\xa3f\xec\xdas\x1c\x9e\x8b\x9d\xf1\x99\x1f\xf3\x87<o\xb31\xdf\xb3\xfcB\x1f\xb5\xfc\x1d\x90\x017\xef\x11\x89\x10\x08\xae\xbe8\xae$\xa1q#\xbd\x8d\xd0\x8d\x92\x1d\x00\xc4\xcb9\xd6\xccS\xfbW\xe9\xe8\xf2\xac7h\xc8\xc5\xca\x9a\xf6\xacnF\x1e\x0e\xe1\xe0;j\xdbt\x15\xac\x12\xf6\xb9v\x0f\xc7d\x9e\xcb\xc0j\xcc\xa8\xda\x18\x9e\xee\x137\xe6\xcb\\\x13\x98_>8\xe5\xf1a\x87\x86B\x04Bj\xe6\xf3X7!\x0c\xec\xfc\xcf\xb8R\xde\x9a\xdf7\x14FXnf\xfdNrn2uSgiIA\x1e\xde\xe8\x02d\xac\xc5\x86t\xfa^\xf4g\xdf\xe8\x8c7S\xaa\xf4w\xfc\x96\xb6\x02\x94\xed\x88/)\x18\xdd\x7f\x89\x1f\x11 B3\xe4\xb2#\xe6&\x94;"\x96\x16_\xf0\xe7\x05\xc0\xa9\xe0\xbd\x7f\xbaj\xbe\t0\x85\xe28\xbc\xa6\xaf\xfb\nC%\x1e0\xe0\xf9*\xfb\xb0\x96p\xa4K\xe2\xb2s\xc3\xde\xf0\x81\r\xe8.\x8dK~\x07\xa1\x8c^@\xf95\xc5q\xd3\x1e! \x92 h\x8e\xfc&\xfa(\x94\xe2\x91\x12j#6\xb3\x12\xda\x91|\xc5\x13\x89N\xb4\xbe\xb3\xbf\\\xdcY\x9e\x1c\x87OkW\xed\x12\x82|Q5XaV&\x8f\xc8\x85\xbb\xf3\x92B\xd4\xb1\x9e\xa3\x0cw=Zb\x8f\xc9\xc2\xf3\xd7O\xdcS\xcd*\xb645\x0c\x13\xee\x16M\x02\x0f\xf2\xc4\x18z\x99\xbc\xb15\x99h\xa3\xef\xe3k\x1f\x81\x07\xa3\x8dX\x07V\xe1\x8f\x827Y\xd6J\xcb\xb8;\'#\xc4]\x1e\xcd\x05\xfe\xf6S\x887\xdcR: \xf6D@\xb8\xa6\xdc\x9f\x17TPy\xca\x88]\xc5\xc6P`B\x84\x8b\xb54\xb1#[\x87O\xb9\x1a\xbc;\xa5_b\xd2q+\x80\x8bM\x01]@<\xad\x8a"\xef\xe7\xc9\xaa\xd2\xf4\xc3\xd7\xb2\xe2\xa0\x04Z\x12\xc8\x87N\xa2!@\x1b0g\x11\xe9Ybf\xf5\x196\x19xT\xd1\xfdc\xac\xfatn%\x95\xe1\xa2\xce\xb8\xd2;0\x08i\x83w\xc2A\x03\x14F\xe6\xa7\xb2\x1d\xc3\xf9JU6\xbd\x02z\xb4I\xd1\xf8\xd8\xfa\xc7\xdc\x0c(\x85\xcf\x9c\x14\xe6\xc1\x1a\xcf\xa32a\xfb23\x9b\x1c\xadsY\xfe\xd6!McKs\x0eA/\xd0\xed\xc4c&}\x90\xbf\xba\xcf,\xde6Ck\xda\x02]\xecV[{\r_\x16K\xcf\xf9!K\xa9J%\x8c)\xe0\xb4\xf9bk\xc5\xf5\xa7\xaf\xd1\xd1\x19\xf2\x1cGK\x1b\xe7\x7f2Wv|0\xef\'\x93\xe0\xf7}\x0b;\xb5M{<\xa8\x8b\x00Y\xc4R\x9c\xd6\xec\x82\xbb\xd9\xa0L8\xe2\\*B\x8ab\x8d1\x12[\xe2Y\xe6\xd1\xae|\x07\xa4\x98\xa2\xe3\x0f\x8d\x8f\xb1\xa6E\xa8(Z\t\xae\xc1\xe5f\xc1\xc9NK0\xa3\xaez\x93\xe3\x9f\xe2\x02\x955|^\xb8\x0e\\:Q\xdcl\xf5\x9d\x95\x95\\\xdaG\xea\x9b\xfdW.\x00\\\x15C^\x9d\x02\x05\xaeM\xf6opYQ+1\x10\x94*~\x8c\xa3\x80\x8br(\x07\xc3$\x02\xac\xbbm\x8aW?\xc5""\xc28\x9f\xa9A\x01\x888\x9b\x00s*\x88\xebb A\x8d\x0ft\xc0\xc2D\xb0\n\xe5\x9e\xe0&\x14\x9d\xc1\x06\xe6\xdb4MS\x04\x19\x15\xde\xae\xf4B:\xa5?{\xcb\x80<\xc9RH2\x10\x1a\xeeL\xd0\xfa=2x\x1a\x1f\xee\xe1\x18;\xb0\x92(D\x82\x9fer\x18j\xff\xc7\x80\xd1\x01\xc77\xfa\x83\xbc\n\xc0\x06\xfe\xa4\xe7\x1d\x00N\xf0Z.\x89\xac\x12:\x9b\x80\xab\xb3\x993\x1a\xd6\xaa\xae,\x04u\xf0\xd6\x99\x94\x9f\xd1nj\xaaQ\x93\xcd\xaf z"h\x1d2k-?\xb3\xd9G\x88\xa470\xc7\xc7j\x88@\x91\x813<e\r\x07oN\x8a\xb8\xea)\xa7^\'\xa3\xb7|\xdc\x9f=\x1f\x0e\x98q\n\x03_\xaeW2(P\xb9\x14\x86\xdc\xbb\xffUc>\xe7\x0f\xea\x7f\\\xbc\xeaMO\xb9\xbd\xbb\xbb\x06\x90\xbd\xa5\xd2\x07\xf2\xaa,\x07\xbb\xe2@\x08\xb9\xca\xf5\xca\xe7\x97\x97\x01\xd8\xe0\xb8p\xcc\xcb\x08\xd3\xed\xabO\xe1\xfbt\xe8\x1cs\x05\x9f\x11@\xf2\xc5\x05)E\xe5x\xb1M\xca,:\x8d\x02\x8a\xfb\x0b\xe43\x1c?\x07+\xb22\x95\xb6!\xd6\xe2\xd5\xc9L\xbe\x1bXO\xcc\xd4Q\xa4\x8f\xc7\x99\x00\xb02\xe7Z\xeb\xbc\xaa\xe1Y\xff\xea\xc1z#\xb4\xe8\xeerc\x0b_2\xe1h\t\xcf\xa7\x82\'<-X\xd6\x8f\x12\x94\xf0\xce\xc8\xd4\xf6\x18"\xe3_Y\xea\x90]\xf7\xeb\xc2\xedU\x0e-r\xa2~\xbff\x0f\xb8\x8a-s\xd0\x91\xea\x03\xe97\xab+\xf3\xce\xcelM3G}w\x9c\xed\x94\xb5\xce\xd8n\xdf\x07\xa0\xf1\xf8\x84C[-\x13`*\x0c\xf5\x02,\x02 \xa0\xc82ZE\xbak\x9f\xc3\xcd\xf3Y\xbc\xaa\t\xb7\xcaxv\x91\xe6\xc2\x08-\xcez\x00\x8f\x1b\xd2\xa7\xa4\x1f[vC\x87\x18o$\x7f,\xb3\xe0\xafo\xfe_\x05\xc0X\xcc\x84\x02\x99\xf4Uv\x84\x0e\xcc{\xca\x05\xd1a\xcc\xa2\xba\xa6\x9c\x85\xcd\x9f\xdeP\xa4^\x81\x05\xbe\xc6^<\xbe\x19\xfcP\xdb\xe3\x11c2T\x8a\xc6|q\x94\xa6e\xae\xe9jKu%\xca\xd7\xfcp/\xd9\xa0\xf2\xa7\xc6c\x9b\x9e\x83$\xdfq\x9a6\xf8u|\xa8\x88\xbd\x86\xcb8\xdd\x93Y\x08~v\x94\x81{`*\xa7GF\xb1@\xed\x00[e\x04c\x9a\x06t\x90X\xa0\x9a\x00\xa9\x89\x04\x8d#"\x19\xb2A\xb0\x8b\x16&\x99\xaaB G\xa8i\x93TW\xf3\xd7z\xa7>\xf3\\\x95\xee%p\x10\x19\x1b\x12\x8f(\xbd.\x1c\x99w\x0f\xd4jW\x89\xbc~\x89"\xf8\x96Gx\x13\x15\xcd\xc3\x06\x1b\x13\xc6\xb5R\xbbg\xbb\xd3\x02\xaa\xff\x89\xb9\xef{|\xfdu-f\x17\x81H\xc1\xab\x8eL\xef\x00\xa9\xbd\xbaC\xdd\xddG\x84P\xbf\x02\x81;\x1a\xc9\x1aM\xd6\x8cE\xe1^\x18\xeal\xe9|\x03Ge\xf2\xb7\xf5yA\x0f\xe3\xf9\x9c\x93G\xc3\x16\x0ft\xeb\xa1\xbc\xd6o`\xf0\xa5\xb2\x93\xd6fg\x91\x8d~|\xc0z\xed:\xa3\xc3q=\xc5\x0e\xc1\r\x94iv\xa7\xd4\rh\xb5\'\xc8\xf14\x1f\x8a]q"\x1a\xa6lb|\x11__S$\x96O\xb1\x13vgp:\xcc\xde\x16\x91\xed\xfe\xc5\xaa;b\x90\xcdX\\\xac4\x9d\xddo\rc\x84\xae\xa7\x871\xae\xf0\xc6\xcayr~iG\xf2\xd8\x17\x0cM\xe2!\\\x0e\xe7L\xc3\x9f\xd9.\r\xf9\\\xba\xed\x94\xa1W\xffT\xfc-\xcb\x96\xaa\xe0bP\xdd#\xa00\x1b?%(~\xc1\x13\xfa\xd0v\xe8\xf2\xc2\xbd\x0f\x16\x1b\x97\xd9\xb2Q\xf5T\xa9"\xb0\x8ey\xfeo\x1d\x0b\xc4\x85M\x8a\xadT${,\x069\xe5\xe4^\xe4Tn\x0c\xe8{X\x00\xb2\xabi\xb7bg\xe2\xbe\xa3\xd4\xb5.\xb7iTf}\xadO5\xf1\xd9\xe6\x01QAK\xb7\xa98$\xf8U\xa8AF\xb2\xda^Y\x94]\xf8\x86\x1aX\xc8~k=\x05\x18\xc6\xd1\xe9\xc2c\xe9%o\xac\rbi8\n\x1bc\xea\x07\x1f\xfcE~\xaam\xcb\x1b\xd2wR\xa9\t2\x8c\x0b\x18^\xcb\xce4,$8\xedc\xe1`3\r\xd3P1/\xad\x9e2\x85\x1aN\xbfFK\xc3\x04\x9a\x1d\xea\xf1\x1c\x18F\xe0\xee\xd4\x94\xbb\xa5\x85>\x86\xe8\x90\xa0\x176\x8a\x89\xb1#s\xed\x9d\xf2\xb0~p\x02\xc0\x966\x9d\xe2Sf)\xe3\x19\xd1\xc1!`\x98\xc5\xfa\xe5\xa8\xef\xb3\xack\x03e\x845(\xcd\x02,\xf1]\xed\xef\xcfU\x81T\xf5u\xe7\x99H\x1a\x8d\xb0\xc7|\xb6\xc8+\x17\xe7\xd3\xe0\xe7\x17\xf3\xd7\x8b\xfc\x92\xc9\x90v\xdaZ\x03#D=\x8b}!\xc7\x05HL\xd2\xc6c\xfb\xa1\xd1 \x0c\x89\xa5\xe6\x98^\x88$\xbe[\xec\xeb\x17\x13\xd5Aj\xa4\x00\x19\xf0{\x82\xbc\xfc\xa22{\xc4\x82\'w\x06\x87-\xdf\xf5^wf\x11\x850\xea\x8d\xaa\xee=\x06\xc8\x7f\x85\xa6\xd5;\xf5q\xb4\xc8:\x96\xf8\xd7+\x9a\xb8\x9c3\t/X\xc3\x8d\xdc\xa1X*tyJ\xcf\x8aP<\xc4\xecR\xfa\ne\xa4\xae\xc5\x17\x18\x19iG\xe0\xaf\xdf\t\xcf\xa0\x82\xcb2\xb5\xec\xaax9\xd7\x17\x07\x19\x1b\x08\x9a@\xc3\xd4\xbdG\xe7\xf75\x16\xf8\xf6\x9cL\xb2\x85%^]w\xf3K\xb9\x8e#\xe3\x9f\x98A\x92m\x06\xb4\xe2\xca\xc8\xeb:<:i\x13\xd6o\xab\xf1%\xec\xa3\xf3B&l\x00f\xa4\x11\x86\xe6\xc9.\x80\x0b\xfc\r\x9f\x99\xc2\xe4B\x9c#x$\xf0\xebqt>\x9fu\x97\xcdy\xa1\xe6k\x0c\xb5\x83j\x7f1V]\xdd\xff\xc9s\xecjt61\x18R\xfc\xb8\x85\x96TU\x99:\xdfcA|R\xe5\xe5.\xefX\xce68\x84\xc4\xdd\x87:\xb2\xf1\x87\xbb\xd1\x1e\x1d\x9b\xacZ\x892\xe6\x94\xbd\x83\xd3\xfa\xcb\x0e\xaaJ\x0f\xef\x8f\x0f\xb5]\xb9Y\xdf\xfc\xd4a\xaco\x1a\xb6\xde\xd2\xf8|r\xc8+\xbcpiTh\x0c\xc6\xfd\xf0\x15$\xdeTPd\x9d<\xce\x81lBGf\xf9\xa9\x9bR\xea<\x1f0\x91\xf8\xf07\x03?\x00\xa4\x0b\tz\xd0\x87I\x1d\xd8.\xa5\xb6\x8c\xdf\x19\xab\x82hB\xdd#\'\xad\x9c\x1e\xcc\x86+~\xb8\x0c\xcdY`\xb5\xb0d\xec\xc4\xb9w\xfc\x8d\xc3\x95\xdaSQF\xa5S\xec\x1b\x88"\xf2\x95\x0e\xe8q\nS\x99\xa59`\x81.\xa1S_\xa6\xa7\xbb\xb9\xd0\x056\xe1\xd6+\xdf\xc41`\xaeM\xf6\x04F+{\xef\xd2J-\x04ycH\x1a\xf4t\xb7\xf2=N\x1b\xd0g\xfcL;`o\xe2\r\x16\x13\xd4l\xe4X\x0bM>\xed\x96\na`\xa8e\xa2hZ\xa3\xec\xde\x0e)\x19\xd3\xf2\x96&\x8d\xd5\xa8Q`#\xefb@\r\xa6\xee\x95\xbb\xec\xf5\x82\xf8\x9bo\xee\xef\xdc\x0f\x9dzt-\xe6\x04j\\U\xc4\x8ef\x93\x94\x92\x8fk\xbf*keE0%G\x1a\xf1B\xb0\x86|\xec\xbeDV^\'\x82\x81\xa1\xb2 \xa6d\x93\xa4\x8brV\x92A!k\x9a\xb5\xde\x0e0R.\x16\xc8=G\x99\x86-=P\xd9\xc2[\x1c\x81\x10\xcf\xa8V\x83Z;:\x18O\xa1\x9a\xe4\xe3\x13\x01!\x0cc3a\xfa\xf5\xc3\x11\xac\xcc\xef?U\xb2\xae\xfaK\xa1\xee\xc9\xf0\xc8A\xa2Z\xcd\xc8&,N\x81\xc7%\x8e\xbf(\xb9y\xc0\xef$\x1b\xa6?\xd2S^\xc9\xae\x01S\x11\n:\xd9\xad[=V@^1\xcb\xd8&\x88+Z\xdb%}]\xbfU\xca\x01\xa3\x96\rD\x1f\xab\xdb\xab\xca\xdeT\xa9\xa6u6\x92;]\x97\xf9\x97\n#\xadj\x8eD\xe2\x06v\xca\xd8\x02\xd3\xb4\xf4\xe6\xfe\x97\xb3\xdb(\x0e\xe2~KM\x96]\xe0b1\x0fhv\xa2\x15\xb2\xa3\x96|\x99U\x99^(t\x82\xb7\xe6oy\x97\x93 \n\x1d\x9e\xb4r\xa6\xcb\xab\x11\xc2\xab[J|F\xc3\xb9-\x93y\xa2\x9f\xe2mZ\xc3s\x15\x19f\xc3\xd1dXn\xa4\xbbf\x93\xec}\x89\xa4 \xe4\xc3OX\xab\xb3\xf1Hy_\xda\xae\xb8\xb9\xe2\xa1\xdeH_NC\x07\x91\x1e\xe5E\xa9H\xb3\x04z\xaf\xf4\xd4u\x0e\x15s_\x10-\x16\xb3\x1e\x0f\xeeg\t\x8d\x85^\x99\xe4\x9c\x02\xa0m\x06\xd2\xc2\xe7W\x9e\x8c?1\xf0j\x93\xe0\t\xcd\xf5\xfbF\xd0\xac\xbb\x8f\x12;\xe7\xa9\x8e&o\x8dc\xe4\xa9\xf3\x13L#.\x145\xc2eL\'\xfb K\xe8K_\xf0\x02\x95\x90\x8aa\x11{:w\x12n^\x89J\x0bh\xd0wU3%\xad\x08\xa9\xc1\xec\x03bf\x11%[6\x11\x11\xe2\xf6\\\x89\x1a\xd1uj\xb4\xbd&\x81\x0f\x1b\xb4\xaeg>/#\x7f\xad\x89\x0f\xd9\x96\xc9\x8d\xcb\xda\x91\x19\x1bm\xa3\xda\xf1\x9e\x84g\xb0\xfc\xa9\xf1\x1e\xf1\xab\xf4\xcc\r\xacw\xefr,\x83A\r1\x1d\xbd\xff\xd6\xc1_\x12#\x19~\xd3\xbbF\xc8\xd1\x01\xc0.^\x0b\x9a`\x9a>\x86\xbb\x05\xbf\x05m\xd5\x19\xf5fZ\\\x01H\x8e\xc1\xdeJ\xc7\xe3\x0bB\xe1\x12\xa0J\x87\x8a\x80\x93\xd3\x9a\xc7>\xdc\x0cn{\rg\x92*;p\x97]|\xee|\x94h:a\x17\x9aR\xfc\xf4a0,E\xe9\x13Y\xf1A\xce\xa8\x89\xc9ng\x92-*\xbf\x1cB\x9d\x97_\x83K\x0b]m\x07\x7f\x95\xd4>;@_\xb9I\x181v\x8a{j\xf3S}\x15Lx\xb7\xfd\x0f[\xb1\xcd$\xdaj\x8a\xb4\xbdH\r\t|G\x1e\r\x165\xd9\'I8vQ\x86\x8e_\x1a\xa8U\xb3F\x85D\xa91\r\x198\xe1\x8b\x19\x9c}\x8bl\xb2\x90\x80\n\xfah\xf9\xc5 [d\x7f\xb1d\xe4\xeeC\xca\'\x80\xc0\x08\xe3yg\x93:V\x0c\x064\xf2\xdd3\xab\r\x92EB\xcd\x98i\x18\x7f\xcep,\x8a[\xc8\xfb\xfe\x82D\x95\xbe\xc9\xd5&\x10\xe3\xf8\xed\xedbJ\x95\xe6\xff\xf4\xf1,f:^\xf8d\xfc\x0f\xdd\xd5\xd1\xa5\xceW\xbb`\x9f\xe3\xd31\xf5\x11bC\xfb\x9a\xf1:%9\x0b\x84\xf9}>J\x8e\xce\x03?\xed\xa6\x9f\x07\xb1\xb1%\x1e\xf0@\x01\xef\x99\x99\xeer\x8a@\x89x\x84\xea\x10n\xb3s\xacUH\x9e\x9a\xa1\xa3\x8f\x9a\xd7\xc7\x0e\xf9\xa8\xe6\x00\xc2\xbeJh_i\x92\xaf~y+\xffj.\x95\xe8\x85\xaf\x85pP,\xe4Uv\xf0\xf7\xd4\x03\xd2\xe4m\x89\xb1\xd4\xff\xee\x1dfi\xa2\x00\x90\x80\x99\x04d\x8fB\xd9N\xb4\xf8\x96\x80}\x91\xed=\xde\xe8\xcd\xd1\xeaT\xfe_j$\xa7\xbe\x86\xe5\xca\xaf\xa5\x8e\xe5\xb7N\xaa\x13\xdf\x9d\x16Y\x87\xe0\x81\x80\xd0\xb7\x8e\xf2\xfe\xc3\x80\x88\xc9k\xd7\xacM\xe9(\xf7\xcaH\xfeQ\xaa\xaa\xd2\'\x05-\x9fO\xa2$z\x9f\xf0_\xecN\\\xdc\xa5G\xb4h\x89Q\x0c\x80\xce\xc8t\xb1\x03\x1a[\x167\x9a>5\x84\x84!j2\xcb|\xe9B\xe4\xd7\x0b!\xd43\xbc71\xd0\x95B4\xc1b(\xe7\x1fBC\x08]\x81\x11\xa7\x0f\xd6\xf6\xe6\x03\x86e\xcc\xd3\xf0\xc1\x90l@\x16P\xd4k\xf1\xdd\xfdqyqGP\x878|Xd\x16~3\x7f\xed\x1c\xde\xb8\x99\x83\x98}KW\xb2$\x8d\xe2=-\xb2x\xcdX\t\x04/\xbf\xf2#\xe2\xa4\xa3-k\xf1K#\xc9gb\xe8\xdf\xe6!\x92~\x1e\x13-\x00\xbc\x82\x90\xff1|\x94\x9e\xb2\x14\xce;\x9f\x14\xd8RGu#\xa8\xc4\xe9\xf7\x1e\xc1X\xcb\xa5\xff\xcd\x83I\xd1\xcf\xf0\x86MIO\xc4\x00z\x88\xee\xd6\xb7\x0c\xd5\xf1\xc2\xfdi\xe1\x93\xf2\n\xe2\t\xb7\xb4)\x9e\xcco*9\x9f%\x04+M\x1f\xd9\xf1\xa1(nU\x9d\x8f\xc9\xba\xa9\xfd5\xc4\x13\xde\x8e\xc2\xdc@\xcfc\x9d3\xdcY\x84\x0f\xd4V\x992\xbc\x9f'
-l1II1llI1I11lIIllI11 = b'\xd05[M\xe3t\xa9\xa1\xa3y\xb2\xaee\x0eh@$\xe2\xcb\xeb\x0bB\xe0<\xea\xeda\x96\x95,2\xd9p\xcfK\xac\x04'
-lllIlI11l1Il1l1 = b'\x9d\x97:\xfe\xa4=\xd4\xa6*\xe8\x8c\'\xfd5b\xc3\x07\xe9\xe6\xaa\xfa\xf2\xa8\xcd\xdcC\xab1\r\xf9\xa9\x0f\xa8\xf1\x91\x0eO\xce\xc7\xd6J\x86\x8et%\x1c\xae\x01\xe6_k*\xb7%:\xb6B\x81\xfb\x90*\x02\xdc\xd9\xaf\x970Z\xf69\x9cA~M\x81\x1c\x11\x83\xfd\xa9\xbe3\xe3\xee\xaf\xce}/\x11J\x8c\x1c\xba\x82\xca\xabO.\xbb\xb2\xa8\xdd{\x8b\x17\x93pD\xc11\xb5\xb0\xce\x1d\xbb5G\x89\xbd\xfd\x1b\xa7]r\xce\xd3[\xbcO:M\xaa\xf1\x1d!\xd9\x93\xba\x08\x03_\xe5c\xa8\x9b\x83\xf9\xb2\xe2\xadM\x8b\x87<\x82Nd\xfdKH\xdb\xb1"2\x1c\x85\xc1W\x9a\x11\xd6\x1a\x81}\x06Z\x04\xbf\x1dg\xb1\x16\xbbJH\x9e*z_y\x15rU>\x84\xa3w\xc8~\x00Y\xd0\xc0\x13\x88~\x9e\x1dzm2C\x02\xa3=\x0cR\xd9\xb5N\x83\xf2Zu\xaas\xee\xcd\x86\'Y\x89b\x14\x8f\x15\xf2\xc7Ri`\x9a-\xa3\xf5fh\xc8\xda\x86\x93\xedJW\xefq66\xdb\xc4t\x0e\xbe\x82\x95_\x9cy\xff\xf1\x01,xv5\x17?\xdaT\xc8\x9f\xf2`\xc0\xce\xc7]\xfef\x11\xf1(Ga^DF\x9385\xb6\xf5\xdc\xbaVS\xc4Mwj2\xb3\\\x87\xa2\xf0*\x0b\x9a_\x1c\xd2\x94\x14\xda8\x9b\xdc0d\xed=\x85\x85\xf3K\xc6\xcc4,\xc8\xb6)h\xec\xe8\xf2v\xc5E\xa19\x1d1\x90\xc5~rV\xeeP\xb4\xbe\xb0\x11\xaf\xccr\xe8\x06\xbb\xd8=\\\x8d\xd2\xe4R`\xd1\xc1\xd1F\xfd\x95\xdd \xf3\xef\x05\xef\xc9\x1f"+\xf1<\xaf\xa6\x84\xf4\x86\x9a\x18h\xa0\x03aI\x13\x81l\xde\x97\xe9\x86&\x1f#\xcf\xf5\xe1\xd6\xa9HBR\xbc~\xdfF\x91\x1d\xed\xde\xf9\xf2-\x11\x16\t\x96\xcd-\xabn\xa6n\xb9\xa7\x9eC\xc0h\xf8\x1a\xbe\xd0\x02\xfe\xb0\xcf\x8d\x94`\xb6\xff\x1c\xf0\xec.@\x08\x8ck.\xed(fD\x81B3\x083)\xd87&%$9\xf7\xb7\xd8\x80N\xa2\x9az@\x03\x04\x9f\x9e}h\x8d\xc4}\xd9=\xc1o\x0ce\x15T\xd6\xf7\xd7Y\xd6$\x15\xb9\xe0,M^U\x96\xd0\tS\x1a\xb2A|\x1a\x02V\xb1@\xef \x07\x84\x8f\xee(\xf5\xce\xa9[\xa8\x9b\xb9#;\x08yW\xfeX\xdaE\xe7\x1a\xf6\xc8\xee\xfe\xf0J\x89G\x80\xa2r\xc4^\xe2mW\xe2\xb0\x0e?A\x87w\xb2\x835\x1a\xa2\x12\xb8<\xb9\xc4\xafH\xe5wT+\x7f\x81\x00-\x0cC\xe4\x0f\xc5\xd7]g\x1fe\x03f\xe2,4Z\x85\x84\xf8\xf7\xa1?\xfb\x1b\xa3.\t@\x03?\x0c/\n\xd4\xec\x8b)\xed\xb4}\xbd\xd3\xd1\x99\xaa\x1c\x8b\xd1\n\xa2\xdd\xd7\xdb\xad,\x95"\xce\xd6\xf7\xef\xb2\xe7\xb2\'\xdb~\xf7\xf5e\xb4\xb5\xe6\xcc\x96q\xee6R\x86~\xc8\xa8>\x9c\xc3<\xbf\xf8N\xc6\x88\x99;o\x1d\x86h\xe9\x97\xbb\xe4+o\xd7\x9a\xe5\x1d9\xa5\xb7G\xa7J\x98*\xa2~\xcf\xf2\xe8\xbc\xa3\xda\xf9"\x11P\xbd\x01+\xdb\xb5{yC\xcda\x14\x0fux\x86S\x9d\x927\xbfx(3\x1e}\x85(#M\x8au\x15\xfb[\xa0\x00\xf1\x89\xbf\xb2\'G\xf4\xc1\xb5\x91\xbc\n\xc9M\x7f\xb2\xab\xa5L\x87\x86\x89\x01\x1f\x84\x00\x13\xa3\x1b\xd1\xa8#\x9c\'\xcf\x9e\xd2\xfb\xd7\xf6$P}\xdd\x16\xbfGQ\xd9m\x07a\xa9\xfcH\xbb\xb6\x80\xfd\x84>\xe6\xe9\r\xaf\xad\x92\x9aG\x16/\xbe\xe9\xad\xfc-\xf9\xd1vcF\xcf\xd6\xc5`N\x9e\x10\x00c\x10u\xbd\n\n\xd7\xd8\xfa\x14jQ\xa01\xc1\xdd\xc1>\xce\xd8X\x0e\x07[\x02\xef\xe6=\xc5;\xb5\xd5\x14 o^D\x97U7\x97\xe4o\xbb\x1f]\xa6$\xaa\t\x9b\xb4\xa0\xdc\xa8H\xa3cY\x8e\x86\x1e\x80p\x8d\xf8\x91\xddD?5o\xec\x0f5TG\xd5^ja\x7f\x0fK\x89Mb\xccO[0\xe8\xad]\xd0\xd1\xa3#\x8a\xa2\xfc\x99s\x84\x9b\x1dY\x07\x1aZ\xad\x82\xe1\x10\x87~oq\x11\x0bKJ\xe4wW\xda\xb4b\xd6u\x84|\x98R\x9c5\xc5\x00\x99F\x14\x90z\xf4\xa8\xc0A\xcd,\x9d\xe24\xf6\x98\xfe\xea\xc5\xe0\x04)\xbd\xcek{\x8f\x91\xe4uF\xc3\x15g\xdd\xca\xa3\x8e5v\xd5\xe1\xa7O+\xe1b\x9d\xac^rm@EJ2\xdeJRA\xd9Kn\xbbYs\x89\xe2\x90\x0f\x81\xaea\xd5AI\'\xb5\x84\xa1r\xec>\xb7\xa4\xb0Fo!\x8c\xd3\x1c\xbe\x0b\r\x85\xb4~\x16L\xe0\xfa\xa4%\x03\xf2/\x85\xbe\x07\xd0\x99u\xf5\xe5\xde\xdc)\xb6\xe1\xa62\xb1F"\xadE^\x07\x12\xed\x89[\x92p\x88e\xa6y\xcfv\xaa\xda\x128\xf2\xcbfZ\rw|JN\xbc\x80M\x8d\xc5\x81\xbe\x19\xf9\x1c76\xda(\x06\xca8\x9f\x84\xfe\xb5A/\x1c\x17GIi\' \x03\xfa\xa0\x9a\xed\x17\xc1\xd3b\xadG\xba\xce\x8e\xc0\x03\xd1$\xb0\xc5\xf2\xf1mM\xcc\xfd\x8a[#\xe0\x8f\x99\xce\x9db-\xad\xadA&D\x88\xb3\xd4\xae!A\xe2+\xe8\x17`\xedn\xe0\x8e\xe5r(\x08\xf2{u\xd4>q\xa2Cu\xe8\x98\x84\xdf\x89\x17\xc8\xff\x87\xea\xb5\xb8(\xa6N\xc5\xfbK\x93\x89(M:+Em?s\xad\x7fa\xdd\xf0kz\xede\xc3?a\x1aR`\xb3<m\xea\xf9\x0b\xfb\xd0E/Z\xea\x99\x17\xe8rS\xc09,G\x08\xe36\xb7\xfe\x1e\xa9\xa8:u\x82g"\xa6\x90h\xc3\xa2\xee\x87\xd0A\xf8%^\xa7\x81\x11\x8a\x0e\x12\x9c4\xd1\x90]\'\xfa\xaa\x19\x18u\xcc\x91]ym\x83N\x1c\x89\xb8\xbd5F\x17\xba\xb2\x15E\x00\x02 \xecK\xca5+8\xb7K\x1dFqD`\xbd\x1bJ\x97\x00#\xda\x15\x15\x91h>G\x9c\x9bc\x9d\xdc\x18\xca\xd5\x01.\xe7G~\xe9\xe2Fw\xbcHY\x81\xe24\xf6\xcd9\xaf*\x81\xfb\xf2\x07ZZ\x8c`Y\xb7;\x87.R\xce\x08\xb1\xb7\xbaB\xf1\xd8q\xcdK\xf1\xe9\x89\x82\x90\xa4\xcbdH\x0f\xb1P2\xdee\xa4\x83\x84\x15u\xb7\x91\x1fA[o\x92F\xa4*\xfd\xadh\t\\\x18^\xab\xce\xc7\xe9\xd02\xa6\x90T\xf7+\xf4\xc5\xadb\x1c|{\xe3\xc6f\xbe\xe2%?[%\xc7\x1e\x80O\x0e\x862:\xccB\xb4D\x17\xfa\xe2\x85]*>\x93\x9b\xcc\xdf\xcckg\xceU\x1f\x9c\xae\x89\xf7\x0b\xee\x07\x04\x9a\xd7\xab\xe3M\x87\x92\xac\xc2\x9a\xac\x06\xe5\x99\x94 \x19\x01\x18\x90\x03\x0f\xef\x04\x84\x12\x86!\xfe+1\xa9n\xdaE@\xbd\xd1\x12\n.O\x9e;\xf1\xc3\xbe\xcd\x01>\xda\xdf;\xbd\xf5ym\xe4|\xe2\xc29\xb6\xa6P\xf3\x00\xab\xff\xf0X\xbf\xf4:\x9a\x1e\x80n\xb5m\xff\xed,d\n?\xf80\xfc\x98\x7f\x1c\x99\xe5[\xc3\xed\x1ca\xa9\xee\x01\xa8ns\xd8\xa8\xee*\xe2\x91H#\xfd\x83\xd9h\x1e};\x8dr[\x13.R\x82\xcc\x8aB\xec\x9f\x8e\xde\x902\xd3\x91\xedQ\xdf\xdc\xc3=\xef\xf2\xa9r\xa2\x0b\x15\xc3Ip\x06\xcbmM\x18\x17fm\x0b\xa5\xd8\n(\xed\xc8\x81\xf9\xbc \'D\x89\xe7\xf9\xaaH\x19@\xfc\xba\xc4\x0fE\xb6Q\xa0\x1dm\xf3\xfbH\xa9\x00\xb4V\x80\x86\x86E\xc1\xb0r\xec\x8f\x83\xe0\xc8\x98\t\xc1\\\x8a\xaf\xdf\xf1\x05.K\xa5\xc0d\xae\xbcN\x9e\x95\xef\xa3T\xd3%>%F\x02\x96\x96\x8a\xe9T\x93\xd4\xe4t\xc2\xee\xcdV:&\x7f7\x18%\x7fR"\xd8\x93\xd3ah\x7f#\xd9p\xe0\'\x1c\xb761\xd06i\xb0\r[\x04\xb5\xfc\x8a[\xfc\r\xfc\xd2x\xf2 \xba\xd8@\xae\xc7\xaf_\xd8\xd0\x96\xd7\xd6\x02\xacOk|T\xf2mH8B\x7fOaetqF\xf6\xac\x91AX\x8c\n\x06>{\x043\xf8Oe/T\xd3\x8do\xf6\xaaz\x1a\xd3\x93[\xe7\x90?\xcb2\xfb\xd3\xdd\xf9a\xb4$\x94e\x13\xefuhpZ{3\xf8:=&X\x1b\x02(\xaf\x81\xcd\xfa\x0c\xa8\xdeZ\x1e\x14\xda\xff\x9bv\xeb\'2\xe7}E\x83s\xed\x15\xa6\xed\xe7\xfe\x9d\x98\xc6\xd8>\x8c\xc7\xd3\x85\xa6[\xd1B-\x054\xb6\xf2\xce1\xaf&!\xf6\xc7\x8f\x1e#9\x85\xa0\xa0\xa5E#`U1\x01_\xafH\x01\xb3\x9e\xae\xa8\x06q\xbf\xb8\x8b>\xb1<\xfd.\xdc\xc5\x15}\xb3kI\xfc\nB\x9a\x96:V\x0c\x14#\x87\x9a\xdc\xe9\xe6\x18\xb7>\\\xad\x12\xea\xaa-\x17\r\xe4\x16iz9,\xb01\xe7\xad\xe9\x95\xcbrVf\xb8\xf7>\xa7A)\xfa\xe7tbh\x15m\xed\x19uipo\xf6\x10\xec\xe1M\xc5\x86\xd5[\xdc\xbe\x9ay\xe5\x95Q]:\xf5\xfdo\xb2\xf0\xbc\xb92\xcdTZ\xb4%\x02P\xd2\xa6\xc9\t\x17:\xb0\xc1\xb5_ah\xaf\xfe\xa2\xcdq\x8b\xe4\x0b\xe3\xf4\x08v7F\x83\x01\x82\xb9j\x8a\xdeV\x8f\x9e:\xaa\xa9\xd3\x94\xcf\xaeApfx\x93\x89\xc6<\x0c\'\x04M\x0b\xb2\xff 1_\x843\x04`\xacR\xd6\xf7\x15\xccC\x9eGW5\xeexI\xc0\x01\x86)\xca86\xf9E\xc9\xd4\x84\xaf\x90\xfeF\xe3\x98}\x08\xcf\xb7\xcc^!\xab\xc1\x1b\xe2\x87\xd2J\xe2!-\x93\x038\x96\x9b\xe8M\x9dk\x9ebc\x03ks\xf8\x97\x18\xe6\xd4\x9f\xac\xa2}E\xde\xfd\x86M\'\xd2\x8a\xa7nD~\x0e+\xdbO\x1e\x8d\xc8\x17\xcdF\xea"@0\xab\x913m1\xeb\x7f\x16\xa1~\xe7u\xcc\xfc\x8dL\xec\x97\xd4|/\x17@\xd4`\xc7\xd9N\xa7$\x9b`\xa6\xec^[h\'\x07\xce*l\x84\xdbZ(R\x8e\xfc\x89\xbc\xb6o\x95-I\xb0\xee/\x83U\nN\x01\xfe\x16h\x1b\x06v\rV=\x7f\x81\x1f\xb66\xc2\x95\xe2\xb3h\x1f\x03\xc0\n\xe43\x95\xfe\x18(\x18\x18\xfa\x08\xd45\xad\xech\xf3\x13a\xe4J\'\xd56\x93\xa4\xe5\xbe\xa6g\xd2\xb3e\xff\x86\xac\xff\xc7\xcdx\x00\xf2W\xb1\x97\x80\x13\x0f> \xb4\xd9\xeb\xd9\xd0\xf7\x82\x07/\xdb\\\r&\xb3\x848\n\x05\x86\xcb\xc49o\xa9\xbf\xc0Ru\xc5$\xaf\x86\x177f\x87\xb2,1G\x0e/D\xe0\xa2\xb4\xac\xe5\xa1\xce\xbc\x03\xe5\xcd\xbd\xceDx\xb4#\xd5N#\xda\x8b\x97g\xc9n\xa0\xb9\xea\xd6\x97pa\x89\xf0\x94N\xc0\x99\xa4\xcc]L\x08\xce\x00\x000\x13\xc1\'\t\x15\\\x05\x92\x7f\x95c\xef\xc3\xdc\xd1o\x98\xc6\xcdH\x0c+\xdf\xd7\xb26A\xc4%\xa7\x9a\xb5HCr\x83\xe0\xc2\xc7\xfb\x18\x8c\x1e\xe0@\xc4T\xb2"rj-\xbf\xea\x1a\xd5\xfek\xf1s\xe9\x8cUx\x94|\xb3\xed\xb5\xe1l\x86R\x08N\x1a\x0b\x91\x19:/ekT<\x83\x11\xce\x04O\x15Dx@g1%sS\xc4kJ\xf1\x1c\xe5\xeb\x17\x1a\x9e\xbfQ(\xd0\x92\x13\xe9\xa5\xc0\xc7\x850B>\xd8)\xfe\xa5\x12+w\x97\xe5\xc0Q\xf8\x06\x96\x18Nu"\x9a\x8d\xc4\x05\xe2N\x91\xf0\x18IC\x19\x84]\xa1\x8eM\xc5\xee\x16\xfd\x83 \xa1\x8a\xec\xb2?AN\x93\xee\t~\x93\xcd\x0b\xe4\x94C\x95\xa9\\\x9c>\xd7\xad\x93\xeaJ4\x86]\x82>\xe1b;\xd0r\x93\xafXM>V\xd9q?\xd6e~\xbd\xb8\xa1\x0fu\x9fr\x9e\xb3/\xdc\xfe\x0fV\x97\xef\xabV\xf7:K"\xf4Y\xd8\xc9\x8dN\x99\x0e[\xd1l\xa3\x1bp\x97"R\xb3/~\r\xccy\xe4\x13K\xc2\x1b\t\x94\x96I\xab\x1bc\xc68%`1B\x8c\x82~1\xeb3h\xafjQOV\x11\xfb\xf9kufCal\xef#cu\\J\xb7AZh\xb7\xa8!\xd1\xd2\x97\x94\x80\xa9\xe6Hq\x96\x9a\x8c\xceN\x8dk=\xb6\xad\x03\xdb\x7f\xecw\xfd\x9b\x8deR\xcf\xb8\xaaN\xab\x82V\x85\xfd\x9e-\xb9J\x05\x8d\xb4\xe9\x9e\xf7\xda\xf1\x8c\xfb\x03\xf0\xf9\xad\x15\xcdP\xe6\xf5\xb78\xf0B^\xe1\x04B\xe2\xb8\xd2\xa1\xf1$\x10\x98\x8d \x06)\x14\xc1\xb1\xa3M&\xbd\xb3\xc7\x0e\x02\x84\x86l\x97\x8e$\x13\xfafS\xd1\xd0<\x8e\xf5\xc0Z%\x95m$\x04\x18\x03\x0b\xce\xcdW\xc8GK\x896V,\xb7E\xacz!r\xc2W@D\xd2\x94\x8d8\x91\x9b\x00\xc6\x00/Z\xdbN\x83\xecM\x8a\x15\x95\xb6\xc9\xc4\xb4k%\xf6e\xbe\xc8\xf72\xdb^\x8f\xdf\xab\x1b\xecU\x88r\x1c\xfb\xfbgP\x16.m\x17,K\x9e\xf0\xc7\xe0\xa9\xc8R\xd0\x17C\xeb\x83\xad\xa8S\xfd\x91\x9d\xcc\x1dLv\xf9\xb5\x811\xa9d5\x0fS\x82b\x12\x0f\xc3\xacH\x1e\xa7\xad\xdc\xc1\x94`\xcfz\\\xf1\xd3\xc56\t\xcf\xe8\x01mj\xa3\xe6\x8e\xbc|z\xc6\x029w\x97\xcd\x19\xf8c\x85\x04yu\x08\xdfJ\xa0\x94\x85\xaf\x10\x95]eq\x18\x11\x82n\x9c<\x9exU\x0c\xcd\xc6Fb\x9a\xad\xf6,e#1\xa8^\n\xc4\xda\x9f\xf0\xa2\xfe!\x84}\xdbP/\xd8\xb3\t\xde\xfa\xf4.\xaf\xa0\r}hes=m=1\xf8\x88\xe9`\x1aao\xa3\xf6\xb4\x8e\x01`\x1a\x00\x08\xbeW\x17\xcf\x05\xd3\xbb\xf2\x1f^\x89\x15\xfbsF\xa6{u\x16U\xac\x1f]6m\x84\xd4\x16\x9d\xe5\xc9h\x88\x93z\x96\xbe\xddZ\xe7\xd8\xd8\xc6\xf8$\'*LP7/x7]\xfe$i\xd5\xb3oK\xe4&\xce!\'>X\xfcVS\x98\xe0#\xf19\xcf\xc4"C\xb4a\x05\x8fP\x80\xf8\xd5\xf4\xf4B\xdfrqQc\x9b\xbbb\xca\xa5\xebQRi\x95s)\xf8\x9b\xf6\xafd\xae\xcc\t0\x17\x05\xce\x93\x82\xbd\\T/\x83\x04\xaf\xb6!_\xccwPj\xa9\x9f8>\xda\x82\xd0G1\xc1$%\xb1\x85\xce\xfb=X\xf0y\x0f]h\xd1>\n&\xd7\x85bl@\t\xcaFn\xd2\x8a\x85P v\x1b\x7f\xf3\xe65XiZ\xf80\xea\xb7\xa9r\x9eV\x1e\x14\xe4(\xb5}^\xa8\x00\x8b\xb8\xa9\xe2:\xfd\x9eg\x18\xe7 \x90r\xb0\xa4\x85]oT\xfe+\x08\xbb\xd1\xda!\r\xd5Q\x07\x9aa:\x8e\xd58jSP\x9cz\xa6%\xfb\x03\x9db\x03\xc1\xbb\xacR\xe4\x89\xa0\x04_\x00;\x0e\x0b\xa8\ts\x1f\xff\xf4\xe3\xf7\xe7\x11]\xc7\x18\x0e\xf3g\xf0\x03\x1e\xd4\xcaz\x1a\xfa\xf0\x064rD\xb3\xc4\xa5|J[\xd1C\xa4\xec\x06\x9c\xbb~$\xa2Y!\x10C\x03\x01{\x99\xc9q3\xf2\x8d\x88\xb8\xf1U\xea\xdc\x96\xb5\xdd\x84\xc6\xc4\xe6\x03$\xca\x96\xaf\x8c\x88\xe9\xd6\xae0iozF\xe1\x19$\xdaP\x08\xd3\x1d\x92\xd4\xedY\x9c\x89\xa3k\x97\xd0\x9db\x07\x11\xa1\xf3\xce\x1c\xcc\xe7\x8a}R\x15\xfb\xd5<\xf8\xb4Gm\x88&\x95\x0c\xbf\xde\x18r\xc5"\xcc\x1bUN\xd4Le\xc7\xa8\xc03\xebd\x81f4\xc7QFcHm|\x877\xbdB\xbc\xf2\xe2\xdb\xb9\xcb^fc\x84\xf4v\x87\x14\xaf\x9d\xbdV\x85\x05\xfb\x7f\n<\xb3\xc6\xc3\xc3\xd0\xc7G\xd0\xc8\x1b*\x87z\xf7"\x8c`\xeb\x063\x14\x9b\xf3?\x1b\tJj\xb4\xeb\xd3\xe0\xff$xv\xa3\x8c\x1d\xe2\xff\xd8b\xaa~\xbd;h:\x93\xbbb\x88\xf9\x13%K\x8f{\xe4\xca\x10\xc6\xf6\xe6s\xb1\xc9Z~\x84\x9ci\xc3\x84\xef\xd0\x89\xd5\x13\xeb\xe7\xc9D\xbb\x0e\x94\x7f\xcf\x02\xa96\xbb\xa5\x85x\xca\xcd<\xe6\xbc\xa5x>B\x80\xd8\x1dC\xb2\x15]\x8a\x1f\x17\xffn\x12\x0e&{\xfd\xdc\x94\xf1|\xad\xaa\x92\x1d\x9em\x9f\x03\xc9\x8dd\x05\x01\x11\x81~\xea\xc2\xa0\xfd\x94\x8f\xaa\xa9\xb1;0z7\xd8\xe5\xdaT\xef\xd0\x08\x03?\x1a\xad\xea\x07s\xb78+#^\xc65\\\x98m3\xb7\x12\xbc\xd1\x82\xa3\xf4a\xc4z.\xa3xY\xed\xa5\xad?\xc0\xba\x92\x15\x81z\x0b,\xd1D\x07\xfd\xea9\xcd^\xa4\x8c\xf9\x03v\x91x\x03\xb4B\xca\xfb\xa7hY\xca\xb6\x96\xf1\xc5px\'\xe1\xfb\xb2f\xc5\x13 \xd8\xab\xa7\xa8\x0f\xa7;\xc4\xd0q\xa7\xd9H\xd3\x88]\x0eCs\xbfh\x0ef\xb5c\xce\x02\x94\x9f\xa8\xf6\xea\x88\xc0h7\xf5\x927D,\x1bVaR\xb1\xf3%\x1aiC\xefKq\x8a }c\xfb\x1e\x0cnT\xcf\xe8\xa0\x8d\xda\x99\xf2\x85_\x1e\xb2x\x80\xaf\x9a5\x998\xd6\xe7\x0eh)\xc10\xf0P|!\xed\xcc\xc4\x9e\xa9*\xb4C\xc9\xc4c\xc1\xe3\x90\xb1v`\xa6\x041g\xb0j\x05\xad6?O\xc7<\x89\xbc\xf20\x96\xc3\x13\x076\xa8w\x04\x98\xbfP\x03\nQ\x8f\xa0\x82I\xe6It(\x1b"\x14\xa9\xa9\xaa\xd8\x97\x86\'\xc09\x8a>\xde\x98\xc0\x91\xce\xfe2\xe6\x89\xe86\xdbc)\x9dz\x80\xfb\x1c\x0e.\x83\x01q\x99\xbbFP#o\xc1\xa1\xc0\x82\xe4\x1b{\xd2\xef<}\xc1\xa48\x9c\x15\x12\x98=\xb3\xd6\x99\xfcq\xc7\xad\x14\xb0\x00S\xff\x97q\xd2T\xfd\x1e\xdbS\xda\xca\x8aW;\x11\xcf\xd2\xc7D\xd5e7\xda\xd6S\xfa\xcb\x87\x86\x02N\x1d3\xc09\xb2%\x8c_Q%\xb9\xb7\x17,m=\xb4 \x01\x9d @\x1d\xcd{\x17r\xfe@6C)\xdc\xc1\xbb\xd4f-\xea\x83A\x14\x08%j2\xcb\xfb\x04\xb9\x83\x97\xeb\x8d#\x13\xf49\xae8\xc4\xe2\xcb\xdf\x13\xb6IK\xde\xfc-\xf6\x94\xe3Xu}\xa4*G\x19\xa0\xf3\xcccBK\xe7\r\xe8\xf4\xb0\xa8k\xf0\xbe%\x9d,\xde\xc8\xcc\x1b\x8c1Hi\xcf\xb5\xf7L\x98\xb6|\x8d\xbb%1I\xec\x15)N\xdb\xdb\xb5[aR\x94[\xc7\x83\x0bDS\x8b\xffy`\xe0\xf3K1\x13\xbeq\xb7^\'\xdb]V\x07d\'\xde\xb0\xa4\xc6gE\xf6%X\x99\x1cF\x8a\xb6\x8cF\xfc_\xfdy\x9c\x05\xa6\x92\xb8w\x86\x8a\tQ9\xf1G\xafM\x8cmr\x18\xae_\xeb\xb2b\xd8\x99\xca\xe3<x\xcf\x06\xa5?\x1eN\xdb\xff\x08 d\x92\xc0\x7f/\xe6\xb7\xe8\xd5\xcf\xd3\tHy\xd2\xcd\xdd\xae\xa3\xf2\x98\xc5RV!\xad7\xfe\xfe\xe7\x02Dv\x95q\xfa\xc3\x06H\x06\xc9\xac?m\xa4\xb1\x80s!N+-\xf5\xf6K\x84k\xbe\x8b\x15\x8c\x15\xaf\xa0\x11\xf1\xfd\x965f\xe23R\x93\xfb\xc7Z}\x8c\x98V\xf0NK\xa4c\x86d\xd6\x17\xe4\xd9\xfe\xda\xcd\xff\xd0\xf7\xc3di\xb5\x07\xdf\xa4\xf3\x81\x0c{<7\\\x89\xd4K\xf6\xb9\xe6\xaa\x1b\x83\\T\x81|d\x9f\x1e5#\xc0\xb7\x9b9\x01p\xa3/\xae\x90\x90\xb3\xaf\x9ez\xea\'\xf3\xe5\xb9t\x065[\xa8\xddkc\xb3\x97\\\x83\x8c\xb7\xb8\xf43(\x9bv\x06\xc34J{<\x0e\x08\x84\x0eJ\xf8Q\xb2\xa0\x05#}8\xf0;8'
-l1lIIlIIlIl11llI1l = b'(&"\xe7F5`t\x85'
-IIl11lI1II1111l11IlI = b'4\x07\xa6\xcf\x9e\x85\x9f7\x84\xf5\xef\x87\xa1\xb6\xef:\x7f\xb8\xb7\xe8\x8e\x9a\x16O~\x95\xb8;\x94\xc4\x9c\xb0\x17\xfd\x87b\x1ax\x17\xe9n\xb1 \n\xf1\x9c\x8b\xcb\xef\xbc\x9f\xf7$\xa9\x1b4T\xcbx\xc4\xe6d~\x04>\xb9\x1f\x01\xa1\xc9.` \xb9\x12\x96J\xfd\xc3a+:\xf0\xf4\xbaVRC\xc8\x8b_\x8e\xce+i\x91\xa8\xd4\xa3`"\xe6\xd0Z\xb3\x18\x9b*A\x13\xe3nI\x10c\xac\xc02W\xac?\xa98\x1b\x07\x86:\xa9\x1a\xa6U8\xb5"\xe4n|\'\x18\x11\x8al3\x0b{\x9e\xf0\xbc9W@\x0c\xee\x12\n\xad\x13O,>/\x88T\xe7\xc4\xf3\xdc\xe0\x85\xf7\x8b\xbf\r\xa2\xe7\x1fs\xa8\x88\xd8\n.\x8a\x85\xa5\xad\xce\x89H\xcbF\x16\xc1\xb9R\\\xf6!\xd0[\xb5Q\x8c\xe6b#y#Q\xcf\xe7\x0cX\xe6\x1f\xf4\xec%\xa1+\x9f\x17\xad\xa8#\xe7\xf5\xe5\x10\xfbm\xbb6/W\x01&x\x93\xa87\xbdJJ\xf9\xa7tF\xee\xf5\xebn9\x19\x1f;\x95\x16 \x1c\x1f(\x07\xaa0T\x8b#\x86\xe0P16\x9c\xe0\x88\x19\xbf\x9d\xdb\x02\xef\x9a\x02\x88\x0e\xd3\xf6\xed\x913I\x1c+\'\xa6K\x01\x8b\xdc"d\xd3\x0e\x8e\xbc\x04\xc5\xdbS\xe6T\xea\x9a&\xbb-+\x97\xe1\x1b@\xd9\xc1\x14\xcd\xf5\xdf\xd5f\xee\xbe[\xd6S\xb7-;,N@\xf9B\xfd \xb3\x82\xd8y\xb8\x16\xf8\xa9\xc1\xdc\xb8q\xb9\xfa\xe1\x98\x1b\xa5}O\xb1\x0f\x84\xf0\\\rY\xaa)u\xcc\xbc\r\x97\x94\xfc\xc9\xf45\x9d\xb3\xb4\x83\xa3\x8e4\x847t\xd1\xf4\xa18\x98\x85\x06\xadu\xc4Q \x99\xb6\xfcQl\xba\xf9e\xc1\x9en\x0cOa\xa3\xcd\x8e<@\x97k\x06x*\x9b\x0e[\xf6\x80\xb7\x07\xae\xde&\xf4\xc3\xe4\x17\xb6\xc1y\x83\xb3\xc9\x84\x1e\x93j\x8b\xc8\x8cm\xfd\xc5uyaD\x7f\xd9\xe2\x0f\xd6\xcb@b\xffd\xf8j\xde>\xc0A\xa0\xcf\x10\xa1\xccV\xefI{\xf3\x87\xb3\x97\xde&S\xf2\xce\xec\xc2\xa8\x08\x8a\x0f\x00\xb2&\xda9|\x04`\x0b\xcc.\xa4\xc6V\x10\xf1\xf7}\xf3\xb9\x8a\x8b\x0b[/\x02\xad\xc3\xe5\\\xa8\xcb|^\x99a\x19\x04\xf0\xa8\xe1\xc0\\\xd4PLUe\xe5\xde\xf4\xd8\xb4%"\x963\x90\xb3\xe0\xb0|\xfe0\xfd=\xb9\xeei\xde)U\xdb\xdc\x1fH\xdd\x17\xbf\xbedB\x88\x88z\xe1\x02\x93[-\xa1m\xb1\xe7#\x9e\xfd\xea\x84N\xe3iS\xfc\x9e\x93\x00\x91\xda2\xb05\xad\xdd\xc9 S\x97\xc3|Q\r\x0e\x17\xab\x92\xd67\xd6\x94\xea\xbaT_\xae\r"\xd8\xfa\xab\x1c\xa7\x9c\x88\xd9\xf9$\x83J(EK\x8a\xbd\t|W!\x0f\x880#L\xf6\x96\xd6\xa6n\xabcy\xcd\xc7\x86\x08\xfcE\xa6\\\x8a$\xcd\xdc^\x0b6\xa5oM\x11\xbc\x99\xf1I\x175\xa6Q\x03\xda\xc5n\x9f\xc8\x10\xdaT\xa5\xf7uq\xb3\x93\x03|\xff4\xf9\xf4\xd3+\xc4\x04,\xe1F\x99\x9a9gP\x0b\x13\xd7t\xe6\x86[\xa8ng\x95A\xe61\xb5\x8e\xaa\xe0\x05t\x07\xe4\xd7\xa26r1\x14t\xe7\xadt\x8dh}\x00\xe1\n\xe3\x96\xfc\xbc\xfcT\x85\xb78\xf0\xb6!a\xca/\x89$\xc2\xeb(\xa0\xe0\xba\xf6x\xeb\xe9\xdc\xe3\x14\x1czHz\xf3\x1b{@#\x88\x91\xd0\xe7\xe0\x82\x019\xab\x83\x1b0h\xa6@\xe4D\xe3\xed\xfb\xc8\x1f\xdfn[\xbdF\x12\xd4\xa3\xd6>S\xc5\xe0\xb3\x92><\xc4\xb2\xb4\x03s\xf1\x14\x9a\x8d\xb4c\xfbe\xca\x92E}\xb6&Q\xb9\x16\xf6=\xb0UEH"$\xb4\xa8,\xd0KX\xa7\x83\xf3\xb3@\xc4\xc7?\xd8\xb1\xddX,e\xb7d\xde`\xa7\x96\x9e\xdd=\xb3.\x1f\xd9[\x1b\x8f\\\xa7\x94\xbd<\x14\xcct\x98\xb2,#\x88\xe4l0h\xec\xa9\xf6)S\x879#\xa0\x8b\xc1\x99\xb1w\xdd\x18\xdf\x8f8\xcc\xae\xe9\x8a\xe4\x1b\x04\x08o0\xe4\xe2\xb5dS\xd3s\xaeUU\x1b\xd8\xbe\xc0\x1bb\x03\xcd\xe2\xe4\x867?\xa7\\\x12\xc7\xfa\xa6\x12\x14x\xf4\xde\xdf\x9fD}\xbb\x86\xa9H1\xc4+M\x94\xdc\xcf\x91\x12>P\xaa\xb2\x01\xb7\xbdX\x9e\xc8o\xf8\x89?UI}\xe4\xfcx$m\xa2\xe5T\xc8\xeb\x05\x10\x03\x00nT\xbcUGc\xf7\x80\x16\x15\x9dz\x15g\xf0\xdc\x02Gp\xad\xe1\xb6\xa5\xbc\xae.\xd7\x84T\x067\xb0d\xd4\xe8\xb9\xb6,*im\xd5\xf1d\x15U\xf6\xfb"\x8d\x17\x1fn\xa0k\xc3M\xfa\xbfk\xfc\xd2\xc2x\xcb\x05\xb1I\xa6\xacy\x8cL\x12dN\x18\x81I\xa3&\xb8\xe6\x06\xee\x80\xd3\xe1G\xdaW( 3`Z\x14\xf8\xe7\x15\xee\x80\xa8J[\xda\xbd4+\x83\xee\xda`\xc8+\xc5\xd9H\xb3\xa5D9p\x91`\x12\x91\xe4\xce\xea\x98W?\xda/S\xcb%\xb8\xc7\xcb^\xce\xb2C\x11\x84\xd0\xd0Fi\xc2\xb7T\xc9b\xe2O\xd7J\x01\x19%\x11\xdd\x90\xe5d\x12\x18\xdc\xcf\x14[\xa3\xa0+;\x08\x9c\xb7\xb8\x96l\x05a\x13S\xc4]#\x99\x10\xf5E\xaa\xca\x00?\x93i\xc25\xcf5\xac\xcc \xe1\xd5K\xa88\x7f?\x06\xf0S\xab|\x98M\x8d%\xa55q\xeb*\x8f*\x96\xb9\xb1\x05\x11o\xdd\xf8\x11\x16u\x00\x88\xa1\xbbu\x9a\x14\'E\xc8\x02\t\xb0\xe4\x81\x07\xe3$\xf5}\x81\x91\xb2\xc0YjU\x8b\xd2\xb3\xceB\xb3\xb7h$\'\xfcf\x12\xc9\xa7+\xa5\xednutg\x02\xc7\xf3\xed1\x99\tx\xcf\x89\x08p\r\x96\x89_\x8d\xd67\xafg\x01\xf4\xaf\x03\xfa\x1e\x80NS\xd1\x88\xdf\xec\xcc\x10\x04D\x1dc;=\x8c-\x1e))u\xb0\x04\x90\xd1\xba\x0c\x89\xe8#]BQb\x9f[\x8d1g%p\xa4\xd5\xa4&\x1a\x83s\x0e\xc01\x96z\x92\x95\xd8C\xf4p4\x90\xa7t\xd6\xdf0\xc7K\xd4\xc01\xa4\xf8\x8e\xa4(\xab\x17\xea*\x95\x91V@\xb7\xa2G_\x9fd%[8\xf0\x8f\xba\xd6\x90)B\x94\x10\x0c\x0b\xff\xc2\xdaPV\x91\x04\xf1\xb1\x19\x88\xff\xfe\x17}\xeam\x86\xcc{\x921\x16\xde\x88\x80\xc8\x9dU\x8a\xdc\xd6\xe5\xd5\xb5\xb6\x11\xa5\xe0b\xa0\nJ\x07A}\xceY\xe5o\xd5\x19\xfbdN\x81\xd9\xede\x9c\xbfg\x0e>r\xe6\xc3\xfb\x96\x90B!p0$)@\xf7(a\xddX\'\x01\x81\xe1\xb3}i\xc5q\xaa\xd6\xa5\x040\xbdu\xf8\xf3\x84\x93\xac:\xe7\xcb{k\xfed\x12\x1d\xe9\xcd\xd9\x15\x87\xb1\xc4L\xa6C\xa8\xf1\t\x1f\x89t\x0b\xe1\x8bi\xf7\xec\xcc\xa8\'\x88\x7fGm\x13\xb6\x18\x1a\x0e\x133\xd3\x12@\xc7\xf2\x8e\x88\xe0-\x97i\x92i\x10\x80o\xfa\xf6\xad\xb3\xad\xfc8$\x15Ru\xcf\xc11wH\x15vu\x86\x7fw\x03\x196i\x97V\xae\x80\xd9\xee.\xac\xea\xc2\xfa\xce\xa7(x\xb8=g\xc0i\x03\x99\x10\xe1\xf7v=%\x11\x13,\xb38\x8e\x98_#F\x00\xec,\xc4b\xfdE\xd3uw\x18\xb1\xba\x1e-\xc4\x99LT;O\x8d\xb9:Y\x0c\x9bah\x8fQ\x8fS\x85\xfd\x03\x9b\xe1T#\xbfO\xbe\x8a\xb5J\xcc\xb9\xce\n\x01\x89+\x1e\xb6gw\xa15*G\x82b\x9340$\xb5\xdeG\x9a\xaa\xbb\xf9\xb9s\xee\xf2$s\x88\xc7\xa0\xd7\xdd\xb4D\x82O\xf8T\x95p\x9f\x10Q@\x8e\xed\x9c\xddu\xbb\xc4\x1b\x87?\x89S\xd2\xc7nv\x80%\x1e\xff\x9d\xb5`R\nzR>\x00\xe1\xbc\xf6\x85\xeb\xd7j\x7f\x86E\xa0:\xcc)\xa8\x854\xc44}1:\x03B\xc9\xde\xef\x9e\x12\x16]:\xf3q3\xbfO\xd6\'\xc9\x0bWP\xa9\xb3\xafe\xae\x97\xfd\x19m\x12\xd5v6\xf8!\x01\xc7\r\x9f\x1b\xb8\xb0\x0cX\x07\x1c\xe4P3U\xb5"+\xd2\xb7\xb4\x90\xec-\xb3Vo\x0e\xa67\xee`kll\x98\x91>]\x9en\xaf\xfd\xa7\n\xfb\x08\x0f\x15\xb8\xc1\xf5\xd7b3\xf8;JQ\xe1\xf8\xfc\x86\xcc\xbaV\xdf\x00oi\xd7\x9a\xf0\xc6\xfaH4\xac\xed\xf3\xb70\xc4+\xe8\xeau\x17?\xee\xech?s/\xb2\xb1\xb8\x8e\n\xd8\x88?\x8fH4\xbd\xf8\x0eWW\xfc\x91\xbd\'W#\x9cO\xb1=\xf6=N\xf1l\xc8\x90\xc8\x19\xf2 \x0f\xaa\x8d.\xd8!\xe2\x8c\xc6\x81\xf0\x97n\x95\xbf\xb4\xd8\xc3\x18\x9d\x11\xdfa&\x86A\x17*j~\x15\xb7\xab\xdee=\xd4gD\x1fff\xbaw\xb7\x0ea\xc1\x83\xbee\x15X \xb3\xb9U\x93\xda\x8c\xe1WMW(\xfdo\x80\x86X\xd8\xd6\xda\x19@\xa2\x07x6\xc0\x1f\xf4-si\x86UE_\xf1\xb2o\xe0\xcc\xf6\t\xaf\xb0\xaf\\\x83\x1c\xfc\xfa5\xfa\xc3\x02\x7f\x0ej\xc3+\x025\xe1\xef\xb1\x08T\x85\xfc\xb7\x14\x07\xc2\x0fz\'dd\xb71\xf3\xf6\xd2\xfa\x80\x0c\xf30\x1d\x84l\xc5\xc5\x10\\D\xa4\xf5\xae\x90\xe0\xa7\x0f\x96\'\x99\xb8[\xa21\x1c\xb4\x01\xa9J\x17\x99b\xcd[\xdej@e\x19J\xff\x1dRy\xe9e\xd8\xf7Wk\x0b\xc8s\x19\x123\x8d\xe1+\x0b\xab\x95\x8c<L\xe3\xbb\x15\x14\xecton\x90\xad=wr\x1fC\xfe\x93o)\xf5/ !\x96?_\x1csk\x9b\\\xdc\x9d\xde\x8bZ\x9el\n\xf7\x00Yz\xd0s_\xee\xbc.\xdbO(\xaf\xbd\xe7U\x1c\xbd\xb1\xbf\xe1\t\x8b\x8e\xd2\x1d>\x06X\xd3\x02\xf8\xda\xb3q?B\xcf\x0c\x0e\xab;J]n}\xacE_\xd4\x0f\xa6\x16"s/\x02\x92#&\xc5\x1e.\',q^\xb1rb\x1d\x7f\t\x16\xd8\xa3\x0fW\x14\x02\x16\xaa\x89\xba\x99ee\xf3\xb3mCR\x96\x1e\xa7\x93!=\xbc7\xf4n\x03^u\xad\xfb\x8a\xdbb\xc4@ \xbd\xf7514\n\x03\xdcJ\xd9!eD\xb3\x94\xcc\xed`N\xefD\x182hl\x95\x18:A\x11\x90\xae|\x17\xf5\xa4\x00\xc0\xd0\x8fj\x9b\xe5\x99\xb7\x9f\x10\x9c7Gr\xaa\xed\xa3K\x9fH\xe2R\x91\x95Ly\xc0\x12J\xa6\x96\xc6\xa3p\x9c\x06\xb9\x94\xdb\xc2\x93c\r)`\xb5\x80\x1b\x85\xce\xa7@\xe8\x08\xf6;\xa7;P\x992\xf0oP*8\xeaw\x85b\x9b\xe2\xab:\x86\x8f:\xeaYm\x8d\x16\\\xe3\xf3WU2\x14\xd5WQ\x8fi@\x81"l\xe9:8\xb1O\x0ePP .~\xe3\x86\x891\x14\x1a\xff\xdb\x07z\xef\xba\x8f\n\xd6P\xf7\xd3\x85,n\xaf\xee\xfb\xb0\xc1\xa4\xff\xab@\xc6\xac`\xe9]\xec\xff\xb8\xb6^\x9c\x8dX\xcae\xad\xe6\xf1\x9bw\xce\x07m<\xa7\x11\xc13v\xc8\x9d\x1c,\x7f@\xaf5\xbc\xe1iTN\xb8\x8e\x9f\xd9\x85\xd3yt\xb7i\x92y\x19\xa0\xec\r\x10P\x90\x8bh\xf5\x9aYx\xb0d\x9c\x8a\x1bsG\xb9\xfd\xc5\xfc\x7f\xfc_\xac%\xa1\xc1=}\x98\xf3v\xc2\x1d\xf6\xcc\xd4@!\xb1^3\xc4\x0e\xd1\xc3\xff\xf2\xbb^\x01h\x966k>\x9e\xae\x16\x8a\xfb\x98E^\x1f)\xd5\xe7\xf8\x120\xc2\xa0\xab:\x90R\x10\xa7\x16>\x9ba\x9a\xa4?\xeeK\xab\xf1\x0bf\x9aS\xf00&\x1cq\xfcbX-\xc6\x92r$+\xcd\x12\x91c\n\xc5|\x0c\xe4tx\x831 !\x0b\xde\n\xa8>\x968\xd9\x15\xf7|\r\x8e\xb2\xb9\xb4\xd9\xdc\x0c\xfe\xca\xba\xc1\x9f\ncG\xef\xf6\x1b\x14\xfa\xe0JU\x13\x0b\xd1\x03\xb0\x7f\xc4\x08\xed[\xa26\xbc{\xe8`2\xd0\xcb\xbb\x1f\x0b&\xfcUp5\xe6)\x12\xbf\x8e\xfa4\xc1\'}\xc5&\xbf\x8dS\x9d\x96\xe8!\xbd\x86\x1a\xf0\xd4r\r\x17[j\xde\xd3oNb\xb0\xa9L\x88\xc2\x80r\x14oT l^\xde.\x9d_\xe8\xf7\x95]@\xee \xcc&\xbb\xe9\xf2%\xe4\xdf(\x1b\x85\xc7\xb7\xfa\x11\xe62\x81\xb2\x15\x12\xac>P#\xea\xb0\xd1z\xee\x9ao\xebC\x08\x07\x8a\x9b\x14\x87-\x93yqb\x1a,\xba\xe7\xc8F,\x08\x01\n\xc3{\xbf\xf4\x89\xe9\xde\x9f{\xa1gKDT]>\x9e\x9f\xd3\xb59;y\x02\x88\xf4!\xcbe\xf0r\x837G\xbe/\xa4\x02\xa9B\xaef\xcd\xba\x12\x16Z%\x8a\xca\r\x15\x06fK\xc5\xef\xea\xa9\xf0\x96.\x91i\r\'y\xfd\xf0>\x92\xe8\xc8i\x89\xa3\xb6/Y\xba\x8f\xa0\x8e\x01\xe6\x11z\xeb\xf0\x14\xcb\xba`\x14Z\x95\x83\x96\xa2\x08\x96(\xb0jv\xa0\xd5`#M\xe9p\x83\xb6\xec\xceg\xc6L\xcc\xb5\xde/5\xa5\xc6\xcb*\xcb\x0c\xda\x96Z\xc9wC\x1d\xa8\x02S\x97\xd6X^w\x1a\xac\xe7\xbc\x80\xccQ\xa2W\xd8\xee\x13\xb9\xa7gBX\'\xcch-;\xac\x0f\xa3\xe5\x86\x8aQ\xfbf7\xee(#\xf8\x1b\x8ae\xd0\xf3\xb4\xc8\x96\xd2\x17\xa75\x8f1\x08\xa1\xba\x91\xe8bH\xf6\xfe\x15U\xa6:\x02\xa1!\xdea\x1a\x1a%\x16\xdf\x96c\tF?\x06\x87B\x1aleH\x9ch\xa8uJR>\xe3\x85\xa6\xfbd\x10\xbb\xe3\x03\xbf\xa4Kl\xfa\x9a\xfa\x14\x15\xb9\'\xa3\xc50\x85\xb05\x8b2}\xaa\x84\xeb\x1c(\xd4\x86\'q\x9fW\x9f\x94\xd3>Ni\xa4\xb7\xecXZX\x16\xe5\xd0/\xd1aSh\rp\x9c\xb5\xe6\x9bWe\x89\xf0\x94\xd7\x9ehi\xe5O\xbfa\xbe\x0c\xb2\x81p\xdc\x82+\xe5laA\xf5\x7f\x16J\x99\xc9\x9c\xad\x9dexa\xad[\x07\xab>\xd4\xde"a\xb1\x1d\x0f-\x14\xcaz[T\xe5Bh\x9d\xe7\x8b}8\x8c\x07N\x1d\x8b\x8aEYy|1\x86\x8e\xb7\xf4t\xc3\\/qn\xc1j9\x90spa\xd0p\xd8a>\xa3(\xfc\x0f\xcb\xfeT\x10\xe1>\x1d\xc2f\x08\x1d\xfc+\x02\x9aI;\xc7\xf60\x04\x90R\x1d\xf7\xf5\xccL\xe9\xb3\xf2\x92\xb0\xc5\rj\x11\xa7h_6\xa1H\x88v\x84\xd9\xff\xfc\x1e\x9b\xbd?\x00{\x9cM\x06\x8d\xd3\n\xc4\x86w\xda\x90Q\xcfvk\xe8y"\x82TaU#{\xe8\x7f`1*Y%\xbf\xd7p\xb2[ JA>|a\xc71I\x81\x8b\xfb`c\x9a\x12\xb5\x8d\xca\x0b\xf2+\x90\x8b\xfd\x93\xc9\xc7{3\xa3?\'&`x\xd6Y\x14\x96n\xaa\xc7\xe1/\xec\x14\xf7\xba\xda\xdcG\xb0\xa1\xd2\\\xef\x8e\xe2\n\xb5\x85\x02\xc9\x8bB\xf7P\xac\xf0~\xbc\x85\xda\xfb\xd8\xc1\x84\xcc6\xf1\xda"KB\x88-\xc7\xb4\x9f\x98\xbe\x95\xf4\xc7\xcfs]\'\x91T\x10\xe9\x1e\x04m\x1b\xae\x91\xe3\xd8H,\x0bDP=:=\xd7f\x96\xdb\xe4\xb6\xf5]]\xea\xa0\xc9\xccxtk\x0cM?O\x9f]\xd4\xaf\xe78N*-F\x93\x9f(\x82\x17\xd3o\xbf\x0f\xe9\xc7\xee\xcf\xe0\xcb?\xc8\xc3\xa1\xbb\xb5\xb0VFo\xb55A\xe6\xf9\x02\x0bt=49\x94V\xbaW\xd1D\xe7VO\xcfk7\x89\xd1{\xd0\xa1m\x94\xfc\x84\xca\x02\xd4{,{&E7\xec\t\x99H\x0e\x0bPf\x91d\xc8\xae\xf7#"\x19\xb5\xccp\xfb\x12(\xe78tP\x88$\x08N\x14\x16\x881z\xee\x9a\xde\xdd/\x9b\x8dX\xf1\x08$\xdd\xe4\xae04)c\x1b`\xf8\xea\x12\xb4\xdf\xa9\xe6\x92cX\x95\x9cTO\xb8f\x0fh\x88\xe5\x9cT\x01\x8a\xc0\xad\xe9s`\xa6d\xbe\xcc\x8e\x0b\\\xe4X\xb4%\xbf[\xe3\xf1:de\x0b\x1a m\x8e\xd5\xd3\xab\x05\x89\x92f\xc4ASLKM\x0b\xaa:I\xb1\x0ca\xf9f\xa4\x1d\'\xac^<\xf4F1|\x96\xdcu \xd2\xf7\xba\xb9\xdbOQ>\xc9_\xce\xb13\xbd\x88v\xb3{\xcc\xdf(+S^\x84M\xb6\xcaA\xc8\x12\x00\xd2\xa2\xa3\xe9\x9fm\xc0\xcbJ\t\xbb\xc0\xa0d(*\xa3\xfd\x80\x95\xe5\xd5\xdcn\xe1mQ\xbe\xe7 \x0e\x08h\xb0\x85\n\x08\xf1f\xe4\xdd\xc0\xfbzW\xd4>%~SE\xaf\xc4\xa4\x0e\xe2\xeb\x13\xf7\xa0\xcc\xe9\xd1P\x0c\\>\xcc\xed\xae\x84pS\x01\x88\x8b\x8a\xe6ad\x07\x1d\xb8\x19$\x836\xe8\x80\xdd\xa2\x0e\x84\xa5>H\xe0n\x8dJ\xae\x85\xde>\x1a\xc0\xcfl\x96\xc5\xb40/\x9b\x92\xfbE\x86\x15\xb5\x14\x1b\x0b~\xd2\x82\xdc\xf5$W^w\xda\xd7}[\\\xedWI\x9f|\x05>\x1d\x16\xcf1\xf4t\xac\xebB\xc9\xe6\xe0;z\\\x19J m\xc7\xd3_\x19\xfe\x81B\xc6\x07\xca\xf1\x88T3o(Y\x01\x18\xb878\xfe\xd9\xc9F\x1cv.\x83B@\xdf\x89J\x85\x8b\xc0\'{\x0f\xeat\x0fBc*\xadk\xd7\x15\xe8\xbexp\x1cb\xd2\x97\xb5\x0fL\xfb\x06(g\xa1w\xb6\x99O\xf0\x9eYK\x99 \xf4>g\x0f\xb5 \x81\xbc\x11V\x04$]\x1e\xb5\xc6\xc4;B\x14h\xbe\xbc[\x15\xb29. \x12]\x19>q\xf2\xf1^\x91\xd24$>_{@\xe0\xeaMD\xd5\xe7\xfd%\xd2\x04W\xed\xaa\x0b.\xe3\x01\x9f[\\s\xd0\x7fA\n\x0e/G%<\xd9\xb4^\x9ca\xe3[Y\xd84\xc9P\xfa\xbf\xdf\xc5U9\x0b\xbc\xc5\xc7\xd2\xb14\x95\x17\xff$\xa3GD\xcf\x98x\xf5Wr\xf91\x89.s\xe4\xc00\xff?\x08\xc6W\x97\xd1\xc9v\x88\xa4\xd8\xff\x1b\x82m\xd70\'PPt\x8a\xba\xb9\x8e\xa9\xc6\xfa\x1a\xb1\x8b\xd5\xf3\xfd\xa4\xbd\x8b-\xb2\xd9e\x92\xdf\xb7p-\x9e\x18\xcbM\xaf\x81\x9e\x8b\x17Q"yHpl\xd0\xb4\x16x\x18\x15\xf8\x0bsd\xdf\x86\xa8$\xc3\r4\x8e\xdb\xd2\xedz\xbc\x84\xb5\x7f\xfer\xbd\x94s\x9b*\xcc\xfd\x86\x9b\x1f\x837\x7fG\r\xaf\xe4\xb7\xe4\xb8\x12\xb9\x9f\x1a\xc2\x8cj,\xf7\x91ho\t\x178$\x907\xaa7\xa1\xcd\x1d]J\x98\x9aYW\x12\xd8\x00\xa2\xd4\x90]\xe7\xadE\x84\xd2\xe8\x01\x92<\x8dd8)\xcb\xb0\xdf\xb8\n\xcd1T\xed\x04\xf2\x92\x1a\xd6Q\xecR1\xe0\x05\xf8l>\x9d\x8a\xa5\xf1\x1e\x80b/\xfa\xecmM\xcdK\x81\xab\x08Y"\x0b\x8f\xd5\x96m\xdd\xdc*$\x11O{\xaf\xcf"\xa3\xffH\xc5\x02wJ\xf5\xcc|\xd2}o\x83P\xf6C:\xe2+\xeat\x1c\xe8t\xe3z\xa3e`\xf1\xef\x00\x7f\xa8\xe3\x9e\xc19\xdeA\xb5\xa7\x10\xd6\x88\xa9N~\xc7\xc9]\x87>\xc9\x1bz5\x96\x95\xf4\xe5\xe8O\x94@w\xa8l~\xc7\x96\xce\x86\xfc<1k\xc8b\xa2\xccD\xd5\'"PLll4\xf3\xa2\t\xda\x00\x7f\xcf\xd6\xe4T\xbd|R\x1ex>\xf5\x0b\xb9\xec\xa4\xd7\xa0\xd2;T\x003n\xc9o\x01\xcb\xd3uC\x97\x14\\\x7fF\xc8\xf2\xd2V\x84k\x08\xd8\x96\xb4c\x92w\'\x89t\xf0\xa3\x17\x18\xda\xb2\xd5\x9e\xb9\x07\xed\xb2\x8b\xfd\xd3\x99w<\n\x0b"\xbb\xb1\xda\xd4'
-IIllI1ll11IlIl = b'\x08,\x93Y\x8e\x8c\x82\xc8G\x17\xadaC\xdd\x98\x16cu\x9cfB\xa9\xc83\xb1&\xe9\xd1'
-ll11I1I11IIl1l = b'\x8b/\x03\xbc\xd61\x17\xad\x88\xd4Gd\x08\xd2\xd2\xe6U\x8b]B\xbb\xa1?zz\xda\xfd\xe2\x12\x87\xabk\xed@0q(\x08\xefCl\x1e\x94\x95\xe3,;me\xa5:\x03Q\x80\xc8\xfd\xa9\xcdQ\xdezdj,;B\x043mN\xa4#\xe1\xe1=&\xb4\xa3Z\x07*\xf4\x87\xc4\x9b\xf5\x03*\xff:\x84s\xf8D9\x82\x9a+"\x861g\x14\x8b\xc3\xea\x80\xaf\xdd\xdbp\xe1Ev\x05]\x94\x0c\xf9y\x00\xa3\xf3b\x1a\xb6\xf5\xcc\xcd9?]\x92\xb5?\x1e\x19O\xf3\x17G\x84\xb1\xfat\xb1\r\x86\xe01\xd8\x1f\x19k\xcd]\xcb\xcc\xa5\x06\x99\x91#\xccX(*\x92d\xa5\xc0\x11\xb2\xcckBZ\xb1\xb83o\xd5\x0e_\xab\xd49\x1a\x15\x98\x93\x94\xf4*\x1dOI$s\x0f\';E\x16\xa6\x87\n\x91\x08a\xa8\xb0\xd6\x1c\n?\x99\x9e\xbe\x8ePLc\x93\xc5U\xaa_#E\x00\xda\x0b\x85\x85\xed}\xfey\x9e\x84\x07B\xaf\x85\x81\xc0"I\xd7H\xbbZ\x9e0\x82\xd9\'#V\x96\x93\xec\xecB\x12\xf5o\x12\x83W``\xa3z\xd3a\xbc\x05*\xd2\x8a\x1f\x1e\xba`\x86vW\xe6\xc7\x99u\xd99\xf8\xd0\xd8\xa3$\xcb\x99X\xf1DqO\x19\xb2\xcf|\xf3\xf7\x14\xb1\xad2qz\x9b:t)\xf5I\xf7\x96N)\xb6/x!\xcbL\xbc\xa9\x96\x0b\xa3*\xc9\xaeC\xbe\xa5\xfb\xf1j\x19V/\x8c\n\xc9\'_\x00`\x92\xaa)H\xbe(\x84\x03i\x90\x1a/\x93G\xa3\x04\x19l\x85\xbd\xf7\xe5 x\x96\xf2\xb3\x14}!\xa32f\xc17F\x859\xcb\xd2$%D\xfcL\x17%C\xdd\x82\x12B\x1b)\x7f6\xca\xef\x02\xafr\xfb\xaf\x16\xb1D\xb6\xbd\nGr\x17a\x03v\xf5U\x90\xba\xc7K\xd0c\x11_\xff\xffK\xeb\xa14&\xdeo\xf1p\xeb\xe35\xcdS\xec^g\xf6\x0c\xd7\x14\xa3gg\xdc\xf4r\xcc\xd2\xa1\x9c\xcc\xa6\x08u\x07\xf0R\xa6\xba\n(\xfd\xcd\x804\xf0=\x19\xcb\xc6EN\x98\xaf\xe0z\xfcb\x9a\x07\xdf\xec&\xa6\x83W\x8b\xac\x12\x1alUL`\x9ct\nC\xd7\x9b\x04\xa5+\x10J\x07\xab\xca\xb7\x19\xf8"k\xc2:\xaa\x0b\x91).\x814\x9ef\xf4\x8c\xa6\x19\x86~\x13{\xfaW\xa8jN`\rj>\x88`\x014\x85\xb8{\xb6\xbb4q\xa4\xc0\x95\\\xee\xb2K\xef\x8e\xd0x\xf4\xaf\xa5S\x1a\xfdc"\'n\xe2!\xef\x9d\xb1\xe9xX!\x82\nZ\x94~7\xddR\xfa\xe9a-v\xc6e8\xa8\x04\x94W\'\xd8Rd\xa0\t\xea\xad\x97\x0c\x01\xd7\x1e\x9b\xe3/\x86B\xf3.\x1b:\x10A6\xe6Mc))\xda<\xd8-IC!I-\xc2\xa1\x07;\x00\x86\xdf2\xd1H2^\xdc\xc8\xd3w\xb6YR\x1c\xf2\x13\x0b\x9a\xd2\xee\r\xffOb\xc8\xf4)\x88\x90QW\x07>$p\x9f1\x99\xd2\xdb\xabP\xfb\x01\xe15\x0c\xa1J\x97U\xd5!+j\x1d\xae\x1b\x90\xb0\xc0\x9f<\x0b8\xf1^\x84"v/\xb7\xb2T\xe6-x\xa4\xaf\xf9\xab\x9d\xe0\x8c\x02\xb5[\xa4\xc9O\xd2\x08\xd0\xd9\x1dV\xc8\x07\xbd\x0eX\xbe\xe4\xa7\xc9\xc2\xc0#t\x8d\xe1\xea\xdbv\x1d\x95\xd0\x18"\'\xeb\x9a\x843\xf1Nz\x08)\x10\xe3!%\xa6Iu\xfaO\xecANo\xa7A\x9f\x8f\xe9\x94\xb2<\x9b(\xfc(8\xfc\xa1\x8an\xf2\xd7w\xe1\xb4GE\xfey\xb4\xee\xd7\xe9\xe5o\x120\x0e\xc86%\xef\xd6\xd5b\x8d\xdc\x0e"s\xa3\x84\x1e\xc7\x15\x08u\xb5\x0c\xb6\xd4\xee|d\xed\x18]\xd7y.\xc4\x1c$8iBn\x9a\x8dv*\xb1/\xe4:\xf8\x06y\xbd\xfb1\xe0\xa9\xb8\x16\x02\x8db\x1am0MYu\xb1\x02QZ\x1e\x14\xc7!\xff\x1a\xabI\x9a\x9c\x8f\x88a\x9d\x1a\x0f\x0f\xc7\xbe\x08\x81\x95 f\xf9\xc7v,\xba\xee\x8fF\x94\xc7\xbf\x14\x1d\xdctU\xb1#\xc2r\xdax\xf3u\xea|`\xd4\xd7\x19\x06\xa3gV\xce\x9d{\x9bJ\xb7U\x8bFrn\xc2\xa5\x9e\x16\xd9\x03\x14\xd8\xd1\xb09\x88|\xb6Vk\xe8\xd2\x14Ax\xa7\x06s\xc1\xeb9\xf3\xbb\xc0\x92\x16\x9e-\xcf\x81MK\r\x0f\xe9\xb4(\xc1-\xb30\xc69\'\x88oD\x8b\x19S\xdc\xe1\xc1\xbc\x91p\x17\x19\xb1\x8bI\xd4_\xb8\x9a6h\x9eS\x87WNR\xaeG*\x14}|^\xb3\x97\xe7&\x7fS\xf8\xbc\xb1\xf7dh\xe4\xb9\xc0\x8a\x0c\x7f\xe8\xccy\xf2\x07\xb8\xe8\x87v\xad2\x10\x1e\n\xbbr\x19\x97\xcf\xc1\x8a\xfa6x\xe6@\xdfy}h\xefO`,\xb3\xa4o;\xad?\xf6\xeb\xafJ\xa4\xa8\x81z\xb7\xc4\xbb8V_\xbe\x99\x88\x0b&E l\x9d\x91!\x00}\x83\x0e\x14\xab\xb2,b\x07\xcaI\xd5\xc5\xe4\x1f\x81\xa7\xe9:\xa9\xab\xbeD\xa7\xa2\xee\x10\xb56\x7f\xa0\x81\xe3\xbf\xcd\x02\xe1\xb4\x9c\x02\x8fe\xba\xf5Z\xd2\xe5\x9e\xbey\x8f\xc1?y\xf3D\xde\x0eJI\x8b\x83NWl\xbd\x13\xbe\x93\xf3\xb6\x9cN\xb5>\xc4\xfe\x8f#R\x93rZ\x16Q\xc3\xb5\xec\x96\x99\xb0@\x80\x85\xcd\x8d\x9bE_\xca\xdb~\xcf\xe4\xb8\xae\xb1(\xa9#\xc1\xff8\xf5B\xb8\xe4(\xb6\xc3,\xac&8\xcdI\x1b\xb5\x97W\x04\x84\r\xbc\xda\xa9\xd3\xe3L\x8c%\xc7\xee\xe5\xe7\xeb\x19\x9e\xcc\x00$z\xf7S\xc7\xf6\xe1\x02\xfb\n_\x93\xfb\x92\xa1S;\xce=.\x8e\xaf\x02\xbd\x8b0h\xa8\xac\xa2\xc8d\x84\x97\xaf\xf4\x92\x1b\x96\xe7\xd5\xecM\x15$S\xf1&\xda\xbd\xd3\xcd\rS[\xe9\x824?\x9dm\xd4?\xe24\xe1\x06\xc4\x08\xe1\xb1\x19\xc8\x87\x9f\x94\xec%a\xf2\xea\xaf7\x7f"\x13\xf6\xc7,1b\xf39\x15y\x8e\x01\xdc\xfb\x1e\na\xc8\xa0\xfa\r\rH\x91\xa3\x18s\xba\x00\xa4\xcb~EI&\xb6\xef5\x1f\xbdMMD\x0b\x90\x93\x0b^Z0\xad!M\xabX\x8b+\xc9\xae\x82*\x9d\xb7\x9c\n\xc1\xbc;[\xbc+\xc3M\x10i.\xc0\xdb\x17\x8fE2\x89>:\xdd4f\xb6\'\xaaF\xc78\x0c\x90\x10\xcd\xef\xa6\xc4=3(|\x1a\xb5\x94\x86X\xf2\x0f\xcf\xdf)Od\x86\xb1\x84xa\xcfw-&\xaf~\xe8\x91\x0b\'\xff\x966\xe4\xfb+\xc3\xbc\xbfuF7\xaa\xe4\xec\x123}\r\xd8D\xe21\x05%\xc1\xf8v\xfc\xb5\x9bqN\xdd\xa8\x1dc\x0fc\xdd\x93ch\x96\x02\xd1>sa\xe6\x94\xe3|\x12\xc9\xac;b5\xd5\xc5\xd1\x840;+\x1a\xa6\xd6[~\xe7@\xc7\x04\xf8\x91Au\xc7g:"\xaeo\xfbs\xd2\x82\xc3\x94S\xc1\xfd\x1aq\xe6\x00\x9a\xd36\x0e\xeey\x8cz4\xd5*1\xbd\xf8\x1a\xd3\xf5\x82u\x80\x8c\xe2\xb8d_\xea\xbf\x02\xe3\xc4\xa5KU{9\xf4\x0fwFG\xc53DJ:\xb3z\xaa\xb2J\xcf\x1dV"(\x8f\xfe\x98\xebO9\x9b\x86\xaaI\xaca#4\x18\x05p\xdf3\'\xb5\x93`fG.\x8f\xee\xbboK\xf1L\x1b^G\xdf\xc0\xab\xa6\xc3\n\x88*5"9\x14\x9an\xa1YR)\xd7\xdb\xd1\xca\x12\xf1\x90\x88\xfb\xbc;\xc8\xfa\x91zX\x85o\xa6.\x0f\x84\xce\xe8\xdd\x8d\xe8\xf9\x98n\xf2i\x14\xe3\xa3\xfe\x99\x1am\xf4YJ(}k3\xf6\x17\x83\xd0\x0cy\x9fNBd\xe4\xb4Z\xe1\xfd\x82\xe0\x96\x99;k\'c\xd6K\x95\xeb\xe5|\xbf\xee\xd47\xaf\xdc\x99\x03\xbd\xbdk\x8cs\x9f\xd6dh18\xb3\xfd\xba\x1dw\xfa\xee\xf9\xf3\xdb\x1f\x88\xd5\x96;\x9d>\xbf\xda7\x85=\x1e\'%\x0fVM\x90-ZT\xedM&\xdd4\xa1Y|\x98\xf6\x9d\x05\xc8\xbdL\xbbJ\x0c\x03\x0e\x99}m(\xd1\xd3\xe3\x13q\xe0\x84\x1aig*]\xc4\xe0\x12\xac\'\xb6"\x98j8\x08\xc5`\x98)`\xac2e\\Qw\xd2\xc8\x9cN\x1d<M7\x8c\xb9\xd7\xf9\xd5$\xba>\xef1\x8a\x8e\x84n\x03\xa5z\x1cM\x92\x83q"\xcb\xa4\xdb\x1d!V\xc7q\xb8\xcf\xb5\xd2%\x99\x18m\x8dX\x83Av\x11\xf87/z\x12Nc\xb0\x92du\\\x86\xa7%g\xe3\xff\xbb\x87\x81\xd2R\x1d\xaf\xee\xa31\xd1\x1eY\xa7\x94E\x14\x97\xd3\x06\xdff\xd3\x10\xcaL.\x0f$\xf7\x87e\xd36\x0e\xee\x96\xc7\xda\x06\x89\xeaY;s!\xb0\xc7\x0f\x17S\xc3\xa1\x84K\xd8\x07\x87O\x04\xcf\xbd\xae1w\xe9\x82s\xbf\xd5\xb1k\x05\x80\xe2P\xb223\x05%\xa0\xa5q\x19\x8c@/\xfd4n\x10(\r\r\x915`,\xdcR=&\x90p\xf0\xcb\xb1+U\x01\x1d\x15\xb2\x8b\xeb>\x11v\xcck\\\xebC\xc4\xf5\xe6=\xcc!&\x19&t\xb68,v\xaa\xbd\xd8\xe8M6\xc6\x0f?\xce\x90^\xcd\xe5\x89\xd8\x91\xde\xac0B\x18[.\x1e\x16@\xf0\rc\xc7\xc4Mzo\xe8d\xa2\xdf~V\\\xca6X\x1c\xe8\xaf\x06.9/\xba \xd0O_Y\xbe\xc9\x05i \x96A\xd5k\x89:j\xba\x0c\xa9\xdb\xae\xb8\x95c\xe1W\xbd\xe0\xe2\xfb\x91\xa6\xac\x14\xf2\x8a\x06\x04\x9bZ\xe3\x15\x7f|\xe2\x07?(e\r\xca\xc7\x8d\xda\x99\x04#a\x17\x81\xbb\xb9V\x1d\x0cG~\x0e*\x89\xe5\xaf\xdd\x0b\x88\xd6C\x82\x0c\xe9]\x16,W\xde\x9bF2\x8d7\xc7\x18\xb7`\xd3xhT\x9c\xf6-\x80KCoE\xba\x0b\xd4\x90`]\xf8x\xa0\x7f>\xc0\xd9\xb779\xbe\xd8>\xe3\xbf\x19&\xf6=\x12\x1ao\x0f*\x8e\xa7\xeag\xe2i\xf7\x1f\xc3~\x1a\xf6g\xab\xfa\x1b;\xf0\xdb\xba\xbem\xc0\xcdst\xfb\x0f\xbf\xd4Dj\xb4\x98C\x8d5\x05\xd3m\xd3\xd5\x7f\x14\x828h<G\xfe=\xa5cEp\xfd\xc1\xebxR\xc1F\xb8\xb8\xb9\x0c\x14M>\x17\x11/\x11\xba\xe8\xa3Q\x1b\xb8\xf4\xc0`\x1eQ|\x0e\x08\x8db\x0b\x0eu5vU\x8f\x80$\xa5Y\xffN\xc9\x85\xfb\xdb\x7f\xdc\xd8EX\x11\xef\x9a\xd7\xa6\x8c\xfb\x03\x02U=\n\x15\xee\x17\xcdA\x92\xb2\x1b\xc8\xfb\xae\x9ad\x0e\x1b\xdc\x04\xe0E\x98\xdf\xe3\x91%\x93\x12\x0f\xe5\x1a2\xc5\xd1\x10\xc7\x8b\xba\xcd\xdf\x98\xff\xe9\xf4\x93V\xba\xe8\xd2\xfa\xf2\xa0/\xfa<,\xbb\xb4\x05\x80\xd9\x15 \x1a\xa9\x13\xafFL\xebd>\x8e\xa0w#\xbap\x9fI\xf9z\x84\xd5\x07\x07\xd2\x9bI\x0b\x04\xf535\x8eI\x96\x0b\xee\xaa\xa6\x8f\xc3\x05\x8a\xcc\xbds ?;\xaf\xc6y\x07z\xd7\xc5j\xca\xb9cW7\x9c\xbc3A\x9e\xab\xb5\xfe\xcflSc~KH#\x1bt\xcd\x9c&\x95\'\x16\xa9c\xedA\x84\xa7\xd5\x94\xe69\xa1v\xa5\xc6\x1eC\xbb\xe2\x8fME\x0cg\xee\xfe\x90B\x92IKG\x9a\xbe\x17S[E\xd2\x01\xeb\x8b\xe1\x10\xb3\x1a*=B!\xdd\r/h\xcd2\xf8T\xe7\x91H\xae2R\x08\xbb\xec\xbeG\xb0\xb6\xeba\xd2\x01[\xfb>\xe3\xac\xe3\x12\x87`\x08\xa0\xfc\xe7\xd2\xd7\xcfF\xc1`\x81De\xf0V\xca\x15qE\r\xd3(\xfe\xd5`$=U^\xd7\xad\xe4\x1c\xf4\x0b\xab3\xc6\x95^\x8c\xf8\xad\x12\x9e\xfe\xa5\xa3D\x1c\xca\x89\xbeV\x1eA\xf3\x1eF\x12\r\x0fr\xe0\xb7]\xff\x8c\xfa\xf8&\\\xc2a\x02\xb1\xf3\xfe*wF_P|\xa2\xcac\x93`\x91%\xb6H\xefg(\xcf\xdb\xd8\xea2z\x07\x80\x9f~#w6\xa4\xef#R\xd2:\xc6\xe4\xedS\x14?\xdcU\xc6\xb9\xb6RQJ\x00?EF\xf5\xfe\x9a\xeb\xcd\xd0\xc5\x92 \xf8N2\x980r\xd5\xd0~\'P\xed\x10\x9eE\xee+1T<\xc9\xe1/\x84\x96+\xc0GC\xf0\xa9\x9a\xe8\xf2\xb9\xd1C\x81P\xc8"\xdbKl\x96#\x07_y!\x97\xc2R\\\xffB\x15F\xf0\xe4\xf1M\nd\xb3q\x0e\xc5\xb5\x0e\x8fn \x9c\xac\xcb)7D\x11*\x81\xcf\x02\xbee\x15\xd9\xa43\xb9\x88>\x8d\xb0+\x0f\xc6\x8f\x04[\n\xe7\x8a\xd7\xe6\xc1\xbc\x90\xae\xd0\xf8f \x88g\xda\xb5\xbbi\n\x8b\x86\x0b\xe5cu\xa8\xf8\xc6Q\xc2\xb8@Tg.4}C\x1d8D\xb8\x92\xacLAQ4\xb4_-\xbb\x90\x1b1j\xd6\x8a\xfb\x03`U\xad\x1dP9\x8ah\x90)\xf9\xed\x85\xad\x19!jW\xc5\xd3\xe0\xc3U\x8b95\xfa\x05\xd3\xc6\xa8\x03D\x1aZ\xce\x8b\xb7\xc1\xb8W\xe3\xe6\\\x9dq\x9c\xef\\\x02"\x8d\xd4\x81\xc9\x07OgM\xc5\xad\xeb\xa2\xd9\xdd^\x89\xf2\xcd\x85\xdc\xae\xb9/\x97U\xfd\xb0\xed\xf4\xfb\xb2Z\xfb\x02\xfcna7\xabU\xc2/\xea\xf0Z*\x8c\xae:\xf2G\x82:\xfd\xe8\xa5IHA7\xbd[m.\x8f$\xd9\x9d\xdbV\x8591\x0b\x82\x9b\xac\xd1\xdf&\xd1V\xad\x9c\x80\xc8\x8d\xfb\xae`u\x00W\xdb\\\xb8\xebp\x8c(\xbe\x11/&:l\xa0Rp\xc9\x19\x07K\xb0G\xf2\x7f\xb3\x865\x1b"Y\x83<<\xbav0\xd8x0f\xe1\xa8\xd31Y\xe5\x93\x95\x85\xde\xc9\xed\x07\x06\xdd\xe5\xab\xf2#z\xee\xa1\xdc\xdc\xeb\x0b\x06\xf2\x02{RM\xa8\x0c\x01\xfa\x13k\xd4\x0b\xc5K\x9f\xb7^\xdfY\xc2\xb8\xc5\xd4\xfa\x8b+\xca;\x9cc\xf4rn\\\x1b\x10\xed\rT\x82\xbe\x06\xd6\xea\x10\x8f\xbe\x01e\x94\x19\r\xbd6\xa5\x1b\xd4\xf4\xd3\x8c\xe1\xe5f\xef\x18\xb7\x98\xa9o\xff\x0e\xd0\\\xd5;\x1bU\x16\r\xde\xb9\x96\x8a\x7f\xeaR\xc9\xb9\xa6=\xbf\xb5\x1as,[\x07\x0c\xfc\xaa\x9d\x8am}\x9e\x19:\x10f\xbb\xc0\xf2\x99c\x9eWG\xee\x15-\x91\x1e\x0cw\x0b\xa7\xf7\x99 \xb6f\x02D\xb9\xc8\xc2E\x94\xf9\xa3\x8bLOA\x0eQ\xaa\x0f\xc6qM\x9a\xb6\xa9e%\xfb\xbc`\xa6g\x02\x06\x08\xb6\xbb\x00\xba \x88\xdf\x87\xee\x14Cl\xaax\xd4#D\x8d\x9eT\xf5L\xd6\xe4\xd9-\xca\xde\xf8{\xde\x021(\x10{S/\x93h\xbb\x07\xc2v\xa2-\x98J>z\xad\xea\xb0P\xca\x07}\xc5\x13#\xb0N\xbck3\x0c9\xef.\xa2\xd9\xffb\xe9\xd0e\xac\x88\x0c\xb3D\xbcM\xd95\xf6s\x1e\xa9\x18q\x16\r1\xb1\xdf\xd0\x0e>v\xee\xbd!W\x7f\x8cK\xb2W\xe0i\xdc\x8eKclM0L#\x98y\x95\xb4\xf55\x00qY%\x84A\xd6\x0f\xb3\xcc|ap?\xb9\xdeu\x07\xc4\xbbR\x83X2l\xf0\x9a\x17\x9b\xe5>\x90S\x0f\xc7Qr1M%+\xb6\x95Rp\xb1\x0e\x9a\xa8\x11\x10\xff\x90T\xe6G\x83I\x870\xdc\xa1\xedG\xdev\x9c\x84/%\x90a\x01a\xbf\x0b\xf6\x11@\xd9@B\xe55\xe4\xde<\xb8u\xa4Q\xb1<\xc0\x0f\x1fa\xd6\x1e\xbc\xbf\xb2;\xa1/\xd4\n\xea\xdd\x9bkv5\x1b\xa2\x92JjM\xd1o\xd7\x17\x1bYb+\xb5\xbe\xe8\xc1,\x07\xad\xd3\xfe\xe0\x8b\xbe\x01\xa9\x90\x8a\x1e\x88F\xf4\xf7\x8eO\tz\xf0\xb6XN\xa3\xdb\x1a\xa7\x82\xb2\x83m\xa16B\x93qc\x1c\x81\xb8\x8d\x82\x11\x86xm\x90L"\xd5\xa5*\x03\x98\xac\xfc_l\x05V\x93\xa8\xe6\xe1\x92\xfd\xdf\xc6\xfd\xd4\xdes@\xca\x8a\x9dK<\xceP\xeb\xaa\xea\xd9\xeb6Q94\xc4\xdbI\xc4\x93HH\xdb\x9c\xd9dvp.\xe7\xcd\x0cI@\x87\xe4\xf3z\xa8T3Z\r\x1f\xe0\x03F\x9c\x93\xc1\xc2o\x90\xb3\xd4\xd5nm\xc9\xc3:b\xab\xeay\x98mk\xe1\xa9$\xbb\xf1bvz\x16\xbe\x90\xa6\xc1}\xae\x90\x98\xd6\xf7\x84?BV\x0f\xb7\x14\x84\x1e\x06[FS\x9d\xb7\xd2Z\x7f\xff\xc8Zh\xbfn\x1b\xd7\xae\xcb\x18\xce\xe2\x10\xc8\x8e\xd7\x9f(\xaa$\xdb\xd3DB\x01\xa2\x1e\x05\xf00\xf9\xc0\xbc>@\x93\xe95\xc1x\xe2v=\xb4\xc1_\xd4\x92\xed\xc5\xda\x1f\x1ei\xf53\xe5pz"\xb6\xa5\x9d\xa6\x15Y\xc8\xd8\xe8\x99\xc4\xa4\xcf\x91 \xc0\x9d\xb3=\xca\xef\xf4H\x01\xe2\x00a\x91iZ[L\xe7\xa3\xe2!\x162\xd1vj1O0\xb5}\xf2\x06H\x1c\xf4t\x80\xd9\xc4\xa8\xd2\xf4F{\xbb\xea\x82\xf4\x0b\x06\xbe\x0e\xa68Cs\xba-\xf6\x92\xca\xd0\x9at`\xb5\xb3\xe9z\xe6\xd0\xa1\xdao\xb5\xdd\xf6\x86\xce.\xa6\x1eq\xb5\t\x85\xa2\x19\xf7\xbe\xa9\xbfK\xc5Qw9\x12.\xbc\x94\x8d\x96\xd1\x91~\xfb\x87U\x814/\x18?\xac\xe5H\xa6\xae\xe93\x0b]\xe8\xbbE\x04R\xb9\xc7\xb2R;#r\x7f\xe3\xb5\xce\x86W\xebD\xda\xef&b\xaf\n\x08"\xb1js\xcc\xa3_\x9a\\;\xa1\xb1a\xc5\xbf\x8f\xd5\xdd\x8b7\xd0\xd6\xab\x7f\x9bK\xc1U\xd2C\x9f\xadRY#\x8f~\x98\xd9\xb9j\r\xf3\x86j)\xe2q\xf6\x12N^\\G@\x8b}\x1e\xe5\xbb\x93\x00=\x0bQ\xef\xa5\xb9\x0c\xb1\x8b\x97\xdd6\xc5O\xc6\xa15\xf2,\x1eg\x8cY\x95#\x8bc\xb9\xe8\xa1\xd3\xb1\xc3\xa0n\x16\x8e\xccI}R\x18\xe7P\x19\x8f\x9d\xfa>\'ET\x85\xa7\xf8r!\n\xd7\xce\xd4\xd8~\xd3\xdag\x8d6n\xee\x19\xf7K \xae\xee\x88\xeb\xd8+\xb3\xcd\x89Mx\xc1j\xc2Ik\xab\xb2\xa7\xb7\xbb\xefx\xb0|\xa0\x91\xd3\x96j\x85+,\x89\x8e\x8c\xcd\xa5\x8aK\x81o\x03\x8d\xa6\xe7\xf0a\x95;K1+\x01\x18\x17\x96Ji\x8eb\xce.\xcb\xb9\xf6\xae\x9e\x1c\x07Q\x1f\xdd\xd7\x06\x1f\xf4\xe5\xb7\xdb\x90\x0e,\x18\xe7\x03\xaa\x16\x0e1\x07\xaa\' \x01\xb8\x9d\x19M/\xd6\xc6\x8eaw\xf8^\x1e{\x00\x9a\x08~\x0e\xdeU2\x9a\xaa_F\xbc\xcar\xe48\x0c\xb6\x03}\xcd8\xea\xba\xcc\xb9\xfd\x94\xee\xe5\x8e5\xed\xb2(\xe3\xc85\xd68\xe5\x84\xa2\x8bP\x8b\x93P\x89\xad\xe0\xf5\xa1\x99\xaa\xfb\xb8\x9f\r\x83\xa5\xad\x18\xd4\x0c\x8f\xae\x08\xf4G\xd3X\'[\xf4\xd3\xf6\\\xd5\xa6\xa5\xd5\xbbB\xb6\x87\xc01\xdf\xdfm#\x11\x98\xd6\xd1\xd7\xb0\xf9\x06e*\xba\x11\x9fr\x88=\xf2\xf1\xcba\xe7GVw8\xe7\x8a\x0b\xad[,\x17|\xca\x826$#\xe1\x16h;(\xf1\xe9\x94\x1fT?\x0f\xe63S\xa9\xa7\xa8\x9e:s\xe6C\x19Zx\'3q\x96RcGD\xef\xbdC\x0fP\xbe\x82\x0f\xe5!Yf\xf15\xfb~![TZn\xfd\xa4Ho\xe9\xeb\x00\xcaBu\xba \xb0\xcd:l\x98\x93\xff\x97\x05\x90\xa5\x94\xad"eQ\x1e\x7f\xb8%?\x11!m/D\xb5\xa3>xL\xe1\x90\xac\x05z7\xa4\xa4{\x1cO\x0c=\xbe?\x11\xc8\tT\x7fGW\xea\x8c\xeb_%\xa2\x88Q\x1a\xf9\x12x\xce6\xaf-\xc3\x9e\nk\xfe_\xd8T'
-IlIIIIl1III11I1lI1 = b'8\x96\xcf\x9eL\xcc\xf6\xfb>\x03\xcezg\xa8\xb4D]\x92\x95\x16\x7f\xbco8\xed\x8c@ C\xea,\xae]:\x11qkti:C\xb8o\xa5\x88k\xb7/\xd0\xe9N\xe4\xfb\xb1\xd0\xad09\x01u\xb1\xecf\xf0P\x8dGC\x05\x01\x8b0@\x1f\x1a-\xc3\xb4d\x14OR\xc9\xb8\xdds\xd1\x91\x00!\xe5\xf3\np\xbdK\x1ca#\xa4\xbd\xa4\x1b^nf\x1bNIn\xa8\xc6*/?PS\xb9\x7fYS\xc7\xd5!a\x11\xb7j\x88\x90\xe8\xc86\x1fI\xf5@\xfd\xd5\nh~y\xba\xad\xa8\x02\xc8,cHeCk;\xb7\x18\x87\xe57\x11i\xa2\x1cg\xd9\xa8\x01\x02\x9fd\xc5\xeeU\x90\xc3)\x03]\xbc\xe9e\xe3\xc5E\xc0\x84\xa4a\x90~R\xdc\xb3j\r|\x14\xb8J9\xa0\x12\x98\xb8\xef\x8a\x95!\xe7(\x0eC\x8e\xcf\xaa\xb7\x10\x15\x1e\xb0Q\xbe\x12\x06\xfa\x06\xb8\xc9\x00Qt.\xa8\x8c\xc3\xce\xb6H\x1c@\xd32r\xa6\xdc\x15\xb6B\xc2\xb5\x18\xa5; bA\xfe\xb9z\x9b#\xb2\\\xad\xea\xa0R0\x10W\t\x05\xa3\xf7\x08\xcf\xd0\xfa\xd6\xa7V\xca\xc0 \x1d\xfd\x0e\xb9\xc5\xf0\\\xa6\t\xd5r\x08\x15f\xf3\xfbh!D$\x10\x01\xdbs\x0b\xf7\xbd\x99\x8c\x89\xdfxg\xb7D\x97`_7h\x08JBD\x92\xae=\xd4E\r\x8a\xd6\xdfam\x0c\x05\xa0P!g\x8d\xdaN_m\xf5\xb5S\xb4\xed;9L\x04\x8c:\x94\xcf\xed\xf8cuD\xd3\xabxI\xb5`\xf2\xdeO\xf9?\x04<>R0\xef\x90\x7f\xdb\xa2\xeei\x1e\x1b\x0b1\x18\xbe(\x13%\x93\x9b\x1d9\x8c\x0b\xfa\xb7Qm\xa8\xd46l\xb9\xe1\xd1\xb7\xfa\xa9\x11\x9a\x89\xbf\xeb\xa28\x96\x84v\x91\xde\xab\xff\xe4A.\xae%\xd0\x18z\xb1\xb5\xbd\xf2\xf23\xc6\xaa\x1a\xc3\xb52K\x15\x8b\x123\xbfKz\xa5;\xc2q\x01\x01\x04<\xeeQ\xea\xa8\x95\x84\xfcwK\xd0\x9fD\x0cN\xf6?v\xa4 \xd7\xdbS\xcb\xb2\xbb\xef\x01\xf29E\x7fP\xbd\x0b\x11@\xa3?\x87MMCl\xc2\x9fq\xad2\xd4\xc7%\xa9\x83\xb1\xaa<v\xc2\x1e\xaf\xe3k\xdc\x13\xd4q\xf9Qs\xf2[\xa1F\xc2*\x07\xb4\x1e\x04\xe8\x1c\xcaH\xce\x024\xae\xdcu!\t\x9c&Q\x81\xae\x0ftdk>C\xa3\xc8\xb1\xb3\x17\xa4/XKt\xbb\x12\x07C\xba9[\xc9\xa1\xd2e\xeb\xe3\xc0\xdd\xe0:\x8fP)\x08!\x9fZx\x12\xd9V\xde\xf6D\xbcz\x17\x1c\xe5\xb7r_Y>\x9b\xcaT|\x00\x08\xa3\x1a\x8a\x02z:\xa5\xb3\xbf\x13\x16wl\xfa\xc3\x9c*\xf2\x7f\x11q\xa0\xb7\x88\xa30/L\xd8\n\x97%\xfc8\xe3\x95\x813x\x17\xe5\xee\t\xbe4\xcb\xab\xf1\x0f\xf1\x84\x8dW\x1be\xbd\x80\x07n>v\x1d\xc0\xe3b-\xa1\x02\xcd\xcd\xed\x9f\x0b\xa0im\xb4\x9407\x1f\x7f\x1b4\xea\xb9P\xaaA=\xfem\xd5\x1bdW\xe1t\xbe?3{\xf0\xc5Y{\x86?\xe0?\xceX\'\xe4\xd3\x1d\xe5\xcc d\x0c\xa5\x85\xe6G)\x19D\x04\x8f7~\x832\x12+i\xae\xd56\xf7\x02\x90\xce\xac\xaf\t\xc2\xee\'\xce\xcf\xee\xf9m\xda\x9fcQ\xcb2\xefJ`\x8cQ\x80V\xf1\xf3\x16\x9d\xe1\x8bL\x8d\x1f\x9d\xb8\x9c\xea\xcc\xf0~*\x9e/\xf4\xbc\x1d\xa0\xc9\xcez\x8b+\x91\xb4\x1dK@\x91\xba\xc6\xbf}\x11\x9a)D\x02\x81+(\x01Jg\xdaP\xefp\t!Q}\xb7\xfb\xd9*\x8e/\xd4\xf6\x01=\x03\x9b\x02\x1d.\xc6Y+\x05-\xd4\xa8\x0br\xe3.\xd4\xa5\x13y\xfe\xa2\x13|\x81\xd6s\xe4\x1c\xc7\x17\xa0K\x8etU/\xea^\xacO\xeb\xbb\x18G"\xad\xc4"\xb5MRt\x91\xe4l7\xc1NX\xa4\x11\xb5\xe8\x8f\xb7\xecrTq\xa5\x9f\x96\x0f\xa5\xda\xb96\xcf\xc6\xb9sE\x8c8\x9e%\xe23\x03Ze\x8c>m\xefIC\'\xfahfKj\xb1Q\x01(\xe4?\x83\xcf\x05\xcf\xa5\xd1kZ\x0e\xe9g\xaa\xda"3j&\x9d\xc1!\xf5j\xdf\x05\xe7\xf6\x7f\x17r\x8f]nv{\xc7\xe1\x87\xa5\x1atM\xe7\xa1=\xe8\xbd \\N\x9d3\t\xe7\xf4[f\xd6\x02\x85\x8eP\x07\xf6\x1f\xc6\x8a8N.R\xa3.<I\xe1k_T\xbb\x16\xdfOOn2\xaf\xa2M\t?\x02Ub\xaf\xcb\xc5\xe1\x07\x9a\xa8\xea\xf9\xf6\x0c)\x80`\x188@\x01\xf6q\\\xbd-\xcd\x07\x0e\x07\x07\x83\xbct\xaa=\xa2\xd1\x10\xf6\x91u\x89\x95\x19_\x1bI\xef\xb42"\xf6*y\xc0\x18\xe0*\xa0\x18\xfe\xa8<}f\x92aG\xc6\xc6\x81a\n\xdd\x7f\xc5|B\x8a\xd9\xb8\xca\x13\x0e\xe9\xb3\xa3\xb9(c\x98M\x0f\xb6\xbd\xa8\x0f\x97\xd8O\xa9\xd5s\xb41\x1dqFU\xf7m\xbe\xdf\xd1\x98\x91\x9f>\x0b\x17N\xf6k\xe4\x11\xac\xf8\x14\xb0#/\xbbt\x0b\xdc\xf3+n%\xae\xfd\xc7\x92\xff-\xadO\xe7\xfd\xde\x83\xc3\xdb\x96\xafR\xf3b\x1d\x19\xf8.c\xba\x04.\xa7\xeb\x15\xefZv\xa4$\xa0\x04\xc3K\x15\xe2\xe4\x8c\xc7\x86SH6\xdf\xd3\xa0\xc2\x94X\xb1\xa7\x11o\xcf^\x1a\xed?L\xb0\x8b\x14_N\xdep\xf8\xd8I\'\x04\x94\xe63\xe4\x15L\xfbE-\xe4\x1dD{J\xae\x8bl@wd\xe2\xa1\x93\x16\xdc\x0c\xe0\xae\xe8\x96P\xc6\xb3\xed\x8e\xe35{\xcb\xe6.\x1eJ\xd9\xd5P\xd6B\xa0/\xe7\x90\x16\xa6\x12o-\xfe\xf4=\xbf!\xc4 I\x9a\x18.\x8d\xed\x80\xf6\xfc\xddq\x84\xa70=\nI\x91G\xf3\xc2Z\xe7\xf2\xc0\xa8\xac\xac\xc4U3\x1a\x8cLE\xf0_\xba\xed\x19B\x9b\x140\x836\xf9a\xc5\x08\xb3\ra\x80bZ\x08\xa8h3W\xfaB\x1a\xfc\x86U\x00v\xd9\x84\x87\t\xb6c\xd9\xee\xeb%\xe6\xe6WC\xe8fN\xa0\x91\xb5\xa3\xb3&7\x1c3\x92\xc3\xa2\xa8\xd0&$\x8e\x1c\xbel\x956\x14b\xf5\xb5%#\xc6;x\xbf\x80;D\x8dmFw\xb4\x1b\xfe:\x84\x9a\xe2<D\xef\x07\xc7\xbf%\xd5b \x19\xf0\x1a/\x1e\xb4\x88\xb8\xa03\x1e\xca\xeb\xd0g\x8f\xce\xd1u\xfapK(\x87j\xfb\xeaaL\x8e&\x89[\xf2h\x9f4\x00\xeb\x8f\xa1Q\x9c6h\xd6E\r\xf1\x1d\xdd%\x82\xf9\x9b\xf0f\x02Y\x9e\x14u\xf7p1ANX\xd8\xce\xe1[\xb9NY\x82\xcfQX\xdb\xf3r\xdb\x82\xea\xe2\r\xbd|p/\xa0+\xb3\xb5\x13r\xc5\xf0A\x17\'\x9e\x93\xcde\xef\xae\xe1\x1b\xe8\xc9\xc7=\x84\xe0\xc7\x88\xb0\xe4dHe`\xe5\xb7$^\x83\xe4\xc9K\xb3\xb6f/+\xe2r^\x85E\x82\xf3rdH$\x14\x99\x86\xaa\x80\xa9\xf8C\xf2D\x8dn\x16\xe5\xf4h\x9c\x91\x9c\x8e\x9d\xcaQ\xf7Hby\xb0F\xef\xfc\xebO\xebGC-\x15\x9e\xa3B\xce\x0f\xe8\x00\xef|\x94\xb5\xaa\x8f\x1f\x80H\x92{c\x87\xec\xe8n#\xa8 b?\xe6Y\xe0\x8a\xa2{\xc5#\xe0\x95\x1d\x9e\xa9\x1bjN\x00\x9dhOy\x80XL\tCJ\xc7\xbe\r,\xc4E\xb0\x10\xda\xfaN\x8a9\x98\x1a^\x18\x8f\x17dh`3Rl\xd6\x8a\x8f\xb4\xf2\x98\xa9\x81xS\x1c\x8dSO\xdfN\xf5\xbf\xce\xaf\xa8ZW+\tZ\xf6\x12E\x8d\xca\xf3\r8D\xcc\xdc\xf7h\x06\x93\xc7D\x03\xf1o\x00\xdba\xcf@\xd8\x12\xa4\xc1\xd9\x87\x99C;\xcd\x1d8\xfb\xbb\x9c\x88Ei\x9d\x99%\xf2g1\x0b\xf3\xfb\xae=zI\xb6CK\xf8\xf3\x8e\xab\x18Bb\x19\x0b\x17\n\x88\xa8\xa2@\x06~]\xf5&\xe3\xee\xd1\x95\xfc\xe4)\xedQt\xda\xe7q|B\xd6&~\x95\x97\xff5x\xcf\xe5bRb\xdd3b\x82\xbb\xf8\x80\xbc\x87\xfa\xd3<jd@\x9b\xdd*R\xc9v\x84\xda^9\xecd\xa4\xe5T\xa9\xfap\xcc`\xd1\x1eP\xa2\x8b\x9c\x89\xcb7\xc4\xb4\x18a\x91iTW(&\xa2\xdfaE\xb5S\x17\xcb\xb0h\x94(\xff:)\x18Z\x7f\xdbl\xdb\x93\xc3 \x8c\xc2\xcc\xe9Q\x1c\xf5D\xaec\x0539q\xdfd\xd7\x99/\xdf\x92e\nt&;\x1b\x87\xc3\xbe\xb8\xd9\xac*`\xbev\x8a\xa6>Sd\x85z\xb7\x1cDDc7\x87\xd0\x9c\x82\xe8\x06n\x05\xde\xc4Qm\xec7<d\xfcIh\xbcY\xf3\xe2\xe4\x7f\xb5e\t,O\xb3q\xf3\xb46\xf7=\x14\x1f5\xfb\xfdT#\xcaC\xebH\x18w\'\x04/\xf6x\xeb\x04"s\xe6#\xf3\xad\x0c\xcf%\x8dO\xf5N\xce\xe2\x06\xcds\xfa\xe1\xf4\xc9\x06\x18\x8b\x11\'b\x06\xae\xecVf&,\xf7s\xf2\xee\x9f\x13\xf3\xce\x80\x17%H\xe2j\x83m\xde\xd0\x8dja!\xdc\xe4\xdflL\x130\xd1\xbc^4)]\xbcir\x8b\xeb\xb7J[\xb6\xdc{B\x9f\xd0\xefb\xa4\xe3\xa5H\xd9\xb0\xd0\xf4>ZlJ\xf1\xa8\xc2\xbdx\x9f\xba\xc4\xa5\x10\xf6\x8d\x8f\xd6\xb9\xbe\xd6P\xbd\xf6\x18\x07\xf4\xe7\x05\xdf\xcf\xc5/\xcb,\x10M\xc5\x94\xb4\x016\x96)\xad\xb0\xb3\x7fM\xe4\xa6\xa7#\x12L\t\xfa\xda\x805\x9b\xb8\x1a\xceI\xbaaI\xc3\x0c\xd5\xfc-\x187Q?\xae730\xb3nn\xde9\xa4\xeeA>6\xbfi\x0eX\x94C\x83\xae\x9eN\xf9\x82\xd0\x18\x0b\xa2\x0f\x07\xf1\x04WM\xa0@j\x92V\xd1bY\x94\xf4pa\x97\xaa\xdd\x95F\xe8\xb2\x83\x83\x83\xe3G\xb7\xf1\xe9C\xd5~ \xacb\xb0\x0f\xde\xc5x\xa1\xfcz\xa5B\xcf\x02(\xf9\x87w\x97\xd4\xc6b\xb9\xc7f\xe7\xee\xcd\x83\xb4\xe5\xc4z\x01\xd0~_\x90\xc4\x92\x19\xc9\x0f\x81<\xdf\xbc\xe9\xfb\xa8\xce\x15\xda\x90,\n2\x86\x88($\xa9\xa5Qx^Z\x91\xee<\xe9`\xad\xd3\x89H\xb7x\xd3\x93`\xce\x05W\xa6\x1c\xb9\xfd1\xae\xa5\x83s~+\x0bU\r\xa4Z\xfa4$\x89\xbc"\xba\xed\x94\\\x7fdo\xb8\xa2\xd2%\xa8W\xa8\xcf\xb9\xbb\xfd\xfa\xef{\xbbb9\xabT\x12z\x10\rv\x97\x92\xe8\xa7K\xc7N\x06n\x15\xce\xe8\xa3\x03\xfa\xdc\xa8\xa4-\x0bL\xb1\xdc\xecJ\xab~\xfaQ\xbf\xd1\x8fl\xae\x03\xe0\x13\n\x8a\x92\x19\x80\xfe\xcc\xc0G\x0ed\x17\x9b\x89\xc3uK\xb7\xa1I\x910;A\xf9\xdd\xd8\xbd\x03\x05\xe0x\xc2\xd1\xf3\xcdN\x17\xda\xdbjO\xcf_?~\xf7\x02\xc7\xc8\x81^\xe8\x1f\xa6\x01+\ny\xfb6`\xbc\xbe\x94y\xad\xf5\x01\xb5}\xeb/\xe6 \xf7\x10\xa6\xe3\xfc\rD\xad\x99\x858$\xd1>A~\x16\xb0\xb9t\xdd\xa6\xa5\xb3\xaf\xf0\xa6i\xcc<\x8f\x07\xc2\x88\x1e\xa1t/\xd8\x03\xa6\xce\x0e\x1c6\xb3\xdc\xb4\xfd\xf9\x83y\xc0\xc3\xce(\xcfB\r\xd7\xf8\xae\xeaQ\xac\x1d5\x06\xd8.\xeb\xb6\x87\xbd\x94&\x0b3\xcd\x9a\xf6u\xc4\xf5]\xec\'\x01LL\xf3u,\xbb\xbf5\x16\xa8\xd4t\xe0S\xb1\xd0\xfa8Qr\x85s\xe2\xfa\xc0\xec\xde!@\x03\xf1&\xd7s\x87\xd7\xb8\xaa\xa4W\xda[\x0fE\xb5p\xd0L\xce\xa9\x9d>\xbb\x8d\x03\xac8\xf2\xc2\x0f\xe8\xd8r\xe9\x00AU\x90\x97%\xb0h\x83e A\x87o\xc6{w\x12\xc2\x87\xab\xf1\x05\x87\x86\xab\x02\x86\x9fSo\xe6\xeb\xe2\x1d\xeej\x13;y\xdd\xd3\xb3\xfc\xe3\x85\x9a\x82w\x10\xe1\xcc@\xad\xb5}\xd7w\x9e\xecq\x08Qt\xa0\xd4\x88~\xdc\x84\xd5\xf39\xc53o\xd9x$X<Z\xbb\xa8\x00\x8b\x81\xed\xcb\xe2\xd8<\xbf\xac\xe6\xb5c\xd1e\xe0BI\xd2\x7fY\xcaI_\xd6w\x91\xb4\xe5\xce!\n\xc6XCT\x05~\x9a@\xaa\xbaP\xa2<\xa4jL/\xb1\xe3\x06"\xdf,\x04\xb0\xd9A\xa6P\xc4`>W\x8e\xc3\xdew\xf2\xe5\xf7\xd5B\xb6\x8fC\x12\x0f\xe1\r\xb6\xfb\x95\x85\xe7\xad\xd4\x05ir@\x1b\x08g\xf0Z\xe6\x99zPvO\xc8\x90}mD$a\x98\xa2\x0eF#\xc6m\xf1\xd3\x16\x80k\xff\xa1E\xdc:\x99\x814\x99\xdd\xc7\xd6\xeeen)\xe3q\xb1\xb6\xd6\xfb\xf1sbx/U\xb4yOrm39\xbb\x0bHF\xf1\x00;\xd9{\x0e\x113\xd4\xa2\x1d\x85\xb6"\xd7\x99\xf6j\xd0\xbe\xcdM\x0f\x17\xbd\xb2J\xb5#U\x88p\xccMz\xab3~X\xa2Z\xe8\x13i\xd6\xd7\xa7\xf3e\x00\xdag\xeb\xd3\xfc\x96]P\'\xbdp\x9c\xb7\xc0]?x+b\x0f\xca\x87$\xf0cO\xeeIC\xb0u\xde\x9d\xa6[\xb8^\xd3\x18\x1a\x9c3\x1a"&@hl\x0b\xeb\x8a\xbc\x8fE6\xccB\xa2\x82\xc1\x08\x0e\xc1\xf9\x1d\x9cua\x9e\x0b\xd8\xcbx\x10Z\x19\x11N\x0cb\xe0\xac\xd5Tv\x9c\x02\xa3\x98E=F\xe8~N\x0e."\xad\x06\xb0\x03S\xc8\x8e3h\xf7F\x96\xeb\xf0U\xed\xcd6$\xdd\xa1\xda\x90x\xc9i\x0f<DV\x0c\xad\xd7\xf0\xa9\xd6\x94\xd8\x13;D\xc4\x82\xd36\xc7\x99#R\x99\xa9\x04!p\xfcB6\xf0\xc0;\xd0\x13\x89\x1b~\xc1\xb9 .\x8b\xc2\xc8\x04\xba\xfdi\x89\xcf\xc8H\x06%L\xf6\x9b\xc3k\xb87\xa0$\xba=\x02\x9d\xd3H\x94cF2\xc9\xd3\x06`\x02+\x8f\x8c\xa5\x1b\xdf\xe4\xb9 \x80`.)\xe2\x17\xf9\xb2\xfbz\xa3X\xa0\x14\x91\x89\xd0\x0e\x87\xb1;\x84\xaft9\xab\x07 ~Us\xeb\xd5\x08\xe8\xd5\xde\xd9\xe7\\\xb3\xba\xa15 \xf6\xfc\xe6\xed.\xe3 \x8f\x01\x8b|N\xf8\xef\t\xb8\x1b\x1a\x9a\x8f\x13D\n\xf8\xef\xb5\x1a\x047\xba\x9a?\xef\xde\xac\x1c\xf1\xe8\xf4R{&\r\rz\x97J\x04\xb8\xac\xec\x1c\xb9T\xc2t\x18\x8a\xd1\x9ek4\x14Eh\x15\xaf\xc8G\x9f\x9e\x8eg\xfc\xee\x1a*\xf6\n\x94\xb8\xb2\x12\xb9\xf4}\xe7\xd4\x1a\xaa\xbf*\x12^\xc4\xe4(\x7fol\x1c\xfa:\x823\xce\xdd\xbf\xd9\x98F\x99\x0e\xae\x0b\xe7\x0f\x11B\x16M\xf6`\xf0-u\x1f\x08F\x9f\xfe.2\xb1!\xa8*\x0e\x89m\x06\x0co<\x9c\x0c\x0eiCa\x84\x8c\xb9\x13\xce4s\xdf\x08iPd\xc2s!\x0f\xb6\xc7\xaeA\x83"\x10\x19zw\x03$"DP\xb3\x18\x07\x1b\xc2\xb3\xcc9\xdf\xcf*\xa2\x90\xa1\x9a\'\xfc(\xf00\xe0\x1f\xd5_\xc6\xe5Z\xf63\xd0C\x1d6\xa5\x02\x86\xdc\x04\x9d\x0f&Xo9n\x8c\x9fZHT\x19y\x91\x15\x9b\xc6\x94\x92"\xbf\xd2\\\xd7-\x86\x04e\xbc\x81/\x96\x00\xb2\x07\xe14\xa8\x9c&/\xcd\xfb\x85\xebr<\x0c\xc7<\x90\xd6\xd5\xcb\x12\xaa\xc5G6$o\xc8\xde\xa8\x87\t\xd0\xd6\xc0%E\x15\x16\x1f\xea\x05\xed>\xf3\xe8\xc8\xb3\xbf2\xcc\x1c0~\xa2\xa0\\1\x86\xf3Z\xea\x8aIc\xce\x8cVu\x9cg\x06]\x8e\xcd\x95\x8dG:\xc3\x82\x1c:N\x15\xd6B\xc0\xc5\xa2=\xeb\xbf\x04\x9c\x0c\xf5\xbbI\x1d\xeb\xe4\xcb;\x016;\x07 \xa8l.\xe3\xc9;\xd6\x9d\x9e(N\xfba\x92:\xbbTe\xdfb\xe1d\xe2\x80\x9d_\xa4\xe7k[\xba\xae\xfa\xa4\xd3\x8a\xa7\x864\x80\xe1\xfb!\xa6+\xd85\x96Ux\x15})\x11\xd5\xfc]$5\xee\x8a\xe7[\xaa\xf8\x14\x96\xf65\xfe\xa8(\x06\xfav\x95\xb4!3\x85\x01 \xa9\xe31\xb9\x0b\xd6@jL\x92m\xd1(6\x1bD\xd1T[\xbb\xcc\x9e4<\xd7a\x97\xbb\x1ehj\r\xdd\x06+\xab\x83\xa86\xe7\x8d\xf0\'\xa7/\xafB\xb1\xc9\x03\x9cn\xc5\x9f;\x90\n3\xf0\x06\xf9\x04?\xe4\xabM\xc6\x8bA\xb5\x9f\x18!\x8c\x1f\xae\xb5\x1cP\x89p\xe8K\xbf\xbd\xf9\xe3~\x1d\xf6\xeb\x18X\xa7\x02/ix\x81T\x1a\x1e\xa7B\xba\x10\xecX\xdc\x12\xdf\xcd\x98K\x1d~jg`\x85+{s\x02W2]\x9a\xd9\xb4N\xad\x82\x8ck\x8d\x93\xd0K\xae*O\x1ekd\x92\x94\x07\xea&\x19\\\x93\xb8\x87-\xf6\xffx8\x8d\xa3p\xa30\xd8\x02\x9a\xc3\x03\xea\xd7\xa6\x85-\xc7\xa2\x05\xea\x91?\xef\x86\x85\xd9\xab]\xb8\x06\xca/\x83$\xa7\x1cY\x06\xd4\xe7\x93\xb4G\x87\xcc\xca\xb9\xbe\xe09G<~\x1b\xe0\xf5\xb3\xaa\'#A\'\xe5z\xab\xb2\xaf\x90T|\xfbe#\x8d8*h\xeb\xcf\xd5xy\xfd\x9fM\x0bh^4\xba>\x07\x0fyx\\\xd9\x93%\x131\xb3n_\xfd\xbe$\xba\xf5\x08\xdd>s!\xbf\x8fb\x9c\x91\xb6\x01*}\x8e\xe5\xfc\x80*98\x13\x19\x81\xc6\t"\xcc\xcd\x15\x95\xb5\x88Z\xb1\x1a\x08F\x18\xc61Mf\x95 \x9b\xbe\xaec\xd8\x08s\xf0\xd2c\x89\xc7p\x18+ \xa0 \x8e\x04k\xb9\xe0i\xb7\xbf\x0fc\x1ft"\xee\xba7\xc3i\xda\xbc\x18J\x0f\xb0\x1fh\x94\xdd\r\xb5o\xfc\x10\xc76,;\xa8\xbbrn7\xfd\xd3\x08\x88\xab\xdbT\x94go0=q\x11\xc7^\x806\xf4|Q\xbe\x99xM\xa4\xd6\xcci\xf6\x97\xa5\xffG?0e;K\xda\xc08\xa9\xd0\xa4s\xd5]\x02Qe\xd3\xb6\xdf\xd7\xa3\xdf4\xda\xe9\xe10\xe2_\xe4\xca7\xfb\'\x9b\\\xe3\'\x9c\xf4s\xc6V\x1a\xbe\xd1Ozh\x8dR\xc0\x1eC\x1cws\xc9\x0eb\xd2j\xd6\xeb\x02:\xf0\\/\xcd\xf8c\xd2\x8d\x9e\xe8\xe7\xe3&_^\xf6\x16u\xcd+\x16q\xf4B\x0b\x8b\x8d\x86\x1b\x97\xde\x08O\xa3@ \x15$\xefFM\xa8\x8als$7\x11\x9e\x16l%\xcb\xaa\x98fA\x02\x9c\x14\x9f\x1f\xb0SV\xb4\xbd\xe4\\\xe6\xbe\xcb\xb5\x94k%\xc4\'\xcc\xd1vs\x8c\x8e^P\x89g\x8f\xe9\xda\x95K\x92\x16l\xa5\x8f\xabZ\x13\xc1\x0b\x98\x86\xf2iX\xc5q\x9a\xf7\x18\xd0\xd5\x0b7\x9a\x12\xc3\xbc\xa2E\xa7\x1b\x16z\xc2X\x99\xa7uD\xfd\xf4\xd7?\xfcr\xa2\xc3y\xe5\x07\xca\xa40\xa4u\x1e\\3/uj\x8dbYGR\x8c\xf89!\xf7\x80\xf1-\xcb\x82H\x02n\x0ccfgZ\xd8\xb5\xa8\xeb#;\xa2,\x89\x90\x9d\xafK\x92\xf8\xef\x12VI:4c\x99\xda\xa3\xb7 H\r\xca\xb9\xb1\x05i\xaa\xa3\xad\x12\xc2\xb8\xc1\xc7L\x8c\xd0\xf3\x10\xb5\x05\xcb\x9f\x8c\x98\x80\x88Q\x1a\xe7R\x9b\xadGZ\xbbK\xf3\x0fI\x02\x805\xf0"{\x00h\x19|\x128\xa9S\x1a[\x05\xe1\x9e\x97\x86\x83\x13\xffv\xd9)\x8a\xfc.\xc1\x13K\xc9\x0f\x9d\x9d\xb8m\xbf\xd0\xc8v\x99q\xa6\xe3\x9f\xb4\x1e\x07\x17j\x00\x0bh\xcc\x06\x86\x87cV<\x9b\x11\xec\xd0N3w\x81c|l\xa2R_\x18\xa3N]lV\xef\xca+\x17W\x8a\xf9\xaf:\n\x19\xc8Rao\xa3\x05\x8b\x10q\x00\xdf7'
-l1lII1lIIIlI111ll = b'4\xdb\x8b\xc5\xf9\xa4\x10\x18\x07oB\xa6&\xb3\xe4*\xe2\x83D\xa4\x88z\xa8]\xef\xaa\xc3\xbeq\x0c8R\xc3D>/\x9a<7\xdfz\xb7=\xdb\xc0\x83\xe2l\xf8\xff\x07i\xf7\x1c\xdd*\xa0".\xf8B\xf7I\xf9\xc6\xd1%\'2*L\x96Ce\xea\xb6\xbd\x7fo\xd0]y\x93B\x8d\x123\xd4\x8f\xeeqV\xd7\x9c\xcd\xd0\xb5M\xbf\xa8\xb31\xff\xedI\xb0S\xec\xbb\x85\x10[\xacd8N\x13\x0f\xa6O\xb52V$\xc3 \x9cqp\x83ZR\xeb\x19I=-\xe5.H\x99=A\xf2\xc9\x0fa\xe8\xd9\xfa\x0b\xfec\x15.&\xd6\tI\xfd\xb6\'\x06Y\xcd>\xcb\x02\xf4[\\\x97Nq\xedZ\xab\xfa@\x81\xe3)\xcf\xdf:\xa5\x95\x93u\x1bN\xa0\xfd\xda\xd9\xc06\xea\x9b\xd4\xca\\\x02\xa5x\xe7\x10/\x8d\xd0\xe7\xb4\x88\xf7\x10\xc8O\xfdJ\x93T\x9d\x0f\x8c\xdf\xc8\xb5$V\x06\xd8\x83\xeeU\xd2\xf3\xae\x06\x86sN\xa9c4L\t\xc0\xaa-\xc0\xc3\x90~W\xd1\x85\x89;\xa7w\x8e\xda\xac\xff\x97I\x08^\x9b9\xeb\x9a\x8f\xd2x\x8ew\x8d./y\x80\xec4\xc8TvU\xdf\x97\xdb\xc9\x9b\x1b\xa9X\x97\xe5\xa4\x90\xc5)n\xd4\xe0\xa51\xdab\xe9\xfc\xa3c\xa9\x9e\t\'pX~C\xe6\x0b=\xad?)\x08\x18\xfa\x0b\x8a\xe4~\x0b\xeb\x91.Gh)\x1a\x8e\xa1\xf9\xe7\x1c\x81i\xec|)/\xb8\xdas[\xc6\xa0w\xdd_>\x80$\x0c\xe6\xe43\x9c\x0eC\xfdw\xe7\x80\xc8S|@?\xd9\xb6\xc5\xdb\t.\xc7\xbb\x1eE\xb4\xc5\xf4\x88\xc67\xd2\x86:\xb0\xe7dU\xedS/\xb4\xa7\xec3H"\xab\xc1,.\x05\x900wn\xa9\x8bL\xf7\xd7c\xdb\xa8\xdc\xa4L\xa1\xfc\x1c\xfe\xb1\xfeJX\xd2\xb4f\xe1\xb9i\n\x04w\xb7\x84o\xe1V\xb7\xa97\x7fh`\xf7\xd2\xcc\x98\x90h\xac\xd4C\x874\xc9\x8be\x92.\x863:g\x80\xb3\xac9\xa5\xb2\x92\x91`\xa7\xa7\xb6p&\x16\xe9\x1e\x0b\xf3RAX<\x7f0\xdd\x81\xee\xfdUz\xff\xbe\x86\x05^ \xbb\xd8\xf5KA\x9d\xbc\xc4\x00i&\x1d`\x80Q\xea\x91\x93X\xdf\x1f\x84\t\x8e\xc8\xbdK\xf0V\x04\xf3}\xc2\xee<)w\x10\x89\x97x\x9d\x02\xaf\x83\xd3\x0f\xe1\x99\x1c\x85\xc9i\xa5X\xd2\xbbA\r\t\xee^\xc5\xbdI\xad\xb9]\x1dzV\xe3\xd7\xd5\xdd\x02\xec\xd9\xc0C\xc3\xca\xaf\xd9 ,O\xfc\x14+\x826\x8d.6\x9b\xb4\x9a\xe1(\xedTu.\xaa\x1e.\xb2\xc0;\xb5\x0b\xd9\xf0\xa3W\xf6V\xa5\xe9\xe6\x14XD[*x\x82\xc6Q\x90g\x04\xdbJ\xef\x9f\xba\x8f\x81;q\x8fL\x10\x15\x1d:[_\x95\x95\xc90b^]M\x054C/5\xf7\xa6C\xecj\xd6:\xa7\x85\x88\x90,(\xa6{\x10U_\xfa\xf1\xed\xf3H\xcf\xb8l\x1d\xe2b\xcc\xf4r\xae\x99\xe2\xc4J\xe9\xff\\\x93G>\xca6\x10\x10\x8f\x01q\x00\xc3\xfd}\x12\xaf\x0f\x84O[\xb8\x03\x11 \xb7C~\xa9\x83Cc\x06\xc5\x06\xb5\xaft\xfe\x1c\xcc\n\x98\xf2\x85\xd1o\xee\xe3kZ\x8c\xc2ne4\x96\xbf\x11\xfa\xa3\xb9=\x0c"\xa6\x1eM\x83\xc7\xd5x\x11\\\xe6\xe8P\x05*"\xb8\x0e9M\xa8\xf2G\xa3Rd\xdeS\xbc\xdfgS\x00!\xfe\xb66l\xfd\xd7\xd8\xdewt8>\xa5\xf9_\xcc\xd3`\xeb\xf6\xbcG\xf1\x0f\x16\x96\xb4\xc6\xa0\xb6\x8a"\x06\xfb\x123\xa4\xbbk\xc4Y\x14\xd5\x1dm\x8a>\xd3+\xe8zZ#\xfd\x96J\x01%\xf20\x98w\xfcU\xf8\x0f\x1a\xdbR5\xea^\xaaId\xc8\x92\x19;\xfb\xe5\x8c\xcb\xddN\x1dG\xe2\xb1rRr\xad\x96\x1d\xcf\xf7j:\xe7\xd2n\x9b\x17\x13\r\xaan\xbb\xf9\x06\'\xc9\xddp\x00\xfe\xacwN\x9d\xd6\xeb\xc0\x17q\xbc\r\xd7\x9bz\xec\x99\xb0\xdf\x1f\xba\x03\x9f?L\x97\x17\xb2\xffl\xbb)\n\x1f1\x97\xd6Kh\xbd\xe5B+\x11\xfd\x9d\x928\xa5\x18\xbeq\x9e\xd4j\xb8#\xe4\xc8\xc2\xff\xd4\n\x1e\xad\xf4+R\xbaC\x16j\xd2\xcb\xc0\xf0\x97\x86\x93\xf3\xd7\x0f\x96\xa6[K\xcb\xd8W\x0e\xd2Rr\xc0@\x90\x14\xb3j\x01/t\xad\x0f\xe7\x93(\xd5{\x19s\xed\xf7\n\xbe\x02\xf1;\x8e\xfe\xae\x87\xb7\xc1\xc7\xa1eV\x01<4a\xb5\xc9\x81\x01\tk\x81\xda\xc4n\x10\xbff\x0b?\x1b\xf9H<\x1e\x0f\xa95\x01\x83\xfc|\x8en3\xbf\x1e\xdf\xd3\x98\xa8\xa52\xa9?\x9ep\xa2i;C\xbb\xa0\x91E55\xe7\x9b\xef\xb1\x7f\x81A\x11\xcd\xc4p\xc8\xf8\x03\xbf/]0f6\xcf\xfd\xec\x98\x8bD{\xc6\xf5\xaen\xcf\x9c\xcd\xcd\x15\xd6\x06\x95\x11\x97\xa5\xa7tn9\x14\xb1i\t\xa3\xd3\x8c\x88\xb4\x82\x85\xf1\x0b\x00\x8b\x83@\x1ey]\xf2\xd8\x80\xf1Z\xb6\x88c\xd4N\xde\x83\x94y\xabc\xb8\xbd\x9a\x02\xc3\x82*\x03\x9aG\xccP\xa27\xfd5\xe9\xb3*\x81~\xf4\x88\xeej\xb0\x05\xb6\xfbr\x15=?\xc6\x95wM\x05W\xe4\x02\xd9\x18{l\x17\x86\x95\x88;\xe4.j\r\x8d\x91\x01\xa8\xb9\x1f\xe1\xbc\xccn\xb9Pmt\xe4\xd1\x93\xd9OYW\xe4mi\'shlo\xba\x92\xe4^\xe0\x89t)\x05\xc1Eh\xef\xc7\xd04f\xc9o\x16G\xb9\xc3\xe8\x82:\t\xca\x8f\x14Gs\xa4.g2-\x7f\xb0\xd7k\xba\n\xf0`\xf9\x0c2\xe1\xb1\x96e?~A!\xc9\xe3\xb0\xbc\xa1Fn\x18k#\xa1\xce[q\x0f\x97\xf6x\x1a\xf2\xcfi"\xfa\xb2\x96\xca\'3ZV\xfa\x89=8?\xee\xccAD\xc2\xd3\xff\x83\x1cv\xc0\x842\xedFe\xdc\x1c\x08\x12ei\xaa\x87.\x07\x19\x12C\x17t^\xbf\x9fQ\xf2\xebD\xd7"S+a\xa2\x83\xb8uAw\xc4\x88\x86\xc9\xd3J\xd6:c\x0fN\x1c-\x98\xe1\x08e\xef\xddf\xfc+\xecJ\r{N\x1c\x1d\xca\xe7\xd7\xf8\n\xbdd\xf6\xa2\xc8\xa7\x11\xd1\xc80\'\xfdd\xe9\x9dmS7\xb7S\xb1*@\x94\xee\xcd\xde\xe2\x92\x9e\xdd\xef\xbctz\x86W\x87C\xdf\x00\xf0\xc53\x13\xdeYX\xb7\xe7\xaao\x12\xfcZF\n\xa6\x06E\xea\xec\x9bn&\xe6^MP\x82#f\xbf:\x0es\xb1\x08\xd3\x92\xad\x1c\xb6*\xe5^\xdetj\xa1aV6R\x81)\xf8\xb8GA\xa8\xe97\xcf>\xd0\x1d\xbf\x00\xe3\xdf\xe7\xa7\xbd\xb23?\xe68X\x0f\'\xb7\xbc9\xba\xb1/\xc7\xc3+fD7V\x01D\x1ep\x19\x0e\xf3\xfe\xce\xdc!\x91#]\xf4C\xb1+\xcf\xea\xb1C\x84\xec\xed\xd7\xa3$ei\x1d\xe6\x88%\xb9\xeb\xfc\xc0\x7f\r\xcc\x03\xcc\xff51\x17\xc7\xfeT\xaev\xda\xaf\xe5\xa9x\x07h\x868\xad\x833\x86\x9b\x92\x07l\x02\x83\x93]\xd6\xe9\xb9u\x89\xfb\xcd?\x0e\xb1\x043Kj\x91}\x0e?\x0e\xc9MU\x0e\xd8\xb1\x05\xea\x06\x1d\x11\x0c\xe3\xad\xc2pd\xfc\x02\xd6\x9dN\xac\xe4\x94b\x94"\x8a{\xbe\x92/\x9f\x9as\xf1\x80\x1d&3p\x93e\xbe\x87\xc8\t\x13\x17n\x9c\x16\t4\t\xa7d[<\xfc8d\xcb<V\x8b&\xf7a\xa9O;\x9b\x07\xed\xe5\x1a\xda\xe3Q0\xdf\xa5\xc4\xaff\xadL\xcf\xceO\xc2~RQ\xb4\xcdZQ4\x07\xd8a\x9f\xef\xb0r\xdbM\xcd[\x7f\xdd?6\xda\xec\x8e\xf3u\xd4\x838\xb8\xb3\xadB\x8d{\x82\x13\xfe\x80Ky\x15\xbe\xc3IFHXS\x96\xad\xfd=\x88\xd4w\x1ax\xcaU\xa6\xd6t\xe7\xeaL|\xfe\x8b\x07b\xe8\xb8\x1d\xcf:j\xb7\xd0V^\x01tq\xa9\xab\xe9`2\xf3\xc3\xf0\xd1\x88\xe4\x14\x10\xbf\xbe3\xf4o\xd7\x93\xa8\xe0\xc3\xc9Qp\xbd\x7f\x8f\x04n6\x85\xdb.\x9dX\xe2\xbd\xb5\xfd\xe1\xff\xe5\xec-\xdd\xb0\xbe))\xdd\x14\x98\x04F\n\xc6\x9eg\xc4\xe6\r\x83\x02\x9a\xd1\xcf\xcf3*GJ\xf8\x8e\xfd\xacn\x055\x8b\xf8\xde\x19\xc7[\x89\x9c\xa3\x86\x81/\x83y|]`Z\xc2l\x91\xf7\xf7\x97\x98\xa0{Z\xedV#\xee\xf1\xceZ\x19\xf4\xe4\x18\xbf\x089\x11`\xdc_\xbc\x16_Z\xe3\xee1t\n\x06\xe4*\x12j\x82> \x06\xb6(\xe1\xc8%\x8a\xf4\x04j\xe2\xd8B\x10\xe5\x8d\x0b\xc34r\n\xf1"@\x8a\x16\xd91\xdfzK\xdbC\xf3\xd0v\xca\x92\xecA\xb9\xddy\xe4\xb1\x004\x01u\x02\xaf\xea\xd1\t\x96r\xb9%\x7f\xee6:\xff\xfb\xdd\xc1\x8c\xe1\xd8\x97B\xca\x8b7[\x0f\xee\x17\x1d(\xc2\xa9\xf4\xa2\xff\x83q\xe5hm-d}k\xd2\xad\xbe\x0c\tb*;\xd9}\xae\xec\x1d\xa7js\x14p\xfe\xbc\xb7\xf1\x0f\x15\xb9\xc3\xc4\xb0` B\xf4t\x9b\xc6\xe3rM\xfd\x9f\xd9\xfda,<\xf7Q\xea\x8d^h\x91\x8a\x08\xc4\xa0\xe4\xdb\xca\xbcb=\xbe[\xe1s\xbfKR8=\x05\'6FCI\xb8\xcfZ\x82\x9b\x9e\xc0\xed\x06W\xd37&)!\x1b\xbb\xd1\xdd\xfd5\x0c\x9f\xdc\x0cY\x82\\\x9a\xe7\xf7B\x14\xaf\xb9R\xc2\xde\xd6\xcc\x11\x03Ax\xc5O\xb8\x08\xa11)3\xa5\x94Z\xb1\xf0|\xf3\x83\xf1n\x19\xf5\xc6\xa9\x18\r\xd2\x98UN\x8b\x0f\x9f\xc5}\xad\x1e\xea\xd8\x14\xdeS\x84Ak\xc9\xd3\xf7\xe7\x1eS\xe4~,\xd5\\\xa3\x93\xaf3c*ItSyh\xf1\x85\xd1g.y\x00#h\xf7|\xa7r\x86\xdb\xfeM\tq\x1e\x17\x0c@\xad<\xda\xf5x*\xfa{bO\x8b\xa2\xabP\xc4\x8b~\x88\xd6\xda\xf0F\xdf\xc0O_\xbb\x8a\xb7\x988#\xd6\x90\x7f\x88\xf0\xa2\x03u%I\x88\xb2\xd2?\xf7\xf4B#k \xe7G*I\xc0\x9c\x17O\xe4\xee\xe0\xec\x1a\x9f\xc1-r\xd3&\x07\x82\x92\xbdX(n\xfefV\x02)Jeh\x1a\xbe\xbdo~gD\x13n\x92\xab:}\xc0Mfg\xf2\xcb\x8e\xf5\xd3\xc7\xdb8\x12\xfdC\xb0\xfdgE\x17\x98\x9f\x00\xa4\x82t\xb1\xc6\x10\r\xc2I\xf2\\\x1aX\x1e]\xc2\x1d[\xb5\x17N]uk\xdd\x1b\xac\xbd\xb7\xab\x05\x9dl\xbcR{\xb1\xa7\xcd\x03ZoRyf&L\x02\x89f\xf4\xe4{Ac\xae\xcb\xce8\x81\x817\xb8\xee"\xd6\x92\x82&\xa6\xd4Tvo\x10\x800\xa6PO\x12\xc6p\xcfC\x17\x15\xb9sv\xf9=>\xa1\xec~U|\xe1\xae\xe7B\x85\xce\xe6\xbfuy|\xfb\xdc\x91d\xb2K\x03\x07\'\xdb\x16_\x9d\xb4s\xc2\xf7.\xc2\x07p\x89\xd9t\x94\xe5kE\xfd}\x00> \xb1\xd7S}^\xe6\xbfr\x01\xe7\xd4\x03\x96]"s\'E\xd2\xa9\x98{6\xc8\xf8\x81\'\x0f]\x97\xf1\xe6\x9csM\xbc\xcd\xe3\xf3\x13\xfdcZf<\xccO\xa7\x83]\xfb\x06\x11e4\x15=O\x14\x92\xb3\xed\x92Y\xf5\xcd\xb5\x93-X$9\x04\xbd\xef\x18\x1fa&!\xb7\xc8@\xa1s\xd5\xf1&;5\tX\x94\x9eD\xd99\x99\xa3\x80\xc29\xc87\xd7\x9f\xf4\xd2\t\x9f\xbe\xca\xea\xd2J\xdd_\xc0\xbaUw\x0c\xfe\xe3\xdf\x99\xc7\x9b8\x97!<\x94\x91,\xab j\xe02\xc5RY_S\xa5\x7f1\xeb\x7f\x9c|\xc9o@\'\x8c\r\x16\xccY\x1b\x92Yr\xf4\xe1/\x8c\xf9<$\x80\xe58\x13\x1a?\xa0\xe7\x8fd\xf0\xb6\x0c\xbey\xae0\x94\xa6\xf3\xf0\t@z\xc6S\xe9#x\x89\xfa6Y\xbbG\x88\xa5\x1b\xfcI\xd9x\x15\xcan*Z#\x13Ap\xb7\xb4\x12\x0e\x0c\xc3/.\x1fq\x19[C^\xb0\xda:\xfc\x10[\\\x15\x9aS\xaat\xd1\x0b\x07?\x81dU\'e\xbf$\xd6\xab\x94\xff\x05\x82 \xbf\xd5\x01\x9d\xc6\xc7\x9aD-5QH\x91\x94v\xe7\x89\x9aV)\x0e\xec+\xfa\x10\xc9.yNE\xc7\xf5\xe3>\xb0\x0c\xe9+\xe2\x7f\xe4\xcc!\xc0bL\xb5\x1e\xdd/\x11M\x8b\x8d<\xb3\xf3\xff\xa7J\xde*S\xb6\x9d"3P>\xf6\xc5\x83X\xa7\x83r^\x89:\xbb\xc2~\xcb\x18\xdeI\xf3\x96<\x87B\xad\xc3d\xde\xec<f\x96\xd0\x19\xe6\xe8z\xf7w\x01\x83\xac\xcc\xc3\xc3\x1f\xf4\xaf2\xf0\x17\x1e\x08\x88\xb6\x88e\x89f2\xdf\x1a2r\xe7\x89\n\xf2-\x14\x83\x97\xa1d)\xabU\xc7w\xa1\xce\xc5\xb0\x83\x1c\xdf\xe5\x05\\\x06\xbc\x90v<\xb6\xf6\xd0\xeb\xe0\x91\x06\x83x|eN\xd2\x89\xae\xaf\xfeM(2\x86\x12\x01\xa4&/\x03\x8b\x7f$k\x93\x82\xd8pQf\xff\xe0&;\x97\xc0{\xc4\xa2\xde\\4\xc8y\xa0\xb6\xea\xd4\r\x14@5h\x8a\x1c\x16\xa7\xcb*u\x9bq\x85=\xa2\xb6q-b\xcd=9E\xdc\x98\xd2\xf4\xc8\xf8t\xa2\x85\x95\xae]?\x1c\xe41\xd9~T\x0f^\xa0\xf4\xc6\x1b\x82 \xb2\xe7 \xb0\n\x19\xcdY\xa4\xc1q>\x01\xfa\\,\x0c\xc0M\xfd\xe9\x11s\xa6\xddb\x9a\xcbV\xf9v\xe9HO\x85\x8f\xbb\xde\xf4\\l\xed\xd9Qu\xfd;x\xe9\xae&\xdb\xbf\x08\xd1\xab\x1f\xb5\xb23\xfb\x97\xc3\xe7l\r2/-E\x87uJ\xa0hD\xacv\x15\xc1u\x02\xd2\x82\xc3\x7f6\x94Ps\x17\xd9.\xbf8ePJ\xa5\xb2@$%\x14\x90/\xc5R\xf9\x1e\xfe\xd4Bd\\S\x1da3\x80\x92\xd4PO\x07\xf3\xc8\x82\xa1:}s\x10\x9f\xa9\x99\xc6\xbaK\xf8\x16\xdd\x8e\xc5\xd6\x19\x17`\xd0m\xb9\x07m\x940\xd1\x14F\x93&\xa9\x07\x05\x83\x1f\xbd#\x8a\x83\x9c$7\x81\x04\xca\xbfjI+J\x19\x10,\xa8\xf0\xa9\xd6\xda\x80\xe0\x92\xd2qW6\xfe\x135c\x08\xcb+\xd6\x8e\x01\xf8\x1b\xab.34z\xc2\x91\xe2_\x91\x8d\xbd\xc8\xde\xe7s\xaf)\xa8\x95m\xb5\x9cP\x9e\x8b\xcd:!\xfa\xd1\x8d\xf1`m\x98\xf1\x87\xf5\xc8\xd2\x0c\xdf\x08\xd0\x87OC(\xdb\xe5\xc2\xff\xa3\xce\xcd\xdf\x8c\xefe\xd7Cu\xe4\x8a\x0b\x03\xb5@Ox\xba8JBM@\xeb\xa2C!\xd6\\\x80\x9dV\xac\xe0@\x9a\xb1\x0b2n*s\x0f\x83WPK/\xb0\x9b\x9b\xa1\xa9\x81D\xad\xe7#\x15y\x9bw\xe4\n\x1bxfE\xd9\xccV\xe0_M\xda/\xc5\x9eA\xfc\xef\xd3Cf\xfa\xf2\x92\xca\xa4\x02X\x07\xdd/\xf8P$\xa9\xa7\xccW\t\x8a\xb7`j\xb7c\xe5\xf5\xa0_\x83\xdc\x15\x84.\x18\xdb\xa0\xe0\xc7P\xbcL\xd8\xd9Q\x085\x13^*d\xe9\x0f\x01\xdb\xa3-\xe0\xbe\xfdL\xd3J\xc1\x9f\x0e\xbd/\xdf\x1e\xde\x84\xef\x8aE\xd1\xb5\xbbk\x93\x95\xdc\x82}v\x9d\xbe\xf1\x98\xc6\xad\xe7-}\x02_\xbd\xe1\xd1\x90\n\xe7\xa9\xbel\xa2\xed\x8a\xf8\x07Ve\xa0\xc1\x0cp;\xe8\xba1f\x97r\x87\x95O\xe8\xd17J\x8aU\x1e\xf5v\x00\xed\x91\x93\xf6\x7f@\xbfy{\xb0\xf2|\nH#\xd1\x1c\x19m^\x18HwME\t\x17\x19\xe0\\\xf2\xa8\xea]w{\xce\xb6\xad\x08^\x93P\xcd;\x11\xfc\xa1<\x01L\xcc\x0e\xf0\xe6\xc6\xf1l\xb4\xe9\xc8\xec\xd9\x95\xa1\xe4\xfc_`\xed\xe5}\x94f\xa4\x96\x08\xef\xea\xbc\x1b\xa37\xbbPy\xee\xf2\x01\xa02\xcaTi\x9cZ[Tu\xc7\xf9\xd6\xf6\xa1\xb3\xd5\x05!8\xef\x83\x06\xec;\xa4\x03\xf8c@o\x05\xd2Vyw\xfd\xdd\xcc\r#\xa1\xa2\x02\xb9j\xfcQ\x8a\x8e\xe5xi\xd28H>\xafr\xd5\x04\x98\x98\xc7\xaa\xec\x0b&\x0fc\xb1WQ\x0b\x9e\x9e\xdc-}\xa0\xa2\xe9\xf7=\xdf\x15W\xcc\xcb\xd1W9\xc1(\xec\x86h0=j:\xaa\xbc7m.\xb6\xf5\x10\xe0\xcfa\xe6\xd1$\x8c\xaa1\xa0\xea\xde\xf9\xb4\x9c\x15z\xb9r\x0f\xe7\x7f\x94\t(\xf3\xe4\x88\x83\xc4\x03\xf8\xa5\xcaG\xe8\xef\x1bU\x1b\'V\xa3\x0bJ\x01\x13!b\xa9\x94\x92\xf9-C\xef\xa7\x82\x11&<Z\x8b\x85|"k#\x9c\x94Gb4\xd0\xb7\x98\x93z;\x1d0\x8d\x9f\xb0\xe5\xfb\xa7\xa0.\xa9=\x0c\xba!\xf7E\xce\xbb\t\x88Y\x8c\x99Q\xebt\xf6\xec\xff\x8c\xd4<\x07\x08\x9a\xf4\xa1\xbau\xe8(\xd5%\xd15\xbf\x02\x98Q\xd3\x11\xef}\xc07\xff\xeeE<\x9es\xa73LvF*RmB\xa7\xc4\x9b\xabe\x0ec\xf7|\xa5\xa8\x1ei\xfd\x1azJ\xf5\xfb\xd7\xa5a\xec1/\x006\x8b\xae\xf0\xcf\xc5\xf7\xa3\x06D\xe5\xc5\xf4x\xa2Q\xccD\xee)\x17}\x9b\x11\x8dd\xdf+\xc2\x05zQ\x86\xc8\x8c\x93\x8a\x95\x84\xba\xf9\xc9\x00\xaa\xe4(D8\x88\xf83\x84`\xb6\x84\x92\x9f\xb4\xf0\x146\x85k\xf9,Gzs\xec{\xad\n\x9e\x89U\xb8\x0c\x82C)9\xf2\xb6\xdbJ\xc7Z\t\xbb\xd2d\x153\x15*tJi\xcf\xaf\xca \xdf\xe4A\x1d\xc4\xdaL\x86\xb5\x00\xee/\x93\xc5\xd3\x91\xd3\xaeo*\xedFDi\x0b/\xc7\xa4{\xb8\x1a\xe6n\\\xf8\x0e\x96\xba>e\x07f\xb5\xd6 <=\x073}(:1\nV\xf3\xde\x9cA\xc0\xbdKX\xa9\xe0\xee"Mv\xd5u\xc6\xbb>"t8 \xedf:\x8a\\\xbdU\n\x8a\xc0\xa8\xc4\xfa\x9e\xfd\xc8\x80\x95\xfeN\xa5\xbb\xfe{\x8b)\x02\x07g\x1e/\xcb\x98\xdd"i\xb4\x92\xf9\xc3\xbf\xebG5\xe0\x95F\x85H\xad\x84zD\x06\x13\x8e\x89\\\x10\xe2\x95K\xf3\xd5\xb3\x91f\xbeJ\xd4G\xe6tH\xf4%.D\r\x9d\xb1\xd7\xcd\xaa\xd1~\xf2\xbc\xbb\xac<X\x86o\xa3\x1a\x80]\xb9\'\xeb\x9b\x0e\x13\xa1\xc2\x19\xbf\x0b\xe2\xb0\xd6\xcd\xbf\xc7\xea\xbe\r\x0bP\xbf\x01\xf6\xb4?\r\x10\xca?\xab\x1c\xf6`:\xef\xa4Q{\xad\x0b\xf7\xad3\xc2\x9f\xc5\xa3\xab\x8e\x17(\t\xbe}\x1b\x99\xfaO\xf0e\xe0\xb7\xe2\xfa\xf7\x90\xf6\xefS\x84\x9e\xb6m\x80\xf4\xeb\xe4\xa9\x96g\xe3U\xa7[\xe7\xe1\xa8\xc9\xca\x82\xfa\xc6\x952\x1e\xbfz\xd2\xd5q\xfe\xea\x9a\xda\xe0\xae\xa52\xbc\xc24\xfc\xf3\x98s+\x7f\x9f\xf7x\xbf\xce\x90\x10[\x14\x81\xd5\x92\xf2\xf8K\x80\xb7\x1dm\x90\xf9[\xe9!\x15\xfd\xb4\xd6E\xd1Z\x98\xc1\xc4[\x97\xd0\xc2\x9b\x18&\x12C\x0b\xc1\xf9\xea\xccZ\x06>\x8a!/\xe6G#\xee\x856\xa2\xcaE\x0e\xd5\x14p\rt\xf9x\x17\x1e\xc5\x1c`\xa6y\xd8\xa2\xfb\xb8\xa6r\r\xc6mP\xc8:\x10Vf\x7f\x8d\xfe\n\x9c\x03\x88\x1e/@`U\x12/\xd7%\xfe\x83\xde\xb5?\x8d\xc9u%]\'\xb4HI"r\xe2\x01\x86\x8f\xe4\xac!\x9e*4\xb1!\xccw\xd6!\xb8\x88Q\x90\xfb\xb4,\xcf\x90\xad.\xa8K\xdfnO\x9b}\t\xe8\x17\x9b\xc4gx\xa6h\x90\x08\xa2\\(\xfc'
-ll1I11lI1Il1I1lI1 = b'\x1f?\x94\x16P\x88\xa9\xf31L\xa4\x00\x90\x8a\x13\x88\xc9`\xd2\xfc$\x84\xa9f\xd7'
-l1IlIlIII1llll1 = b'\x81p\xbc\xbajs\\\x8a\x1ad\x02\x0cP\xfd\xcd\xfaU&\xa7\xbd\xfa\x80\'\xf6\xd1\x0e\x82\t\xde\x1a\x9f\x8d\x14T\xabRiG\x9d\xb0\xee\xa4p\xdc\xb9\xd2e\xfb\'\xfe\xd9;\x86he\'\xeb\n\xe23!\x00\xc4z\x1e\xba*z\xa90\xa1\x04P`\xaeP\xb3\xb6k\xde\x06h4%\x15\x9d\xe9\xa5\x02\xc7Ts!.\xa2`\xfe\xa4\x06\xc8\xd8=B\xd1\x9c\x1e\xd7\xf1\x9e\x16],\x96\x08\x9cn\xfc@\x06\x12)\xc0;\xa6$\xd1\xac:\xaf\x1co7\xb1\xa8\xaf\xfd\x0e|W\r\xa1w\x83\xd0H\xb1\xa0A\xc5\x019_\xed\xae\t\xa2T\xa6\xfd:\x0e\xd0\r\xfa\x06b\xc7\xc9\xab\xcc\x1cv\xc7\xd0SK\xd3\xd2\x06\xed:\xc2z\xa3\x9a2\xe1\xe2 \xb9\xf3E\x8d\x8b\xb1y0BA\x9b\xd2:\xaa\xee\x91\xad\xa9\xd6"\x87K\x00\xe0\xe3z\x8b\x14s-\x98\xb0E}A\x03\xfb\x9f\x8b\xa2\x93\xe8\xcd\xd2\x99\x9cK\xd1T[I\xc3X\x07\xb3\x11\x92\x82\xb1\xe3\xa3\x05w\x8e\xbb?q\t\xe4\x074\x0b )52\x99\x178\x938Y\x8aT\xf6h\x1fq/\'\xf03\xcf\xc5\xe3\xceqZ\x9b\x0e\xcf\xc8\xa5b\xd6\x0c\r\x99`\x12$\x1a \x19\x7f\xec\xef\xd0\x0bk\xbeW\x0c\x12ST\xbb\x12t\x85eA\xce2\xc0H\xefv\x8b\x05\x14\xc2\xa5Zu\xf6\xe7\xc3\xfa\xcb\x7f\x11\xa1\xbe\x14\xca;\x1b\xaaRE6\xb0\xce\x13M\xc4\x864R\xa8E\xee;\x92\':@{\xe6{\x05\xe1:\x05\xadSPW\x07\xa7\xd4\xc7\xc8\xfeRd\xa8\xb4\xc8\'\xe4u\xa2q\xef\xe1 \xa2t+_\x18\xff\x11K\xf8\xcf&YEE\x1b\xcf.\xbb1\x88\xc1\xed\\1\x04\x1a\xfb\xb2\xd9\xe1}\xd2\xcd\x9e\xf9\x8e\xf5\x07fI\xddQ\xaa\xb9\xa5\xc35RZ\xfe\xc6\x8cO7\xb8\xc3\x8b-\x94%\x92\xa8\xf1\xcaG\xe4\xc4\x97\xc6\x98\xbeO\xb1\x01\':+D\x12\xd7\\\xa7\x84@s\x05[%\xab\xe3\x17\x108"\xfc\xa4H(\xb9j4\xc2\xb5@\xa9a\xf9Y\xfc\xfa2\x0c\x08\x0eA\xce\x0b\xfc\xea\xa4\x89jr\xf9\xad;\x06\xd4\xc6\xde\xdc\xd4}\xdbW\xdf\xd0/\xd1\xc8\xa6]\xbc"\xa1L.\x93U\x80\xcbV\xfc\xd6\x83:X~]\xdcO\xac\xf9c2\\\xa0\x17\x98\xae\x95z\xf1TC\t\xc0\xf9\x7f\x87\x18\xeb\x81Q\xe3!\x8e\xaa\x8a\xda\xea\x9e\x12FfR\xec\x8f\x8a.\xbe\xd1)\xae\xba\xd8\xd6\xc51\xaa\xab\xe8\xc8k\x99U\xcf\xe7\x11\x07\x89\xde]y;\xc1\xb8\xde\xe3-N\x11\xdf9\n2\xd3/3\x04\xb6B\x98\xc5\xc6\xc0\xb6\xad\xb13\xde\xbeV\xaa5\x92\xf4\xcd\x01j\xde\xcf\xbd\xd5N\x06\x90zi\xadJ#?\xa2\x91#\xd6\xd4\xf6VO~\xf8\xd1\xf8\xc8cU\xcbr0^o\xbb\xdd\xad\xd0\xd1\x15\xe1.\x1cODb\x000$\xab)\x1cI^\x06\x19\x00\xd4\x04\xad<e\x91\xa1\xdf\x0f\x10\x9djt7\xadp\xb1\x8box\x1dm7|f\x86%\x9b\xc5\xa4\x91\xc2,\x97\xc0\xe1\x0e\xb96\xc1\xb81\xbbS\xfbH\xae\x1b\\\x81&\xb8-\xe1\xd0Z`\xb8\xb8\xb0]ZK\xb3\xd2$\xce\x8d\x0e\xdfa\r\x00\xf0\x1b\x8cP+\x81\x08\xc7\xcbq\xeeD(\xdb\xa3\xbd\xad\x83\xf7)\xe7\x06v\tY%\x14\xdawL\xf7\xba|Z\x12\xaa\xaf\xac\x90\x97\xf1f\x14\xe6\xe6\xba\xc9i\xbf\x8b\x96\'\xd7}\xbd\x9e\xa8f<\xfbw\xf9gk\x1d\xe7\x13u/rN:\x84\x8d\x82\x8f\x12\xdf\x85\xc3Q\x0fF\x7f%wi\xee\xdbl=C>\xe7!\x91\xc203$\x15\x9d\x03\x06p\x98\x92\x99d\xb0\xe9c#\xa0T\xbfT\xae5\xe0\xa3c\x01\xe9\xb3\x03\x16\xa2\xe7\xb9\x1d\x03\xfdM\xc6\xdd\x9e\xa5\xbe\xb3\xb5\xf8\xb8D2\xaa}\xd2\x98\x9c\xc2\xaa\x8d!\x8e\xc4\xeb\xc7\xbe\xa6\x894\xfe\xcf\xf3 f5f\x10]U\xb2\x84u\xe2\xd3\xfa\x9a\x82A\x97H\xb2\xa1qd\x18Q\xe7|\xee\x91\xe3&\xd2\xfe\x00a\x8b\xf5d\xe9\xa1\xac_&{|\x9d\x1b O\xad\xb8\xd6\x87\x11o\x7f\xd41@Yy\xc4s<\xdd\x84\xcb\xa7^\xa6\xe6\x93\xca\x0f\xff\xa4\x0e\x91\xe9X\xe5k\xd9\xfdL\\\x94\xa1\xfd\xc1,Z-\xa1\n\x87\xa7\xd0\xcd(\xcf\xac\xd8^\x03k\x06\x19\x92\xa8\xc6t\x92{m\xbaa\x17R\xbd\x9d\x04rT\x13c\xb9\xf5\xd97\xf0\xa3\xab\x80oV\xe2\\;\xc9\x0b\\RC\x1b\xe1\xdd7\xeb\x9b\xe2\xfb\xe4iW\x06\xf9Q\x99\xffY\xcaY*\x96[ZG\x90\x9bYA\x83\xee\x12\xc0\x84\xef\xee\xd1\xcb\xc6\xe7\xe8\xb0\xf5G\x1c\x9d\xc5p0\x15M\xf6\xd6_\x81q\xe73\xe1\x02\x83\xd3\x1a\x9b"\xb1\xe7>\x1b~"\x911I%\xdb\xf7\x9c\xd1zzs\xb8\xeaX\x9e\xf7U\x89\xc9[\x0f\xdb\x97\xe5\x90d\x8e\xd0\xd7\xffg\xd2\t\xff\x9d\x92H7\xd0*\xaex\x8e+\xb3\xab% }\xfc\xeawU\xc4\x80\xb5\xd2*\xa7\xd7|\xa8$\xe1J\xb6BT\xa6h\xf0G\x15\xe8\xc0_\xa0\xa8\xd0\x1b\xe8\xf7\x94\x80\xe2\x8d\x00\xf5\x9f\xcc\x8c\x96\xfe)\x05.\x0c\x0c\x82\xa7x\xdb\xdb\xbfI\x17\xf2\x8e\xc2\xe2\x0fjgWNm\xda\xe2\x08B\xfdi)\xa8\xe2\x8b\xcc\xd0r;\xad\x04_6\x93\xc1c\x01\xe7o\xcb\xbe\x80\xe6\x9cL\xc7/\x84\x9c\x15u6V\x80+JCA\xb2D)\x8a\xfb\xfe>\xc1Dn\xee^\x84\x9dZ\xf2.\xae:\x0b\'\xb1\xe0\x95\x84\xab\x12&\xb7s\xb4p\x8aG\x17\xc1\xe4\x1d\xaag\xae\x19WpK\xb2\xaef\xf7\xa5\xc7\xb5\x9f9\x1b\xe7k\x9f\x88\xe1\x88\xdc\x11\xc5\xc8\x93=4\rG\xe7)Y\xa2x$\xbf\x7fr\xe8\xcd\x10J\x16F0\xb6%\xc7EpEO\x80\x85\xce\x03P2\xa7\xd9\xdd|:\xe2\xf8]\x97\xbc\xdca\xdc\xaa\xd3B\xc2\x84P\xc3\xaf\xe9\x19\xad\x9bV]\x8e\xad\xd3\x94B\xa3\xb2\xfeh9\x96K\x87\x05"\x9c\xb7\x10\x0b\xff\xd7?\xcc\x0b\x9bN\x98g\xa9\x80\x02J\x13\xe2Q=\xe2\x0b\x80Y\xdd\xe2\xfc\xe9\xe4\xef\xa2+\xdbvr\x83m,3.\xd5\xc8\xd6\xdb\'\xc8\x14\x7fO\'\xe7F\x0e\xe7\xff3\xea\x96\xcc\x91\xb3\x04\x81\x92%\xc2\xa0\xac\xfc\x01\xa4&\tT\x1a\xff~\xe0TJ$R\xf6\x82\x92)J\xb4| %\xcd/,2\x85\x1fcL\xb5(\xbb\x1aI\xbd\x15u\xd8\xe7\x06\xba\x00%0\x01\xf0;\xd6(\x9d&\xc7$\x088+\x9c\xa0\xb8:\xf5I\xe0\xdf\xd0\xb6X7[\n\xea\x00\xb78\x97O\x9bS\x0139\xd3\x80\xdf/\xef2dp\xf7\x90+\xee\xddV2\xc2-\xfb\x88\x113\x9f\xb3\xe7\x0e\xf1\x90\xff\xe4\x8f\xb8@\xf4\x1e\xc11y)\xf4](\xe6\x98\xa8\x105fN\xd1\xcb!\xf0\xf6\xe0\xb6f\xe8c\x87\xa2Q}o\x08\xd9\x8a\x85\xcb\xf1 \x18\x07t;\x95\xfeQ\xd4\xbbq\x96}X\xe3\xd4\xaa7x$H\x0c\n\n4\xb76\xd6\x02U\x03\xb05\x999\x82\xbc\x12\xe9\xc3\xba\x9ev\xadt\xac\xda\xe0\x15\xe0\xe0Q\xb1Ox\x92Q.\xfc\x94\x8e%\x90\xc9_\x0c\xf9\xd4\x87x\xb9\xd3\x95\xf4\xc4c\xff\xde\x1dq\xfa{\x89\x16\xc0\x90\x7f\x94*\xe4\xd2\xac_\xe4`\x86D\x1a\\u\xdf4c3\xea\xf5\x080F\xf6.?w\xfe-\xa0\xaf\x94\xa1\xa6\xafd\x18Q\xe3\xdapi\x14\xddItT:\xfal\x7fr[J\x14\xb97\xf8\xcc\xba(\xd6\xa7\xf0\xd2R\xd8\x82nL\xa2\xbc\xf3\xd0\xd2\xc0\xc4D1\x12p\'\x85@p\xcd\xd9\xe7#\xaf\xae\x00\x0c\xbc\xdb\x99\n9\xe1\xa3\xae-^)\x98\xe02w\t\x9a{\xde\x02\x9c\xb4\x10\xbc\xbbr\xfcK1\x14+f\x11\xd1\xc3D\x8cF\x95!\x87\xb6a\x80\xb3P\xccZ\xe3Q\xe6:x\x01\xa0cE^c\xd8j\x80\xd7\xe5T\x1c\xd6d\xec\xa4\xea\x81\xe9x\x03\xb1\xa52\xefN\xaec\x82X[\xc9\xd6S\x8d\xa5[\x1dT\xbd$\xfe0q4KuZ\xf6\x19h\xb4\xef\xa1\xb9\x08Ae\xc9\xfaQ\xd6\\u\x99\xd8-\x1c\x9a\xa6=\x1e\xe4\\S\xbf\xe7\xca\x17d=T\xd9\x00x\xca\x172\x9eWm\xba\xc5\x19\x00Y/\x80D\xb0\x8b\xfd\xd6\xc7\x0f\x9d\x93l\x81\x90\xd5d\x92v]b\x8am2y\x97\xaf!\xea\x1e\x15@\xc3\x00I\xe3\x9c\x1fE\xa0\xbd_R\xf6\xca\xe2V\xf3\x93V\xaf\xcep%0\xb0\xcd9S\x107m\xa1W\x00\xffr\xc3\xea\xaa_\xcb\xe5x\xad\x07S\x97\xc0\x12E\xc8\x04e3\x89\x8c\xff\tMr\xae=\xcf\xfe?\xdf\xe2}\xa2\x16\x0f\xdf\xbe\xb0\x05\x06t\x8d}\xf3\x1d.\xc0iv\xd8\x8e\xe15\x14\xecq\xf4Dt\xc1\xa1\tv\xce\xca\xf9R\xd7r\xe9ZC&D\x04\xb3\xff\xc2\x01\x97\xaf\x9f\xbb\xd1\xcf`\'\x13\xa14<\xd7\xfe\x96=\xb9u\x1b\xe5\xd7\xfd\xf8\xf2\x02H\x86P\xba\xd79B\xf9\xc1Y\xdd\x8be\x1eGy\x90G)\xad\x13\xef\'\xbc\xd3M\xa1!\xb2\x1d\\\x87\xf9\x1b\xda\xf6U}\xc9\xebH\xf1\xefQ\xe6\x8d\xe3BoZ\xe6$\xe0.GA\x1e*+V\xd7\xc8O/\xa3\x16\x96\x004\xbf\xe6\x14\xda\x12\x8c\x8f\xbe#7\xbcM\x1b\x8cqhG\x01#?\xc8\x07\x91\x97\xc1\x16fT\xbd\x19\xc8\xdf\x85\xdf\x04A\xaaR\x1f.kC\xb0$\x81\x88\xf1\xfd\xfd$\xa6?\x19\xb3!\xe4/9\x92L~%Ho\x80\x1bO\xe6>\xce\xe0`\'\x86\x17RV\xc4mC\x98\xaa\xbcw\xc8\xb4\x00J\xd7\x1e\x80!C\xab\xd22\xf95\x07(\xfb\xb9d9\x90\xc1\xe2\xe6\\\x86\\,8[\x03s\x93\xben\xf9`\x86\xc6\xda\xa9\x9bG\xd1\xccx\xb4,\x19\x15\xec\x1bC{\xfb  \x7fZ,\xa1\xba|\xd1\xf9\xdbku\x19\x8b\xf0L\'\x8e\xca\x82r\x15\xcd\x05Uu\x15\xccK\xfb\xb7\x8c\xb7E\xc2\x9a\xad\xd4s\x90\x1b\xfcjI\xcc\xde9\xcd*+\xa5\t\xe24\x950q\xae\xc6\xdf\xbay \t\xc5\xc6\t\xb5\xa5|\x16\x8e\x92_g\xcfup\x08\xd0n\xce\xed\xc54\xde\xbc(S\xed\xd4\x19\xe8:\xe8\x1d3\xe21/\x81\xeaI\x1a\xd9\xebP2#iD\xc5\xc5nN\xbeQ\x86\xfc3\xf9}`\xce\xf2V\xfd3P\x82[\xb2\xc0\x1e\xea\x89i\x97\xa5\xd5\x85\xe6\x1dg\xc3y7^]$\xaa\x00$\xb3Mat\xff\xf0{E\x9d\xedv\xcdU\x9e\x16\x10\xc8.\x04!G\xfc\x01\x11\xd3\xfeY\x99F\xa4\x02\xa0\xae\x8b\x0e\x8d\x99n:\xca\x1fL\x1e\x9a\xeb\xbfj\x05\xf2\'r\xd8\xa7\xfe\x1b1"\x8e1\xb3\xd5`\x84\xf2LJ\x1c\xaa\xf1\x17knre)\x81\xb2&\xff\x1d0\x83Do\x16\x1d\x900\xf2\xb0\x7f1\xf9\x8aJa\xc4o$v\x97\xbd\r<\n\x17Yr\x04\'\xedu\xc4\x9e\x89\x19\x0c\xc3\xe1\xb7Ad\xbaF\xe1\x1b\xee\xf5\xad\x8b{\xc4\xb2\xe3K\xebM=\xf5\xd0\xd0U\x94ny\xa9\xd6c\xe4\xcd\xef\xd3[)`\xb3\xe7\xc4\xb2\xa8C\xac"\xdf\xd5+\xc4\xd2\x08r\x94z\xb0\x16\x00\xc7)\xb4\xd4P\x83Vx\xa1\x8a\x17\xf9\xd9)\xf1\xfb\xe2\x83*J\x99[\xbd\x84i\xc8T\xf1Y\x8fQr\xf9\xdd\xfc\xa9^A_\x17f\xe7\xb3\xac\xfc\x89\xf5!\x1a\x0b\x1e\xbd\x92\x05\xbd\xe6\xd5\'\x13\xe23g\xb9\xdb\x7fX\xee\x15\x18\x946C\xf0\xfb-\xccE\x03\xc7\x95\xd5\x1d\xe1\x9d\xe4{\xffe\x17\xb65G\x10\xf3\x88\xd8\x8b*\xfc\xee\xc7U)\xff\xc9\xc35>\x11\xaaYq\xc3`\xe6\x97B\xac\x7f\r)\x92\xf2\x0fN\xfb\x83\xd9M\x82\xeb \xee\xd3\x83B\xc5\n\xd4\x00H<Z/\xc1\x19C\xac"\xd1\x10\x13\xe6\xdc\x0e\xa4!\x1f\x8c<x\xa3\xcb\xad\x8aHfi.\xb6c_F\\\xd0\x1f\xf3s\xb8\x1c\x9a\x92\x0c\xe0m\xc7U\xf5\x97\xf2\x1d@uP\x8f4W`[]\xb4\x18\xf8\xa0z:`\x11\xa8>\x13\xd9\xce\xaaQr\xe5\x84\xab\xf4\x16GB\xa4L\x8e\xd1\x15\xf4qEb\xe1\x14\xceWX\x9b\xe8\x85e\xd0\xeb\x86<\x91\\\x07n\xbb\xf4\x18\xdb\x8b.H?u\\\xe6PO~9\x83j\xcb\xa5\xd9TM\xe2\xd1\xfb\x8dJ\xbaC\xea\x97\x99WB\xd9]=\\\x93\x84\x95\xfc\r\xecJ\xf5\xa9\xa8\xc2I\\]!\xf6\xb5\x10\x13x\x04\xf9\x04\xec-hh\x99\xedY_\xa9\xf0\xb1\xc2\xc7\x9dw\x19|\x1a\xd2\xa5q\t\x87\x1c\x96\xa9]\xfa\xcc\x82>V\xbd^\xfcNK\xd1\t\xd2;\xad\x01\xab\x0fm\xfd\xe8&\xfbcZ\x14o"\xbf\xbd\x9fRU\xa0\xd7\x12\xc1-\xa9\xe6eA\x1f\xcc\x12\xf0vn\x03!\xe4\xa7\xb4\x07\xe0k\x0b\x1b\xd9\xb61\x1a\xd9\x1a\xd7sbDV\x02\x15q\xfez\xf1Rq\xa25\xef\xbc\xf3\xaf\x1eT2\xae@N\xf3V1\xe0\xbf\xa8c\xfd\x0c\xc4\x80\x02\xb8U\xabk\']d\x86\x0b\xc85\xe5\x1e\xf7\xdf\x92z\xe9\x15\x19W\x0c\x96\x0e\x9e\xca\'\x97\x15\x8c\xfb\x84#\x13$\x97\xd9m\x8e\xf3\x04\x8e\xe2?\xaf,\x80bDHd\xb4n\x90Tj\x06G\xaa\x87\xd7\xae\x99"\\\xaf\xe9\x07\x9c(\xfc`^g<\x00\xc6{\xc98*D.\xb4&\xb0P#\xac]\xf7>.\xeaai\x87\xb8 \x83\xa7\xc4\xff\x1d"\x9b\xe0\xbe\x9c,\x86\x9a}\x960q\xbc\xbem_\x12(\x17\x8f\x88D\xfdG\xf3\x12Dm\x85y\x08\xaf\xc1\xe5|l\xba6\xc24\x9b\r\xccY\xafqQ\xc7\xa5F\x12<D\xb0\xaea1\xd8.\xd9\x9c>\xf1o\xfb\xbe\xe1\xa7\x08\xeb\xb78\x88\xf3\x9fZ&\xb3y2K#/s\xd5\x16\xf2\x0b=\xfa\xed\xa0\xe2\xa8\xa8\xd3\x1an\x1a\x06\x8f\x8a\x86kc\x11L\nL\x0f\x8b\x13Pd\x19\x9d\r\x083\xc0w>\xcf\xad\xd6E\xf7\xa1 (\xa8\xc1\xfd\x95\x01^N\xbc\xa29\xab\xec\r\x10W\xeb5x\xcfa\xd0\x97Ch\'\xee\x0f\x89\xdag\x0c\xd3\xed\x92\x04\xb7\xc3\x9fs\xf9\x7f\x13:\xf9\xc6\xe7\xc7\x90\xf4\x0e\x81\xb0\x17\x92\xb5\x88\xa1=\xf5F\xe0^\x1e\xbcM\xa9\x9b\xc4\x80\x84\x9d\xeac7\x9f\x04-\xd1J\xcb|\xe3\x81\xb3ET\xdf:\xb3\xe0/\x0b\xdf\x00\xe7\xe1\x93*\xc9P\x1e\xec\x0eoI\x05\x87\x9b\xd0\x8c0\x01Y\x99(\x92^\x1e]\x84\xf5v\x9c\xe9Vk:\xd5>\xf3\xcb\xb7\x07Y\xaeK\x98#\xaehV\xc15T{\x17]:\xf7\x05\x9f\xf9\xf2\x94\x08\xe0d~\xb8\x06\xd81\r@\x9b=\xfa\xd5\\t\t\x07:\xfc\xa6\xabs\xafd*\x16\x04\xd0E\xbc\xb5\xfb\x1b\xd3X\xb4\xce\x08\xc4\x99\xf2\xfa`\xd1\xd7\xe7+\x07\'C\xb4?0\xd5\'\xb9g\xfd\x86&\x1eBd\x1f1\xfc\xc4\x9c\xd0f\x10l\xdd\xe3C\xe0\x82\x8d\xc4\xe9\x80:\x0bh\x8a\xdaZ\xebuCt\x90\x02\x8a\xce}3\xfa^\xcay\xae\x10\xb9{\x1eBy\x17\x86\x00~<\x87O\xf0\xac\x9b\x9e\xb6\xd1+\xfbF\x1f\xe6\x83^\xef\xa378a\xb3\x8c\x8d\xee\xde\x91!\xc3\xe7\xd9c\xba\xfb\xfe\x9a\x1e\x11W\xf8\xc5xF\x87HD\xde\xbc\x9a%\x1b\xb3h\x90i\xe1\x0c\x10T\xd3\x15\x1e*R\xe2\x0e\xf1a\x8e\xbf\x97\x89\x08H\xc4m\x06\xe3\x91\xfd\rI\x08\x85\x9e\x8f7\x08\xdb\xd8u\x92\xf7`\xde=:qH\xe1;tv\xbd)\xfa\xda"~Wms\x16\x18\xf7\xfe\xa7\xc2l\x14\xb6\xda\xcd)\xf2\xb9\xad\x16m\xee\xe7P\xdc\xb9\xeb\xef\x08\xeb\xe8PN\xa3JVM+q\x96\xaf2\xc8sX\xc7\x96\xcc\xf9\xb7\x1e2\x13\xab \xbfe\xed"\xe9\x80\xd8>\x9e\x06\xd0\xa0\xe9\xc34+\xe2\x9d\x87\t\x8c\r@)\xfcp|\xe8\xe9\x8b\xb1\x7f\xd1I\x86\x14\x02\x17\xd7\xcd\xbe\x06D\xb0n_\xf9D9\xba\xa4\xfb\xb7|\x8cxJ\xbb\xb7)\x7fV\xcbFk[j\xfc\r*\xb4\xf16f\xa3\xd0\xd2\xaa\xe6\x17\xd8\x9e\x9cN\x8dk\xe1\xeb\xbf\x92\xf9\x0b\x18\xfa\nP\xdb/\xb2\x929\xf1hZ3{\x0b\x08\x1a\xbdb;X\x81\x7fF\xf9\xb0:\xf2\xc0\xcb\x9dc\x07,\xcb\x9d\xcd\xfd\xf9\x19\xc7\xf88@\xe5\xdc\xc6\xadyJ\xa4\xa7+k\x17\xde\x88\xc4$\xf1\xea0\xd8`\xbb\xdd\x1d\xbb7\xd7\xd7\xdd\xc9\x9ems\xd5\x18\x88"\t\xf0 \x9bW\xa7\xce\xc6*\xabo{b\xf6V\xae:\xc71\x86\x8dZ\xaf\xa2Zf\x0e\x94}\xac\x15\xbf\x0c\t\x160\xd6r\xc1\x08\x12\xfd\xac\xe5Wj\x00\xdb\xd5T\x83uG\xe4\xf0\n\xddE0\xf0\x15\xdcjJ\xdf\x81D\xad\xce\x1b\x92\x95,\x1e\xa4\t\xcc\xc1\x1f+\x92\x93.0Op\xa3oCQ\xe0\xf5O\x0b;\x1bl\xfb\xca\xc1\x10\xf3\xdb\xe7v\x06J\x88z8w4\x10\xee\x1aq\xc4\xfevP\x1a\x1a\xd5\xd8\xfe\xdfH\xa1\xb7\x04|Mpi\xa7\xc5\x07Eu\x8c\xaa\x93\xfd\xb9\x0c\xef\x83\xca\x1a\x0b\xd9[/\xb4\x9a\x90\xa2\x0f\x8fr\x08\xdf8\t\xc0\xd7\xfc\x9c\x97\x91\xc7\xe0\xba\xb6!\x8aV\x90\xc0\x8f\xe8\xe7\x83\xb0>\xa8\xfct,S>\x97\xee>\x04\xe5\xa9\x9e:\xb9}\x7f\x98\xc3\xcb\xf7a:\x00\xc8G\xb7\x8fUE\xd2\xde\xba\xd0\xa3S\x16\xben\x0c\xa4\x1c\x0b\x07Mj]\xf9\xf9@\x9dLZ\xa3\xfe%3\xd6;\xeb\x0eh\xdb\x80\xcc\x80\x8a\x1a\xc5\x07\xa39\xedrPf\x9e\xa0\xc8\xf1L]\x11\x8d\xb9\x84\xdb{\xaa \xe3\xad\xe6\xcey\xbd;Ny\xbcSI\xbf\xd0\xf6o*!jT\x81\xcf/%yqW\xdeix2\xb97);\x9e\x0c\xbb\xb0\x80\x85\xa6\xf5\x10y\xec\x04H\x03ys\xb5\xea\xd0-\x01\xff7GW\x8cjGl\x15\xaa\xf8\xe0\x0b6D\xea%\xa0\x0c\xf8\x0f(Y\x1c1\xfa\xd2V\xe0\x04\xe9\x07\x87\xdb\x89Pg\x04\xc2E\xba\x87C\nMn\x0c/\xde9h\xe5\xf4\x8d\x15w\xea\xc4\x7f\xa8\xb9\x9d+V@$\xac\'\xbdk\xe5\xebT\x0c\xafA\xc4\xfaj0`\x1e\xdd-\xcc\xfc;\xc1\xb4\x97\xdc\xa0\xa9\x84\x89T\xbb\xd1\x18\x8a\x1e\x1fY\x01\x87\x00\x02\xe88jhwC\x93w\x99\xa6\x0fhs\xd4\x1eeY\xa3^\xfeb\x9e\x1a(\xd4Q\x8ao\xf8_\xb4\x18#\x9cc\xc5\xde\xa0G(\xb7\x92b\x89\x0e%.\xcf\xf5\xca\x9d+#\t|}\x9a\xa7\xae\xe8\x83\xdc\xb8t\x8d\xf5=\x0e\x8f\x02f\xb8%2(t\x0cB1\xd7d\x14]3\x8cz\x07}\x8f\x03\xec\xdc\xfa\xec\xb9}\'\xe0\xda\x8bK'
-l1111IIIIIIII = [I1lIIIlI11111lll1I, lIIl1II11Il11lIll, l1l1lI11111I11lIl, ll1IlIll1I11l11l1I, lllIlI11l1Il1l1, l1lIIlIIlIl11llI1l, IIl11lI1II1111l11IlI, ll11I1I11IIl1l, IlIIIIl1III11I1lI1, l1lII1lIIIlI111ll, l1IlIlIII1llll1]
-lIIl1lI1llIII1 = [112, 125, 117, 126, 114, 118, 115, 124, 116, 119, 113]
-IIl1IIIlI1Il = b''.join(l1111IIIIIIII[_i ^ 116] for _i in lIIl1lI1llIII1)
-lIIl1II1l111I = lll11IIIIIl(l1II11II1l, Ill11lIIIIIIl(I11II1IIIII11ll1 >> 56 & 255 ^ 42, (I11II1IIIII11ll1 >> 16 & 255) * 21838 + (-764308), (I11II1IIIII11ll1 >> 40 & 255) * 63722 + (-4269363), I11II1IIIII11ll1 >> 32 & 255 ^ 218, (I11II1IIIII11ll1 >> 32 & 255) * 44204 + (-9327032), (I11II1IIIII11ll1 >> 24 & 255) * 50824 + (-4726631), (I11II1IIIII11ll1 >> 16 & 255) * 16790 + (-587622)))(IlI1Il1111Illl1Il1)
-if (I11II1IIIII11ll1 & 255) != 219: lIIl1II1l111I = ll1lI1IIl1lllIl1(lIIl1II1l111I)
-lIlI11lIlI1I1I = I1llI1II1lII1(IIl1IIIlI1Il, lIIl1II1l111I)
-l1lI1lIl11l = I11lll1l1II1l1(Ill11lIIIIIIl((I11II1IIIII11ll1 >> 32 & 255) * 25481 + (-5376461), (I11II1IIIII11ll1 >> 16 & 255) * 31943 + (-1117997), I11II1IIIII11ll1 >> 40 & 255 ^ 78, I11II1IIIII11ll1 >> 48 & 255 ^ 78))
-lIlI11lIlI1I1I = lll11IIIIIl(l1lI1lIl11l, Ill11lIIIIIIl((I11II1IIIII11ll1 >> 40 & 255) * 41693 + (-2793431), I11II1IIIII11ll1 >> 8 & 255 ^ 45, I11II1IIIII11ll1 >> 56 & 255 ^ 47, I11II1IIIII11ll1 >> 24 & 255 ^ 86, I11II1IIIII11ll1 >> 24 & 255 ^ 84, (I11II1IIIII11ll1 >> 0 & 255) * 51889 + (-11363671), I11II1IIIII11ll1 >> 8 & 255 ^ 58, I11II1IIIII11ll1 >> 0 & 255 ^ 218, (I11II1IIIII11ll1 >> 24 & 255) * 24623 + (-2289916), I11II1IIIII11ll1 >> 0 & 255 ^ 204))(lIlI11lIlI1I1I)
-lIlIIl1l1Il = I11lll1l1II1l1(Ill11lIIIIIIl((I11II1IIIII11ll1 >> 24 & 255) * 42135 + (-3918547), (I11II1IIIII11ll1 >> 48 & 255) * 45554 + (-3279858), I11II1IIIII11ll1 >> 0 & 255 ^ 210, (I11II1IIIII11ll1 >> 0 & 255) * 9905 + (-2169190)))
-lIlI11lIlI1I1I = lll11IIIIIl(lIlIIl1l1Il, Ill11lIIIIIIl(I11II1IIIII11ll1 >> 48 & 255 ^ 72, (I11II1IIIII11ll1 >> 0 & 255) * 52613 + (-11522246), I11II1IIIII11ll1 >> 24 & 255 ^ 90, (I11II1IIIII11ll1 >> 48 & 255) * 4924 + (-354517), (I11II1IIIII11ll1 >> 0 & 255) * 39868 + (-8731083), I11II1IIIII11ll1 >> 16 & 255 ^ 55, I11II1IIIII11ll1 >> 8 & 255 ^ 58, (I11II1IIIII11ll1 >> 24 & 255) * 33524 + (-3117731), (I11II1IIIII11ll1 >> 16 & 255) * 48823 + (-1708782), I11II1IIIII11ll1 >> 40 & 255 ^ 84))(lIlI11lIlI1I1I)
-llI11111111I = I11lll1l1II1l1(Ill11lIIIIIIl((I11II1IIIII11ll1 >> 16 & 255) * 55043 + (-1926499), I11II1IIIII11ll1 >> 32 & 255 ^ 205, I11II1IIIII11ll1 >> 48 & 255 ^ 30))
-lIlI11lIlI1I1I = lll11IIIIIl(llI11111111I, Ill11lIIIIIIl((I11II1IIIII11ll1 >> 40 & 255) * 14189 + (-950663), I11II1IIIII11ll1 >> 8 & 255 ^ 45, I11II1IIIII11ll1 >> 40 & 255 ^ 68, I11II1IIIII11ll1 >> 24 & 255 ^ 86, I11II1IIIII11ll1 >> 16 & 255 ^ 42, I11II1IIIII11ll1 >> 56 & 255 ^ 60, (I11II1IIIII11ll1 >> 16 & 255) * 59206 + (-2072188), (I11II1IIIII11ll1 >> 24 & 255) * 19650 + (-1827449), (I11II1IIIII11ll1 >> 40 & 255) * 48666 + (-3260599), I11II1IIIII11ll1 >> 0 & 255 ^ 204))(lIlI11lIlI1I1I)
-l1IIllII11l111l = lIlI11lIlI1I1I.decode(Ill11lIIIIIIl(I11II1IIIII11ll1 >> 8 & 255 ^ 61, (I11II1IIIII11ll1 >> 40 & 255) * 27066 + (-1813406), (I11II1IIIII11ll1 >> 16 & 255) * 45238 + (-1583328), I11II1IIIII11ll1 >> 0 & 255 ^ 146, (I11II1IIIII11ll1 >> 16 & 255) * 35342 + (-1236878)))
-def IIl1Il1lll11ll(lllllllI111Il, Illllllll1l11lI1, llI11ll1l1=lIlll1Ill1, Il111l1lIlI1=lIIl11llI1I1l, IIIl11lI11l=Ill11lIIIIIIl((I11II1IIIII11ll1 >> 16 & 255) * 43865 + (-1535216), (I11II1IIIII11ll1 >> 56 & 255) * 27977 + (-1119021), I11II1IIIII11ll1 >> 16 & 255 ^ 33, (I11II1IIIII11ll1 >> 40 & 255) * 15455 + (-1035472), I11II1IIIII11ll1 >> 48 & 255 ^ 64, I11II1IIIII11ll1 >> 32 & 255 ^ 210, (I11II1IIIII11ll1 >> 16 & 255) * 8610 + (-301291), I11II1IIIII11ll1 >> 0 & 255 ^ 224), I1II111l1IlI=Ill11lIIIIIIl(I11II1IIIII11ll1 >> 0 & 255 ^ 131, (I11II1IIIII11ll1 >> 24 & 255) * 39461 + (-3669859), I11II1IIIII11ll1 >> 32 & 255 ^ 207, I11II1IIIII11ll1 >> 56 & 255 ^ 41, I11II1IIIII11ll1 >> 8 & 255 ^ 23, I11II1IIIII11ll1 >> 8 & 255 ^ 56, I11II1IIIII11ll1 >> 40 & 255 ^ 85, I11II1IIIII11ll1 >> 40 & 255 ^ 72, (I11II1IIIII11ll1 >> 32 & 255) * 57665 + (-12167299), (I11II1IIIII11ll1 >> 32 & 255) * 49480 + (-10440279), I11II1IIIII11ll1 >> 32 & 255 ^ 212, I11II1IIIII11ll1 >> 48 & 255 ^ 88, I11II1IIIII11ll1 >> 0 & 255 ^ 218, I11II1IIIII11ll1 >> 8 & 255 ^ 44, I11II1IIIII11ll1 >> 24 & 255 ^ 7), IlI1I111Il1l=Ill11lIIIIIIl((I11II1IIIII11ll1 >> 16 & 255) * 61135 + (-2139724), I11II1IIIII11ll1 >> 8 & 255 ^ 48, (I11II1IIIII11ll1 >> 0 & 255) * 22121 + (-4844498), I11II1IIIII11ll1 >> 40 & 255 ^ 68)):
-    _keep = {Ill11lIIIIIIl((I11II1IIIII11ll1 >> 16 & 255) * 44354 + (-1552331), I11II1IIIII11ll1 >> 16 & 255 ^ 24, (I11II1IIIII11ll1 >> 56 & 255) * 30248 + (-1209910), I11II1IIIII11ll1 >> 40 & 255 ^ 70, (I11II1IIIII11ll1 >> 24 & 255) * 39954 + (-3715713), I11II1IIIII11ll1 >> 0 & 255 ^ 218, (I11II1IIIII11ll1 >> 48 & 255) * 11345 + (-816781), I11II1IIIII11ll1 >> 24 & 255 ^ 102), Ill11lIIIIIIl(I11II1IIIII11ll1 >> 32 & 255 ^ 232, (I11II1IIIII11ll1 >> 32 & 255) * 37221 + (-7853572), (I11II1IIIII11ll1 >> 0 & 255) * 546 + (-119574), (I11II1IIIII11ll1 >> 16 & 255) * 52131 + (-1824574), (I11II1IIIII11ll1 >> 40 & 255) * 60300 + (-4040093), I11II1IIIII11ll1 >> 8 & 255 ^ 23, I11II1IIIII11ll1 >> 32 & 255 ^ 232), Ill11lIIIIIIl((I11II1IIIII11ll1 >> 48 & 255) * 15837 + (-1140205), I11II1IIIII11ll1 >> 40 & 255 ^ 120, I11II1IIIII11ll1 >> 48 & 255 ^ 92, I11II1IIIII11ll1 >> 24 & 255 ^ 88, I11II1IIIII11ll1 >> 32 & 255 ^ 212, I11II1IIIII11ll1 >> 56 & 255 ^ 39, I11II1IIIII11ll1 >> 56 & 255 ^ 45, I11II1IIIII11ll1 >> 24 & 255 ^ 94, I11II1IIIII11ll1 >> 16 & 255 ^ 34, (I11II1IIIII11ll1 >> 16 & 255) * 19840 + (-694341), (I11II1IIIII11ll1 >> 32 & 255) * 57172 + (-12063233)), Ill11lIIIIIIl((I11II1IIIII11ll1 >> 56 & 255) * 55728 + (-2229061), (I11II1IIIII11ll1 >> 56 & 255) * 48481 + (-1939181), (I11II1IIIII11ll1 >> 56 & 255) * 4043 + (-161712), I11II1IIIII11ll1 >> 56 & 255 ^ 35, (I11II1IIIII11ll1 >> 40 & 255) * 60734 + (-4069173), I11II1IIIII11ll1 >> 56 & 255 ^ 40, I11II1IIIII11ll1 >> 48 & 255 ^ 73, (I11II1IIIII11ll1 >> 16 & 255) * 30573 + (-1070033), I11II1IIIII11ll1 >> 48 & 255 ^ 115, I11II1IIIII11ll1 >> 0 & 255 ^ 224), Ill11lIIIIIIl(I11II1IIIII11ll1 >> 8 & 255 ^ 23, (I11II1IIIII11ll1 >> 32 & 255) * 53653 + (-11320724), (I11II1IIIII11ll1 >> 40 & 255) * 26233 + (-1757588), I11II1IIIII11ll1 >> 24 & 255 ^ 73, I11II1IIIII11ll1 >> 24 & 255 ^ 92, (I11II1IIIII11ll1 >> 16 & 255) * 8046 + (-281603), I11II1IIIII11ll1 >> 40 & 255 ^ 120, (I11II1IIIII11ll1 >> 16 & 255) * 60671 + (-2123426)), Ill11lIIIIIIl((I11II1IIIII11ll1 >> 48 & 255) * 2691 + (-193693), (I11II1IIIII11ll1 >> 40 & 255) * 34735 + (-2327186), (I11II1IIIII11ll1 >> 8 & 255) * 48827 + (-2148382), (I11II1IIIII11ll1 >> 0 & 255) * 25103 + (-5497540), I11II1IIIII11ll1 >> 0 & 255 ^ 214, (I11II1IIIII11ll1 >> 48 & 255) * 42032 + (-3026296), (I11II1IIIII11ll1 >> 24 & 255) * 63388 + (-5895068), (I11II1IIIII11ll1 >> 8 & 255) * 42211 + (-1857271), (I11II1IIIII11ll1 >> 40 & 255) * 36101 + (-2418757), (I11II1IIIII11ll1 >> 0 & 255) * 47999 + (-10511758), I11II1IIIII11ll1 >> 24 & 255 ^ 102, (I11II1IIIII11ll1 >> 0 & 255) * 19198 + (-4204303)), Ill11lIIIIIIl(I11II1IIIII11ll1 >> 16 & 255 ^ 24, I11II1IIIII11ll1 >> 24 & 255 ^ 102, (I11II1IIIII11ll1 >> 16 & 255) * 7982 + (-279368), I11II1IIIII11ll1 >> 16 & 255 ^ 46, (I11II1IIIII11ll1 >> 8 & 255) * 4106 + (-180656), I11II1IIIII11ll1 >> 8 & 255 ^ 45, I11II1IIIII11ll1 >> 32 & 255 ^ 232, I11II1IIIII11ll1 >> 40 & 255 ^ 120), Ill11lIIIIIIl((I11II1IIIII11ll1 >> 40 & 255) * 46173 + (-3093532), I11II1IIIII11ll1 >> 32 & 255 ^ 232, I11II1IIIII11ll1 >> 40 & 255 ^ 68, I11II1IIIII11ll1 >> 40 & 255 ^ 70, I11II1IIIII11ll1 >> 48 & 255 ^ 79, I11II1IIIII11ll1 >> 24 & 255 ^ 81, I11II1IIIII11ll1 >> 48 & 255 ^ 73, (I11II1IIIII11ll1 >> 32 & 255) * 55673 + (-11747003), (I11II1IIIII11ll1 >> 0 & 255) * 37334 + (-8176087), (I11II1IIIII11ll1 >> 8 & 255) * 23294 + (-1024877)), Ill11lIIIIIIl((I11II1IIIII11ll1 >> 48 & 255) * 21536 + (-1550533), I11II1IIIII11ll1 >> 56 & 255 ^ 19, I11II1IIIII11ll1 >> 8 & 255 ^ 41, I11II1IIIII11ll1 >> 16 & 255 ^ 41, (I11II1IIIII11ll1 >> 16 & 255) * 21810 + (-763340), (I11II1IIIII11ll1 >> 24 & 255) * 9320 + (-866749), (I11II1IIIII11ll1 >> 24 & 255) * 62525 + (-5814809), I11II1IIIII11ll1 >> 24 & 255 ^ 88, (I11II1IIIII11ll1 >> 16 & 255) * 56222 + (-1967754), I11II1IIIII11ll1 >> 48 & 255 ^ 69, I11II1IIIII11ll1 >> 56 & 255 ^ 35, I11II1IIIII11ll1 >> 16 & 255 ^ 41, (I11II1IIIII11ll1 >> 16 & 255) * 26967 + (-943822), I11II1IIIII11ll1 >> 0 & 255 ^ 224, (I11II1IIIII11ll1 >> 24 & 255) * 34562 + (-3214207))}
-    for II111l1I111 in list(lllllllI111Il.keys()):
-        if II111l1I111 not in _keep:
-            lllllllI111Il.pop(II111l1I111, None)
-    llI11ll1l1(Il111l1lIlI1(Illllllll1l11lI1, lllllllI111Il.get(IIIl11lI11l, I1II111l1IlI), IlI1I111Il1l), lllllllI111Il)
-IIl1Il1lll11ll(l1l11111lI(), l1IIllII11l111l)
+        pass
+else:
+    try:
+        import resource
+        _soft_fd, _hard_fd = resource.getrlimit(resource.RLIMIT_NOFILE)
+        _target_fd = min(65535, _hard_fd) if _hard_fd and _hard_fd > 0 else 65535
+        if _soft_fd < _target_fd:
+            resource.setrlimit(resource.RLIMIT_NOFILE, (_target_fd, _hard_fd))
+    except Exception:
+        pass
+    try:
+        import uvloop
+        uvloop.install()
+    except Exception:
+        pass
+import warnings
+warnings.filterwarnings('ignore')
+try:
+    import urllib3
+    urllib3.disable_warnings()
+except Exception:
+    pass
+from google_play_scraper import app as play_scraper
+from Crypto.Cipher import AES
+from Crypto.Util.Padding import pad
+from protobuf_decoder.protobuf_decoder import Parser
+from message_ids import MESSAGE_ID_TO_NAME
+try:
+    import JXETeam_pb2 as JXE_XT
+    import JXEFF_pb2 as JXE_X
+except ImportError:
+    import JXE_XT
+    import JXE_X
+import thunderFF_pb2
+try:
+    import reqClan_pb2
+    _CLAN_PB_AVAILABLE = True
+except Exception:
+    _CLAN_PB_AVAILABLE = False
+
+class _StubState:
+
+    def __init__(self):
+        self.accounts = {}
+        self.account_workers = {}
+        self.account_credentials = {}
+        self.refresh_callbacks = {}
+        self.auth_to_game_id = {}
+        self.game_to_auth_id = {}
+        self.logs = []
+
+    def log(self, *a, **k):
+        pass
+
+    def register_account(self, **k):
+        pass
+
+    def update_status(self, *a, **k):
+        pass
+
+    def update_exp(self, *a, **k):
+        pass
+
+    def increment_match(self, *a, **k):
+        pass
+
+    def increment_match_started(self, *a, **k):
+        pass
+
+    def is_paused(self, *a):
+        return False
+
+    def toggle_pause(self, *a):
+        return False
+
+    def register_writer(self, *a, **k):
+        pass
+
+    def unregister_writer(self, *a, **k):
+        pass
+
+    def close_writers_for_account(self, *a, **k):
+        pass
+bot_state = _StubState()
+
+def set_bot_state(state):
+    global bot_state
+    bot_state = state
+
+async def start_web_dashboard(*a, **k):
+    return None
+HEX_KEY = '2ee44819e9b4598845141067b281621874d0d5d7af9d8f7e00c1e54715b7d1e3'
+API_KEY = HEX_KEY.encode()
+REGION_LANG = {'ME': 'ar', 'IND': 'hi', 'ID': 'id', 'VN': 'vi', 'TH': 'th', 'BD': 'bn', 'PK': 'ur', 'TW': 'zh', 'RU': 'ru', 'SAC': 'es', 'BR': 'pt', 'NA': 'pt', 'SG': 'pt', 'US': 'pt'}
+WEB_HOST = '0.0.0.0'
+WEB_PORT = 20333
+CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
+ACCOUNTS_FILE = os.path.join(CURRENT_DIR, 'accounts.json')
+TOKEN_CACHE_FILE = os.path.join(CURRENT_DIR, 'token_cache.json')
+DEVICES_FILE = os.path.join(CURRENT_DIR, 'devices.json')
+CLAN_STATE_FILE = os.path.join(CURRENT_DIR, 'clan_state.json')
+GLORY_FILE = os.path.join(CURRENT_DIR, 'glory.json')
+TEAMS_DIR = os.path.join(CURRENT_DIR, 'teams')
+TOKEN_CACHE_TTL = 21600
+START_MATCH_INTERVAL = 0.15
+NEW_MATCH_DELAY = 0.005
+MAX_CONCURRENT_MATCHES = 0
+MAX_MATCH_DURATION = 1500
+MATCH_IDLE_TIMEOUT = 22.0
+EXP_REFRESH_INTERVAL = 30.0
+EXP_REFRESH_AFTER_MATCH_DELAY = 4.0
+MAX_CONSECUTIVE_PARSE_FAILURES = 5
+NON_MATCH_RECONNECT_DELAY = 0.1
+BR_MODE_ID = 1
+BR_MAP_ID = 1
+ANTI_AFK_MIN_INTERVAL = 1.8
+ANTI_AFK_MAX_INTERVAL = 3.5
+MATCH_SEARCH_TIMEOUT = 45.0
+MATCH_WATCHDOG_CHECK = 10.0
+REGION_ROTATION_LIST = ['ID', 'SG', 'TH', 'MY', 'VN', 'PH']
+REGION_ROTATE_EVERY_N = 2
+MAX_SEARCH_ATTEMPTS = 12
+SAFE_PLAY_MODE = True
+BYPASS_TIMING_JITTER = True
+BYPASS_PACKET_JITTER = True
+BYPASS_HELLO_DELAY = True
+BYPASS_KA_JITTER = True
+ENABLE_SPEED_MOVEMENT = False
+MOVEMENT_SPEED_MIN = 1.0
+MOVEMENT_SPEED_MAX = 1.4
+MOVEMENT_PATTERN = 'circle'
+MOVEMENT_TICK_MS = 240
+MOVEMENT_RADIUS = 180
+MOVEMENT_UPDATE_SPEED_EVERY = 4.0
+MOVEMENT_STATE_IDLE_CHANCE = 0.1
+MOVEMENT_STATE_WALK_CHANCE = 0.28
+MOVEMENT_STATE_RUN_CHANCE = 0.32
+MOVEMENT_STATE_SPRINT_CHANCE = 0.1
+MOVEMENT_STATE_JUMP_CHANCE = 0.08
+MOVEMENT_STATE_CROUCH_CHANCE = 0.06
+MOVEMENT_STATE_PRONE_CHANCE = 0.06
+ENABLE_HTTP_PING = True
+PING_INTERVAL = 20.0
+PING_TIMEOUT = 8.0
+PING_URL = 'https://loginbp.ppmainecoonghj.com/Ping'
+PING_REAL_IP = '103.109.214.211'
+FALLBACK_UID = ''
+FALLBACK_PASSWORD = ''
+TEAM_MODE = True
+TEAM_SIZE = 4
+TEAM_BOTS = 4
+USER_GAME_UID = ''
+CLAN_ID = ''
+AUTO_JOIN_CLAN = False
+TEAM_PEER_WAIT_TIMEOUT = 10.0
+TEAM_CREATE_WAIT = 0.2
+TEAM_INVITE_CYCLE_WAIT = 0.2
+TEAM_INVITE_MAX_TIME = 30.0
+TEAM_HEARTBEAT_INTERVAL = 0.8
+TEAM_IDLE_ITERS_TEAM = 340
+TEAM_MEMBER_START_DELAY = 0.15
+TEAM_FINAL_WAIT = 0.1
+TEAM_READY_DELAY = 0.1
+_accept_friend_request = True
+DEBUG_TEAM_PACKETS = False
+
+def bypass_jitter(base, spread=0.35):
+    if not (SAFE_PLAY_MODE and BYPASS_TIMING_JITTER):
+        return base
+    return max(0.02, base + random.uniform(-spread, spread))
+
+def bypass_packet_jitter(base, spread_ratio=0.35):
+    if not (SAFE_PLAY_MODE and BYPASS_PACKET_JITTER):
+        return base
+    return max(0.05, base + random.uniform(-base * spread_ratio, base * spread_ratio))
+
+def bypass_hello_delay():
+    if not (SAFE_PLAY_MODE and BYPASS_HELLO_DELAY):
+        return 0.0
+    return random.uniform(0.005, 0.02)
+
+def bypass_ka_jitter(base=3.0):
+    if not (SAFE_PLAY_MODE and BYPASS_KA_JITTER):
+        return base
+    return max(2.0, base + random.uniform(-0.5, 0.8))
+
+def bypass_human_reconnect_delay(attempt):
+    if not (SAFE_PLAY_MODE and BYPASS_TIMING_JITTER):
+        return min(attempt * 0.15, 0.5)
+    return max(0.05, min(attempt * 0.15, 0.5) + random.uniform(-0.04, 0.08))
+GEN_uVer = '2018.4.12f1'
+GEN_GameVer = '1.132.21'
+GEN_ReleaseVer = 'OB55'
+GEN_UaUnity = f'UnityPlayer/{GEN_uVer} (UnityWebRequest/1.0, libcurl/8.5.0-DEV)'
+GEN_Hkey = '2ee44819e9b4598845141067b281621874d0d5d7af9d8f7e00c1e54715b7d1e3'
+GEN_Akey = GEN_Hkey.encode()
+GEN_SharedCookie = 'datadome=nmP601L~4DvFBNemgIhE2d3Y~tR68_GHUaV8WhUdKLhjg74S_YsRWpOCnYL8cNtz58Olr_SEm1GSttQImpJO1j15k2AGGY~bFDp0hfrk6p0Dv_JZSGXJUGhhY_QsQ~5H'
+GEN_UserAgents = ['GarenaMSDK/4.0.44(Redmi Note 12 Pro;Android 13;bn;BD;app 1.132.21 2019121229;)', 'GarenaMSDK/4.0.44(Samsung SM-M135F;Android 13;bn;BD;app 1.132.21 2019121229;)', 'GarenaMSDK/4.0.44(Realme RMX3630;Android 12;bn;BD;app 1.132.21 2019121229;)', 'GarenaMSDK/4.0.44(Vivo V2149;Android 13;en;BD;app 1.132.21 2019121229;)', 'GarenaMSDK/4.0.44(OnePlus CPH2411;Android 13;en;BD;app 1.132.21 2019121229;)']
+GEN_GgreBlob = bytes.fromhex('47475245010101006d020000b260ee08e1f86b4c57f9c70f86bba26ed5d1436bcf52e142db3249d905eded757764991ca31a8373cdd26eab91b80f3f1f6f262f4f10b895d7b6937ddba30a27197453890e9da49373f736c679b8254e2f8e1623e91084a5fdd5374fe478ff99e010834553fddeb0bec4018d142e49df9bb236675b67e852f92a43586f7a7d4d0d7a197a1d4da32714dab4d069ad53214e2c33b3877420a12459738c4c619cbd815fa878bbd104776bb3e1ac7818d5397b04a666ac57f682763ff2df31bc2f846ddc7904f3dce1bda0c4b01f9698e9166f98c84f92640abe3f6317834a42e5c12573b46842c1a6ea8fe6ca9c006dca48a2087e1f983dfb5692771e4a0b15b337ad669b1d08b40862b176bace5331b49a767375b1a8469012aa70a67b55fe71b72478201d0b3ac7269c064c960361e92ee7ba8a42cc6b582bf9b965fb388fa9172ad44c4b073ac23c02080a6bcd106b691ffdf4c7cf71e42f2063fcf196e9bddc5e85be1fe5048eb1b31b460efbb46d76195eef9904c4cba326f2e17ff51fec17dd965aa06dadd4ab07d6966e4a7c38e8afd66dfde56c872bb87516a8f7313c797e4d80e5ad4a5f7afad95c1e0449254adae052e71a3fb98399f93ab30848e0d23252dd45e6fd41bc5fa7303dfb846a8fd713a0032a0b0ae96dfba1bbe41d20abd8099e2cb7fccc329d25bd153029139ef05d090a5093ea557693c0a8d491395b8a23ca844b3887dd5dfc29ac06f4b9be87883a793211b973465e2644c4f5de02b8ab01571401203fc2740423826858cc6da0194c195d27aac4ec4b9d23d506c1501d06440aca3fc180926d75d4a004d3dff21eb4ea1e8c86e6c9627248eff953e1d192d5c8efc006a7e512388ef2ebdb72ee3ad42d719f28e8f994e12ebf4c79f2ffe3abd7408ccd2236a7b89b2606247a732c10c4')
+GEN_LoginDataApi = 'http://148.113.25.200:2849/getlogindata'
+
+def _gen_veraddr():
+    r = httpx.get('https://version.ggwhitehawk.com/live/ver.php', params={'version': '1.132.21', 'lang': 'bn', 'device': 'android', 'channel': 'android', 'appstore': 'googleplay', 'region': 'BD', 'whitelist_version': '1.3.0', 'whitelist_sp_version': '1.0.0'}, timeout=15, verify=False)
+    d = r.json()
+    Ob = d['remote_version']
+    Ver = d['latest_release_version']
+    LoginBp = d['server_url'].replace('https://', '').replace('http://', '').rstrip('/')
+    return (Ver, Ob, LoginBp)
+GEN_NAME_PREFIX = 'JXE_'
+
+def _gen_name():
+    chars = string.ascii_lowercase + string.digits
+    return GEN_NAME_PREFIX + ''.join(random.choices(chars, k=4))
+
+def _gen_pwd():
+    return ''.join(random.choices('ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789', k=64))
+
+def _gen_sig(payload):
+    return hmac.new(GEN_Akey, payload.encode(), hashlib.sha256).hexdigest()
+
+def _gen_reg(app_ver):
+    Pwd = _gen_pwd()
+    UaStr = random.choice(GEN_UserAgents)
+    Url = 'https://100067.connect.garena.com/api/v2/oauth/guest:register'
+    Data = {'app_id': 100067, 'client_type': 2, 'password': Pwd, 'source': 2}
+    Text = json.dumps(Data, separators=(',', ':'))
+    Sig = _gen_sig(Text)
+    Hdr = {'User-Agent': UaStr, 'Authorization': f'Signature {Sig}', 'Cookie': GEN_SharedCookie, 'Accept': 'application/json', 'Content-Type': 'application/json; charset=utf-8', 'Host': '100067.connect.garena.com', 'Connection': 'Keep-Alive', 'Accept-Encoding': 'gzip'}
+    r = requests.post(Url, headers=Hdr, data=Text, verify=False, timeout=25)
+    j = r.json()
+    if 'data' in j and 'uid' in j['data']:
+        return (j['data']['uid'], Pwd, Sig)
+    raise Exception(f'Reg failed: {j}')
+
+def _gen_accs(uid, pwd, app_ver):
+    UaStr = random.choice(GEN_UserAgents)
+    Url = 'https://100067.connect.garena.com/api/v2/oauth/guest/token:grant'
+    Hdr = {'User-Agent': UaStr, 'Accept': 'application/json', 'Content-Type': 'application/json; charset=utf-8', 'Host': '100067.connect.garena.com', 'Connection': 'Keep-Alive', 'Accept-Encoding': 'gzip'}
+    Prm = {'client_id': 100067, 'client_secret': GEN_Hkey, 'client_type': 2, 'device_id': '', 'password': pwd, 'response_type': 'token', 'uid': uid}
+    payload = json.dumps(Prm, separators=(',', ':'))
+    r = requests.post(Url, headers=Hdr, data=payload, verify=False, timeout=25)
+    j = r.json()
+    if 'data' in j and 'access_token' in j['data']:
+        return (j['data']['access_token'], j['data']['open_id'])
+    raise Exception(f'Token grant failed: {j}')
+
+def _gen_crvr(n):
+    if n < 0:
+        return b''
+    H = []
+    while True:
+        S = n & 127
+        n >>= 7
+        if n:
+            S |= 128
+        H.append(S)
+        if not n:
+            break
+    return bytes(H)
+
+def _gen_f_vint(f, v):
+    return _gen_crvr(f << 3 | 0) + _gen_crvr(v)
+
+def _gen_f_str(f, s):
+    enc = s.encode() if isinstance(s, str) else s
+    return _gen_crvr(f << 3 | 2) + _gen_crvr(len(enc)) + enc
+
+def _gen_f_bytes(f, b):
+    return _gen_crvr(f << 3 | 2) + _gen_crvr(len(b)) + b
+
+def _gen_enaes(hex_data):
+    key = bytes([89, 103, 38, 116, 99, 37, 68, 69, 117, 104, 54, 37, 90, 99, 94, 56])
+    iv = bytes([54, 111, 121, 90, 68, 114, 50, 50, 69, 51, 121, 99, 104, 106, 77, 37])
+    cipher = AES.new(key, AES.MODE_CBC, iv)
+    return cipher.encrypt(pad(bytes.fromhex(hex_data), AES.block_size)).hex()
+
+def _gen_encode_open_id(open_id):
+    ks = [48, 48, 48, 50, 48, 49, 55, 48, 48, 48, 48, 48, 50, 48, 49, 55, 48, 48, 48, 48, 48, 50, 48, 49, 55, 48, 48, 48, 48, 48, 50, 48]
+    return ''.join((chr(ord(c) ^ ks[i % len(ks)]) for i, c in enumerate(open_id))).encode('latin1')
+
+def _gen_majreg(nick, access_tok, open_id, pwd, host, ob):
+    Url = f'https://{host}/MajorRegister'
+    fields = {1: nick, 2: access_tok, 3: open_id, 5: 102000007, 6: 4, 7: 1, 13: 1, 14: _gen_encode_open_id(open_id), 15: 'hi', 16: 2, 20: GEN_GameVer, 21: 1, 22: GEN_GgreBlob}
+    body = b''
+    for k, v in fields.items():
+        if isinstance(v, int):
+            body += _gen_f_vint(k, v)
+        elif isinstance(v, bytes):
+            body += _gen_f_bytes(k, v)
+        else:
+            body += _gen_f_str(k, v)
+    Payload = bytes.fromhex(_gen_enaes(body.hex()))
+    Hdr = {'User-Agent': GEN_UaUnity, 'Accept': '*/*', 'Accept-Encoding': 'deflate, gzip', 'Authorization': 'Bearer', 'X-GA': 'v1 1', 'X-GA-SV': str(int(time.time())), 'ReleaseVersion': GEN_ReleaseVer, 'Content-Type': 'application/x-www-form-urlencoded', 'X-Unity-Version': GEN_uVer, 'Host': host, 'Connection': 'Keep-Alive'}
+    return requests.post(Url, headers=Hdr, data=Payload, verify=False, timeout=25)
+
+def _gen_check_active(uid, pwd):
+    try:
+        r = requests.get(GEN_LoginDataApi, params={'uid': uid, 'pass': pwd}, timeout=20, verify=False)
+        return r.json()
+    except Exception:
+        return {}
+
+def _gen_save_account(uid, pwd):
+    filename = ACCOUNTS_FILE
+    accounts = []
+    if os.path.exists(filename):
+        try:
+            with open(filename, 'r', encoding='utf-8') as f:
+                data = json.load(f)
+                if isinstance(data, list):
+                    accounts = data
+        except Exception:
+            accounts = []
+    for acc in accounts:
+        if str(acc.get('uid')) == str(uid):
+            return
+    accounts.append({'uid': str(uid), 'password': str(pwd)})
+    try:
+        with open(filename, 'w', encoding='utf-8') as f:
+            json.dump(accounts, f, indent=2)
+    except Exception as e:
+        print(f'  Save error: {e}')
+
+def _gen_one_account(ver, ob, host):
+    Uid, Pwd, Sig = _gen_reg(ver)
+    AccessTok, OpenId = _gen_accs(Uid, Pwd, ver)
+    sfx = ''.join(random.choices(string.ascii_lowercase + string.digits, k=4))
+    tag = GEN_NAME_PREFIX.strip().rstrip('_')
+    candidates = [f'{tag}_{sfx}', f'{tag}{sfx}', f'vai_{sfx}']
+    reg_ok = False
+    Nick = candidates[-1]
+    for cand in candidates:
+        Resp = _gen_majreg(cand, AccessTok, OpenId, Pwd, host, ob)
+        if Resp.status_code == 200:
+            Nick = cand
+            reg_ok = True
+            break
+        try:
+            err_txt = Resp.text[:100]
+        except Exception:
+            err_txt = '<no body>'
+        print(f"  MajReg    => {Resp.status_code} | {err_txt} | rejected: '{cand}'")
+        if 'DIRTY_NAME' not in err_txt.upper():
+            break
+    return (Uid, Pwd, Nick, reg_ok)
+
+async def auto_generate_accounts(count=4):
+    print_info(f'GEN: {count} accounts ({GEN_NAME_PREFIX}xxxx)')
+    loop = asyncio.get_running_loop()
+    try:
+        Ver, Ob, Host = await loop.run_in_executor(None, _gen_veraddr)
+    except Exception as e:
+        print_error(f'version config fail: {e}')
+        return 0
+    saved = 0
+    for i in range(count):
+        try:
+            Uid, Pwd, Nick, reg_ok = await loop.run_in_executor(None, _gen_one_account, Ver, Ob, Host)
+        except Exception as e:
+            print_error(f'[{i + 1}/{count}] err: {e}')
+            continue
+        print_success(f'UID => {Uid}')
+        print_success(f'PASS => {Pwd}')
+        acc = await process_account_uid_pass(str(Uid), str(Pwd))
+        if acc:
+            saved += 1
+            _gen_save_account(str(Uid), str(Pwd))
+        else:
+            print_error(f'[{i + 1}/{count}] login fail')
+    print_success(f'GEN done: {saved}/{count} saved')
+    return saved
+
+_FILE_WRITE_LOCK = threading.Lock()
+_IS_LOW_CORE_ENV = (os.cpu_count() or 2) <= 2 or os.path.exists('/data/data/com.termux')
+
+def _atomic_write_json_sync(path: str, payload_str: str) -> None:
+    with _FILE_WRITE_LOCK:
+        try:
+            tmp = path + '.tmp'
+            with open(tmp, 'w', encoding='utf-8') as f:
+                f.write(payload_str)
+            os.replace(tmp, path)
+        except Exception:
+            pass
+
+def _bg_write_json(path: str, data: Any, indent=None, default=None) -> None:
+    try:
+        if indent is not None:
+            s = json.dumps(data, indent=indent, default=default)
+        else:
+            s = json.dumps(data, separators=(',', ':'), default=default)
+        threading.Thread(target=_atomic_write_json_sync, args=(path, s), daemon=True).start()
+    except Exception:
+        pass
+
+def _load_glory() -> int:
+    try:
+        with open(GLORY_FILE, 'r', encoding='utf-8') as f:
+            return int(json.load(f).get('glory', 0))
+    except Exception:
+        return 0
+
+def _save_glory(n: int) -> None:
+    _bg_write_json(GLORY_FILE, {'glory': n, 'updated_at': datetime.now().isoformat()})
+GLORY_COUNT = _load_glory()
+_glory_lock = asyncio.Lock()
+
+async def add_glory(n: int=1) -> int:
+    global GLORY_COUNT
+    async with _glory_lock:
+        GLORY_COUNT = GLORY_COUNT + n
+        _save_glory(GLORY_COUNT)
+        total = GLORY_COUNT
+    print_success(f'GLORY +{n} => TOTAL: {total}')
+    return total
+_DEVICES_MEMORY_CACHE: Dict[str, dict] = {}
+_DEVICES_CACHE_LOADED = False
+
+def _load_devices_cache_once():
+    global _DEVICES_MEMORY_CACHE, _DEVICES_CACHE_LOADED
+    if _DEVICES_CACHE_LOADED:
+        return
+    if os.path.exists(DEVICES_FILE):
+        try:
+            with open(DEVICES_FILE, 'r', encoding='utf-8') as f:
+                d = json.load(f)
+                if isinstance(d, dict):
+                    _DEVICES_MEMORY_CACHE = d
+        except Exception:
+            _DEVICES_MEMORY_CACHE = {}
+    _DEVICES_CACHE_LOADED = True
+
+def get_device_for_account(account_identifier):
+    _load_devices_cache_once()
+    key = str(account_identifier)
+    if key in _DEVICES_MEMORY_CACHE and isinstance(_DEVICES_MEMORY_CACHE[key], dict):
+        return _DEVICES_MEMORY_CACHE[key]
+    dev_list = [('Samsung', 'SM-E135F', 'Mali-G52', 'Android OS 14 / API-34', 1672, 750, '338', 3702, 'ARMv7 VFPv3 NEON | 2002 | 8'), ('Samsung', 'SM-G998B', 'Adreno (TM) 660', 'Android OS 12 / API-31', 2400, 1080, '400', 5602, 'ARM64 FP ASIMD AES | 2840 | 8'), ('Xiaomi', '2201122G', 'Adreno (TM) 730', 'Android OS 13 / API-33', 2400, 1080, '400', 6144, 'ARM64 FP ASIMD AES | 3000 | 8'), ('Realme', 'RMX3700', 'Mali-G710', 'Android OS 14 / API-34', 2412, 1080, '394', 5800, 'ARM64 FP ASIMD AES | 2850 | 8'), ('OnePlus', 'CPH2451', 'Adreno (TM) 740', 'Android OS 13 / API-33', 2340, 1080, '410', 6400, 'ARM64 FP ASIMD AES | 3100 | 8'), ('Vivo', 'V2203', 'Mali-G710', 'Android OS 12 / API-31', 2376, 1080, '398', 5500, 'ARM64 FP ASIMD AES | 2800 | 8'), ('Poco', 'M2102J20SG', 'Adreno (TM) 660', 'Android OS 13 / API-33', 2400, 1080, '395', 5602, 'ARM64 FP ASIMD AES | 2960 | 8')]
+    brand, model, gpu, os_ver, sw, sh, dpi, mem, proc = random.choice(dev_list)
+    dev = {'unique_device_id': f'Google|{uuid.uuid4()}', 'brand': brand, 'model': model, 'gpu_renderer': gpu, 'system_software': os_ver, 'screen_width': sw, 'screen_height': sh, 'screen_dpi': dpi, 'memory': mem, 'processor_details': proc, 'client_ip': random.choice([f'103.{random.randint(4, 15)}.{random.randint(0, 255)}.{random.randint(1, 254)}', f'27.{random.randint(123, 147)}.{random.randint(0, 255)}.{random.randint(1, 254)}', f'202.{random.randint(134, 140)}.{random.randint(0, 255)}.{random.randint(1, 254)}', f'110.{random.randint(232, 235)}.{random.randint(0, 255)}.{random.randint(1, 254)}'])}
+    _DEVICES_MEMORY_CACHE[key] = dev
+    _bg_write_json(DEVICES_FILE, dict(_DEVICES_MEMORY_CACHE), indent=2)
+    return dev
+_DNS_CACHE: Dict[str, Tuple[str, float]] = {}
+_DNS_CACHE_TTL = 300.0
+
+def _make_ipv4_http_client() -> httpx.AsyncClient:
+    lim = httpx.Limits(max_connections=150, max_keepalive_connections=60)
+    try:
+        tr = httpx.AsyncHTTPTransport(verify=False, local_address='0.0.0.0', retries=1)
+        return httpx.AsyncClient(verify=False, timeout=10.0, limits=lim, transport=tr)
+    except Exception:
+        return httpx.AsyncClient(verify=False, timeout=10.0, limits=lim)
+
+client = _make_ipv4_http_client()
+
+async def resolve_host_cloudflare(hostname, fallback_tcp: bool=False):
+    if not hostname:
+        return hostname
+    h = str(hostname).strip()
+    parts = h.split('.')
+    if len(parts) == 4 and all((p.isdigit() and 0 <= int(p) <= 255 for p in parts)):
+        return h
+    now = time.time()
+    cached = _DNS_CACHE.get(h)
+    if cached and now < cached[1]:
+        return cached[0]
+    try:
+        loop = asyncio.get_running_loop()
+        info = await asyncio.wait_for(loop.getaddrinfo(h, None, family=socket.AF_INET), timeout=2.0)
+        if info:
+            ip = info[0][4][0]
+            _DNS_CACHE[h] = (ip, now + _DNS_CACHE_TTL)
+            return ip
+    except Exception:
+        pass
+    for doh_url, doh_hdrs in (
+        (f'https://1.1.1.1/dns-query?name={h}&type=A', {'accept': 'application/dns-json', 'Host': 'cloudflare-dns.com'}),
+        (f'https://8.8.8.8/resolve?name={h}&type=A', {'accept': 'application/json'}),
+    ):
+        try:
+            r = await client.get(doh_url, headers=doh_hdrs, timeout=2.5)
+            if r.status_code == 200:
+                answers = r.json().get('Answer') or []
+                ips = [a['data'] for a in answers if a.get('type') == 1 and a.get('data')]
+                if ips:
+                    ip = ips[0]
+                    _DNS_CACHE[h] = (ip, now + _DNS_CACHE_TTL)
+                    return ip
+        except Exception:
+            pass
+    return '202.81.106.94' if fallback_tcp else h
+
+def optimize_tcp_socket(sock):
+    try:
+        sock.setsockopt(socket.IPPROTO_TCP, socket.TCP_NODELAY, 1)
+        sock.setsockopt(socket.SOL_SOCKET, socket.SO_KEEPALIVE, 1)
+        sock.setsockopt(socket.SOL_SOCKET, socket.SO_RCVBUF, 65536)
+        sock.setsockopt(socket.SOL_SOCKET, socket.SO_SNDBUF, 65536)
+    except Exception:
+        pass
+
+def optimize_udp_socket(sock):
+    try:
+        sock.setsockopt(socket.SOL_SOCKET, socket.SO_RCVBUF, 262144)
+        sock.setsockopt(socket.SOL_SOCKET, socket.SO_SNDBUF, 262144)
+    except Exception:
+        pass
+headers = {'User-Agent': 'UnityPlayer/2018.4.12f1 (UnityWebRequest/1.0, libcurl/8.5.0-DEV)', 'Accept': '*/*', 'Accept-Encoding': 'deflate, gzip', 'Content-Type': 'application/x-www-form-urlencoded', 'X-Unity-Version': '2018.4.12f1', 'X-GA-SV': '1791861029', 'X-GA': 'v1 1', 'ReleaseVersion': 'OB55'}
+AES_KEY = b'Yg&tc%DEuh6%Zc^8'
+AES_IV = b'6oyZDr22E3ychjM%'
+CRC7_TABLE = bytes([0, 9, 18, 27, 36, 45, 54, 63, 72, 65, 90, 83, 108, 101, 126, 119, 25, 16, 11, 2, 61, 52, 47, 38, 81, 88, 67, 74, 117, 124, 103, 110, 50, 59, 32, 41, 22, 31, 4, 13, 122, 115, 104, 97, 94, 87, 76, 69, 43, 34, 57, 48, 15, 6, 29, 20, 99, 106, 113, 120, 71, 78, 85, 92, 100, 109, 118, 127, 64, 73, 82, 91, 44, 37, 62, 55, 8, 1, 26, 19, 125, 116, 111, 102, 89, 80, 75, 66, 53, 60, 39, 46, 17, 24, 3, 10, 86, 95, 68, 77, 114, 123, 96, 105, 30, 23, 12, 5, 58, 51, 40, 33, 79, 70, 93, 84, 107, 98, 121, 112, 7, 14, 21, 28, 35, 42, 49, 56, 65, 72, 83, 90, 101, 108, 119, 126, 9, 0, 27, 18, 45, 36, 63, 54, 88, 81, 74, 67, 124, 117, 110, 103, 16, 25, 2, 11, 52, 61, 38, 47, 115, 122, 97, 104, 87, 94, 69, 76, 59, 50, 41, 32, 31, 22, 13, 4, 106, 99, 120, 113, 78, 71, 92, 85, 34, 43, 48, 57, 6, 15, 20, 29, 37, 44, 55, 62, 1, 8, 19, 26, 109, 100, 127, 118, 73, 64, 91, 82, 60, 53, 46, 39, 24, 17, 10, 3, 116, 125, 102, 111, 80, 89, 66, 75, 23, 30, 5, 12, 51, 58, 33, 40, 95, 86, 77, 68, 123, 114, 105, 96, 14, 7, 28, 21, 42, 35, 56, 49, 70, 79, 84, 93, 98, 107, 112, 121])
+_DELTA = 2654435769
+_ROUNDS = 16
+_FIELD_SIZES = {0: 1, 1: 2, 2: 2, 3: 1, 4: 2}
+_FIELD_NAMES = {0: 'sendOption', 1: 'cmd', 2: 'orderId', 3: 'flags', 4: 'length'}
+
+class Colors:
+    GREEN = '\x1b[92m'
+    FAIL = '\x1b[91m'
+    WARNING = '\x1b[93m'
+    CYAN = '\x1b[96m'
+    MAGENTA = '\x1b[95m'
+    WHITE = '\x1b[97m'
+    HEADER = '\x1b[95m'
+    ENDC = '\x1b[0m'
+    RESET = '\x1b[0m'
+
+def _pb(tag, t, color=Colors.WHITE):
+    try:
+        if not isinstance(bot_state, _StubState):
+            return
+        t_str = datetime.now().strftime('%H:%M:%S')
+        print(f'{color}[{t_str}] [JXE{tag}] {t}{Colors.RESET}', flush=True)
+    except Exception:
+        pass
+
+def print_colored(t, c=Colors.WHITE):
+    _pb('', t, c)
+    try:
+        bot_state.log(t, 'info')
+    except Exception:
+        pass
+
+def print_success(t):
+    _pb(' ✓', t, Colors.GREEN)
+    try:
+        bot_state.log(t, 'success')
+    except Exception:
+        pass
+
+def print_error(t):
+    _pb(' ✗', t, Colors.FAIL)
+    try:
+        bot_state.log(t, 'error')
+    except Exception:
+        pass
+
+def print_warning(t):
+    _pb(' !', t, Colors.WARNING)
+    try:
+        bot_state.log(t, 'warning')
+    except Exception:
+        pass
+
+def print_info(t):
+    _pb(' i', t, Colors.CYAN)
+    try:
+        bot_state.log(t, 'info')
+    except Exception:
+        pass
+
+def get_proto_field(d, key, default=None):
+    if not d or not isinstance(d, dict):
+        return default
+    if key in d:
+        v = d[key].get('data')
+        return v if v is not None else default
+    if str(key) in d:
+        v = d[str(key)].get('data')
+        return v if v is not None else default
+    return default
+_match_counters: Dict[str, int] = {}
+_match_counter_lock = asyncio.Lock()
+_active_match_tasks: Dict[str, set] = {}
+_clan_file_lock = threading.Lock()
+
+def register_match_task(uid: Any, task: asyncio.Task):
+    k = str(uid)
+    s = _active_match_tasks.setdefault(k, set())
+    s.add(task)
+
+    def _done(_t):
+        try:
+            _active_match_tasks.get(k, set()).discard(_t)
+        except Exception:
+            pass
+    task.add_done_callback(_done)
+
+def cancel_matches_for_uid(uid: Any):
+    k = str(uid)
+    tasks = list(_active_match_tasks.pop(k, set()))
+    for t in tasks:
+        if t and (not t.done()):
+            try:
+                t.cancel()
+            except Exception:
+                pass
+
+async def _inc_match(uid):
+    async with _match_counter_lock:
+        _match_counters[uid] = _match_counters.get(uid, 0) + 1
+        return _match_counters[uid]
+
+async def _dec_match(uid):
+    async with _match_counter_lock:
+        if uid in _match_counters and _match_counters[uid] > 0:
+            _match_counters[uid] -= 1
+        return _match_counters.get(uid, 0)
+
+async def _get_match_count(uid):
+    async with _match_counter_lock:
+        return _match_counters.get(uid, 0)
+
+async def _get_total_match_count():
+    async with _match_counter_lock:
+        return sum(_match_counters.values())
+
+def _new_team_state():
+    return {'peers': {}, 'known_uids': set(), 'fixed_leader': None, 'leader_uid': None, 'team_code': None, 'pk_code': None, 'searching': False, 'search_started_at': None, 'epoch': 0, 'consecutive_search_timeouts': 0, 'members': set(), 'confirmed_members': set(), 'last_accept': {}, 'ready_event': None, 'members_lock': asyncio.Lock(), 'lock': asyncio.Lock()}
+
+async def _trigger_squad_restart(ts: dict, reason: str='Squad restart'):
+    async with ts['lock']:
+        ts['epoch'] = int(ts.get('epoch', 0)) + 1
+        ts['searching'] = False
+        ts['search_started_at'] = None
+        ts['team_code'] = None
+        ts['pk_code'] = None
+        ts['last_accept'] = {}
+        if ts.get('fixed_leader'):
+            ts['leader_uid'] = ts['fixed_leader']
+        ev = ts.get('ready_event')
+        if ev is not None:
+            ev.set()
+    await _team_member_reset(keep_leader=False, ts=ts)
+    print_warning(f"[SQUAD] {reason} (cycle #{ts['epoch']})")
+_team_state = _new_team_state()
+_team_states: Dict[str, dict] = {'default': _team_state}
+
+def _get_team_state(group_id: Optional[str]=None) -> dict:
+    gid = str(group_id or 'default')
+    if gid not in _team_states:
+        _team_states[gid] = _new_team_state()
+    return _team_states[gid]
+
+async def _team_member_join(uid, ts=None, confirmed: bool=False):
+    ts = ts or _team_state
+    uid = str(uid)
+    async with ts['members_lock']:
+        before = len(ts['members'])
+        ts['members'].add(uid)
+        if confirmed:
+            ts.setdefault('confirmed_members', set()).add(uid)
+        after = len(ts['members'])
+    if after != before:
+        print_success(f'[TEAM]  In team ({after}/{TEAM_SIZE}) | joined: {uid}')
+        if after >= TEAM_SIZE:
+            ev = ts.get('ready_event')
+            if ev is not None:
+                ev.set()
+        try:
+            for p_uid in list(ts['peers'].keys()):
+                role = 'LEADER' if ts['leader_uid'] == p_uid else 'MEMBER'
+                joined = p_uid in ts['members']
+                tag = f'IN_TEAM ({after}/{TEAM_SIZE}) [{role}]' if joined else f'JOINING ({after}/{TEAM_SIZE}) [{role}]'
+                bot_state.update_status(p_uid, tag, await _get_match_count(p_uid))
+        except Exception:
+            pass
+    return after
+
+async def _team_member_leave(uid, ts=None):
+    ts = ts or _team_state
+    async with ts['members_lock']:
+        ts['members'].discard(str(uid))
+        ts.setdefault('confirmed_members', set()).discard(str(uid))
+
+async def _team_member_count(ts=None):
+    ts = ts or _team_state
+    async with ts['members_lock']:
+        return len(ts['members'])
+
+async def _team_member_reset(keep_leader=True, ts=None):
+    ts = ts or _team_state
+    async with ts['members_lock']:
+        ts['members'].clear()
+        ts.setdefault('confirmed_members', set()).clear()
+        if keep_leader and ts['leader_uid']:
+            ts['members'].add(ts['leader_uid'])
+            ts['confirmed_members'].add(ts['leader_uid'])
+_token_cache_memo = {}
+_token_cache_memo_time = 0.0
+_TOKEN_CACHE_MEMO_TTL = 60.0
+
+def _json_serializer(obj):
+    if isinstance(obj, (bytes, bytearray)):
+        return {'__bytes_hex__': bytes(obj).hex()}
+    raise TypeError(f'not serializable: {type(obj)}')
+
+def _json_deserializer(obj):
+    if isinstance(obj, dict):
+        if '__bytes_hex__' in obj and len(obj) == 1:
+            try:
+                return bytes.fromhex(obj['__bytes_hex__'])
+            except Exception:
+                return b''
+        return {k: _json_deserializer(v) for k, v in obj.items()}
+    if isinstance(obj, list):
+        return [_json_deserializer(x) for x in obj]
+    return obj
+
+def _load_token_cache():
+    global _token_cache_memo, _token_cache_memo_time
+    now = time.time()
+    if _token_cache_memo and now - _token_cache_memo_time < _TOKEN_CACHE_MEMO_TTL:
+        return _token_cache_memo
+    if not os.path.exists(TOKEN_CACHE_FILE):
+        return {}
+    try:
+        with open(TOKEN_CACHE_FILE, 'r', encoding='utf-8') as f:
+            content = f.read().strip()
+        if not content:
+            return {}
+        data = json.loads(content)
+        if not isinstance(data, dict):
+            raise ValueError('root must be dict')
+        parsed = _json_deserializer(data)
+        _token_cache_memo = parsed
+        _token_cache_memo_time = now
+        return parsed
+    except Exception as e:
+        print_error(f'Token cache corrupt -> delete: {e}')
+        try:
+            os.remove(TOKEN_CACHE_FILE)
+        except Exception:
+            pass
+        return {}
+
+def _save_token_cache(cache):
+    global _token_cache_memo, _token_cache_memo_time
+    try:
+        snap = dict(cache)
+        _token_cache_memo = snap
+        _token_cache_memo_time = time.time()
+        payload = json.dumps(snap, separators=(',', ':'), default=_json_serializer)
+        threading.Thread(target=_atomic_write_json_sync, args=(TOKEN_CACHE_FILE, payload), daemon=True).start()
+    except Exception as e:
+        print_error(f'Cache save: {e}')
+
+def cache_get(uid):
+    cache = _load_token_cache()
+    e = cache.get(str(uid))
+    if e:
+        ca = float(e.get('cached_at') or 0)
+        if not e.get('token') or (ca > 0 and time.time() - ca > TOKEN_CACHE_TTL):
+            cache_invalidate(uid)
+            e = None
+    if not e:
+        if os.path.exists(ACCOUNTS_FILE):
+            try:
+                with open(ACCOUNTS_FILE, 'r', encoding='utf-8') as f:
+                    accs = json.load(f)
+                    for a in accs:
+                        if str(a.get('uid')) == str(uid):
+                            jwt = a.get('jwt_token') or a.get('token')
+                            if jwt:
+                                e = {'account_id': int(a.get('account_id') or uid), 'nickname': a.get('nickname') or a.get('name') or f'JXE_{str(uid)[-4:]}', 'region': a.get('region', 'BD'), 'level': int(a.get('level', 2) or 2), 'exp': int(a.get('exp', 48) or 48), 'likes': 0, 'token': jwt, 'server_time': int(a.get('server_time') or time.time()), 'aes_ak': bytes.fromhex(a['aes_ak']) if a.get('aes_ak') and isinstance(a['aes_ak'], str) else a.get('aes_ak') or AES_KEY, 'iv_i': bytes.fromhex(a['iv_i']) if a.get('iv_i') and isinstance(a['iv_i'], str) else a.get('iv_i') or AES_IV, 'functional_addrs': a.get('functional_addrs') or '202.81.106.94:39699', 'informational_addrs': a.get('informational_addrs') or '202.81.106.13:39801', 'release_version': 'OB55', 'client_version': '1.132.21', 'server_url': a.get('server_url') or 'https://clientbp.ppmainecoonghj.com', 'login_host': a.get('server_url') or 'https://clientbp.ppmainecoonghj.com', 'login_payload_data': b'', 'auth_type': 'guest', 'auth_uid': str(uid), 'auth_password': a.get('password', ''), 'access_token': a.get('access_token', ''), 'cached_at': time.time()}
+                                cache[str(uid)] = e
+                                break
+            except Exception:
+                pass
+        if not e and os.path.exists(TEAMS_DIR):
+            try:
+                for tf in os.listdir(TEAMS_DIR):
+                    if tf.startswith('group_') and tf.endswith('.json'):
+                        try:
+                            with open(os.path.join(TEAMS_DIR, tf), 'r', encoding='utf-8') as tfp:
+                                tdata = json.load(tfp)
+                                if time.time() - float(tdata.get('created_at') or 0) > TOKEN_CACHE_TTL:
+                                    continue
+                                for a in tdata.get('accounts', []):
+                                    if str(a.get('uid')) == str(uid):
+                                        jwt = a.get('jwt_token') or a.get('token')
+                                        if jwt:
+                                            e = {'account_id': int(a.get('account_id') or uid), 'nickname': a.get('nickname') or a.get('name') or f'JXE_{str(uid)[-4:]}', 'region': tdata.get('region', 'BD'), 'level': int(a.get('level', 2) or 2), 'exp': int(a.get('exp', 48) or 48), 'likes': 0, 'token': jwt, 'server_time': int(a.get('server_time') or time.time()), 'aes_ak': bytes.fromhex(a['aes_ak']) if a.get('aes_ak') and isinstance(a['aes_ak'], str) else a.get('aes_ak') or AES_KEY, 'iv_i': bytes.fromhex(a['iv_i']) if a.get('iv_i') and isinstance(a['iv_i'], str) else a.get('iv_i') or AES_IV, 'functional_addrs': a.get('functional_addrs') or '202.81.106.94:39699', 'informational_addrs': a.get('informational_addrs') or '202.81.106.13:39801', 'release_version': 'OB55', 'client_version': '1.132.21', 'server_url': a.get('server_url') or 'https://clientbp.ppmainecoonghj.com', 'login_host': a.get('server_url') or 'https://clientbp.ppmainecoonghj.com', 'login_payload_data': b'', 'auth_type': 'guest', 'auth_uid': str(uid), 'auth_password': a.get('password', ''), 'access_token': a.get('access_token', ''), 'cached_at': time.time()}
+                                            cache[str(uid)] = e
+                                            break
+                                if e:
+                                    break
+                        except Exception:
+                            pass
+            except Exception:
+                pass
+    if not e or not e.get('token'):
+        return None
+    _reg_c = str(e.get('region') or 'BD').upper()
+    _srv_c = str(e.get('server_url') or '')
+    _faddr_c = str(e.get('functional_addrs') or '')
+    if _reg_c == 'IND' and ('client.ind.freefiremobile.com' in _srv_c or not _faddr_c or _faddr_c == '202.81.106.94:39699'):
+        cache_invalidate(uid)
+        return None
+    e['server_url'] = _normalize_server_url(e.get('server_url'), _reg_c)
+    e['login_host'] = _normalize_server_url(e.get('login_host') or e['server_url'], _reg_c)
+    if str(e.get('account_id', '')).isdigit():
+        e['account_id'] = int(e['account_id'])
+    if not isinstance(e.get('login_payload_data'), (bytes, bytearray)):
+        if isinstance(e.get('login_payload_data'), str):
+            try:
+                e['login_payload_data'] = bytes.fromhex(e['login_payload_data'])
+            except Exception:
+                e['login_payload_data'] = b''
+        else:
+            e['login_payload_data'] = b''
+    if not e.get('functional_addrs'):
+        e['functional_addrs'] = '202.81.106.94:39699'
+    if isinstance(e.get('aes_ak'), str) and e['aes_ak']:
+        try:
+            e['aes_ak'] = bytes.fromhex(e['aes_ak'])
+        except Exception:
+            e['aes_ak'] = AES_KEY
+    elif isinstance(e.get('aes_ak'), dict) and '__bytes_hex__' in e['aes_ak']:
+        try:
+            e['aes_ak'] = bytes.fromhex(e['aes_ak']['__bytes_hex__'])
+        except Exception:
+            e['aes_ak'] = AES_KEY
+    elif not isinstance(e.get('aes_ak'), (bytes, bytearray)):
+        e['aes_ak'] = AES_KEY
+    if isinstance(e.get('iv_i'), str) and e['iv_i']:
+        try:
+            e['iv_i'] = bytes.fromhex(e['iv_i'])
+        except Exception:
+            e['iv_i'] = AES_IV
+    elif isinstance(e.get('iv_i'), dict) and '__bytes_hex__' in e['iv_i']:
+        try:
+            e['iv_i'] = bytes.fromhex(e['iv_i']['__bytes_hex__'])
+        except Exception:
+            e['iv_i'] = AES_IV
+    elif not isinstance(e.get('iv_i'), (bytes, bytearray)):
+        e['iv_i'] = AES_IV
+    return e
+
+def cache_set(uid, data):
+    cache = _load_token_cache()
+    e = dict(data)
+    jitter = random.uniform(-TOKEN_CACHE_TTL * 0.2, TOKEN_CACHE_TTL * 0.2)
+    e['cached_at'] = time.time() + jitter
+    cache[str(uid)] = e
+    _save_token_cache(cache)
+    if DEBUG_TEAM_PACKETS:
+        print_success(f'[CACHE] Saved UID {uid}')
+
+def cache_invalidate(uid):
+    cache = _load_token_cache()
+    if str(uid) in cache:
+        del cache[str(uid)]
+        _save_token_cache(cache)
+
+def _update_cache_profile(data, level, exp):
+    try:
+        keys = []
+        if data.get('auth_uid'):
+            keys.append(str(data['auth_uid']))
+        if data.get('auth_token'):
+            keys.append(f"tok_{data['auth_token'][:20]}")
+        if not keys:
+            return
+        cache = _load_token_cache()
+        ch = False
+        for k in keys:
+            if k in cache and isinstance(cache[k], dict):
+                cache[k]['level'] = level
+                cache[k]['exp'] = exp
+                ch = True
+        if ch:
+            _save_token_cache(cache)
+    except Exception:
+        pass
+
+async def aes_encrypt(payload, key, iv):
+    return AES.new(key, AES.MODE_CBC, iv).encrypt(pad(payload, AES.block_size))
+
+async def get_playstore_version():
+    loop = asyncio.get_event_loop()
+    res = await loop.run_in_executor(None, lambda: play_scraper('com.dts.freefireth', lang='hi', country='id'))
+    return res.get('version')
+_VER_CACHE: Dict[str, Tuple[Tuple, float]] = {}
+_VER_CACHE_LOCK = asyncio.Lock()
+_VERCFG_SIGN_CACHE: Dict[str, str] = {}
+_APP_VER_CACHE: Dict[str, Tuple[str, float]] = {}
+DEFAULT_VERCFG_SIGN = 'c8e41b7a93f02d56e1a94c7b8203f5d1'
+
+def version_config_invalidate():
+    _VER_CACHE.clear()
+    print_warning('[VERSION] Cache invalidated')
+
+async def _get_app_version_async(reg: str) -> str:
+    now = time.time()
+    cached = _APP_VER_CACHE.get(reg)
+    if cached and now - cached[1] < 21600.0:
+        return cached[0]
+    prof = _get_region_profile(reg)
+    try:
+        ver = await asyncio.wait_for(asyncio.to_thread(get_app_version, reg), timeout=2.5)
+        ver = ver or prof['default_client_version']
+    except Exception:
+        ver = prof['default_client_version']
+    _APP_VER_CACHE[reg] = (ver, now)
+    return ver
+
+async def version_config(region='ID'):
+    reg = str(region or 'BD').upper()
+    now = time.time()
+    if reg in _VER_CACHE and now - _VER_CACHE[reg][1] < 7200.0:
+        return _VER_CACHE[reg][0]
+    async with _VER_CACHE_LOCK:
+        if reg in _VER_CACHE and time.time() - _VER_CACHE[reg][1] < 7200.0:
+            return _VER_CACHE[reg][0]
+        app_version = await _get_app_version_async(reg)
+        lang = REGION_LANG.get(reg, 'en')
+        url = f'https://version.ggwhitehawk.com/live/ver.php?version={app_version}&lang={lang}&device=android&channel=android&appstore=googleplay&region={reg}&whitelist_version=1.3.0&whitelist_sp_version=1.0.0'
+        try:
+            r = await client.get(url)
+            r.raise_for_status()
+            d = r.json()
+            su = d.get('server_url')
+            rv = d.get('remote_version')
+            lr = d.get('latest_release_version')
+            gops = [u.strip() for u in d.get('gop_url', '').split(';') if u.strip()]
+            gop_1 = gops[0] if gops else 'https://ffmconnect.ppmainecoonghj.com'
+            if d.get('vercfg_sign'):
+                _VERCFG_SIGN_CACHE[reg] = str(d['vercfg_sign'])
+            if su:
+                res = (lr or 'OB55', rv or '1.132.21', su, gop_1, app_version)
+                _VER_CACHE[reg] = (res, time.time())
+                return res
+        except Exception as e:
+            print_error(f'[VERCONFIG] {e}')
+        fallback = ('OB55', '1.132.21', 'https://loginbp.ppmainecoonghj.com/', 'https://ffmconnect.ppmainecoonghj.com', app_version or '1.132.21')
+        _VER_CACHE[reg] = (fallback, time.time())
+        return fallback
+
+async def get_access_token(uid, password):
+    url = 'https://100067.connect.garena.com/oauth/guest/token/grant'
+    hdrs = {'Host': '100067.connect.garena.com', 'User-Agent': 'Dalvik/2.1.0 (Linux; U; Android 12; SM-G998B Build/SP1A.210812.016)', 'Content-Type': 'application/x-www-form-urlencoded', 'Accept-Encoding': 'gzip, deflate, br', 'Connection': 'close'}
+    data = {'uid': str(uid), 'password': password, 'response_type': 'token', 'client_type': '2', 'client_secret': HEX_KEY, 'client_id': '100067'}
+    _BAN_CODES = {1013, 1014, 1015, 10013, 10014, 10015, 4026531857}
+    _BAN_WORDS = ('ban', 'suspend', 'frozen', 'freeze', 'terminated', 'blocked', 'disabled', 'restricted')
+    for attempt in range(5):
+        try:
+            r = await client.post(url, headers=hdrs, data=data)
+            if r.status_code == 403:
+                print_error(f'[BANNED] Account {uid} HTTP 403')
+                return 'BANNED'
+            if r.status_code == 200:
+                j = r.json()
+                oid = j.get('open_id')
+                at = j.get('access_token')
+                pf = j.get('platform', 4)
+                if oid and at:
+                    return (oid, at, pf)
+                ec = j.get('error_code') or j.get('code') or j.get('errno')
+                em = str(j.get('error_message') or j.get('msg') or '').lower()
+                if ec in _BAN_CODES or any((w in em for w in _BAN_WORDS)):
+                    print_error(f'[BANNED] Account {uid} banned/suspended (code={ec})')
+                    return 'BANNED'
+            if r.status_code == 429:
+                await asyncio.sleep(2.0 * (attempt + 1) + random.uniform(0.5, 1.5))
+                continue
+        except Exception:
+            pass
+        await asyncio.sleep(random.uniform(0.3, 0.8))
+    return None
+
+async def parse_results(parsed):
+    out = {}
+    for r in parsed:
+        fd = {'wire_type': r.wire_type}
+        if r.wire_type in ('varint', 'string', 'bytes'):
+            fd['data'] = r.data
+        elif r.wire_type == 'length_delimited':
+            fd['data'] = await parse_results(r.data.results)
+        out[r.field] = fd
+    return out
+
+async def decode_protobuf(data):
+    parsed = Parser().parse(data)
+    return json.dumps(await parse_results(parsed))
+
+def _manual_dict_to_pb(d):
+    if not isinstance(d, dict):
+        return d
+    out = {}
+    for k, v in d.items():
+        if isinstance(v, dict):
+            out[str(k)] = {'wire_type': 'length_delimited', 'data': _manual_dict_to_pb(v)}
+        elif isinstance(v, int):
+            out[str(k)] = {'wire_type': 'varint', 'data': v}
+        else:
+            out[str(k)] = {'wire_type': 'string', 'data': v}
+    return out
+
+def decode_protobuf_dict_safe(data):
+    try:
+        if isinstance(data, (bytes, bytearray, memoryview)):
+            raw = bytes(data)
+            hex_s = raw.hex()
+        else:
+            hex_s = str(data)
+            raw = bytes.fromhex(hex_s)
+        man = _decode_proto_manual(raw)
+        if man:
+            return _manual_dict_to_pb(man)
+        parsed = Parser().parse(hex_s)
+        return _recursive_dict(parsed)
+    except Exception:
+        try:
+            hex_s = data.hex() if isinstance(data, (bytes, bytearray, memoryview)) else str(data)
+            parsed = Parser().parse(hex_s)
+            return _recursive_dict(parsed)
+        except Exception:
+            return {}
+
+def _recursive_dict(results):
+    out = {}
+    for r in results:
+        fd = {'wire_type': r.wire_type}
+        if r.wire_type in ('varint', 'string', 'bytes'):
+            fd['data'] = r.data
+        elif r.wire_type == 'length_delimited':
+            if hasattr(r.data, 'results'):
+                fd['data'] = _recursive_dict(r.data.results)
+            elif isinstance(r.data, list):
+                fd['data'] = _recursive_dict(r.data)
+            else:
+                fd['data'] = str(r.data)
+        out[str(r.field)] = fd
+    return out
+
+def _decode_proto_manual(data):
+    result = {}
+    offset = 0
+    data_len = len(data)
+    while offset < data_len:
+        header = 0
+        shift = 0
+        while offset < data_len:
+            b = data[offset]
+            offset += 1
+            header |= (b & 127) << shift
+            if not b & 128:
+                break
+            shift += 7
+            if shift > 28:
+                break
+        if header == 0:
+            break
+        fn = header >> 3
+        wt = header & 7
+        if fn == 0:
+            break
+        if wt == 0:
+            v = 0
+            shift = 0
+            while offset < data_len:
+                b = data[offset]
+                offset += 1
+                v |= (b & 127) << shift
+                if not b & 128:
+                    break
+                shift += 7
+                if shift > 63:
+                    break
+            result[fn] = v
+        elif wt == 2:
+            length = 0
+            shift = 0
+            while offset < data_len:
+                b = data[offset]
+                offset += 1
+                length |= (b & 127) << shift
+                if not b & 128:
+                    break
+                shift += 7
+                if shift > 28:
+                    break
+            if length > data_len - offset:
+                break
+            value = data[offset:offset + length]
+            offset += length
+            try:
+                s = value.decode('utf-8')
+                if s and all((31 < ord(c) < 127 or ord(c) in (9, 10, 13) for c in s)):
+                    result[fn] = s
+                else:
+                    nested = _decode_proto_manual(value)
+                    result[fn] = nested if nested else value.hex()
+            except UnicodeDecodeError:
+                nested = _decode_proto_manual(value)
+                result[fn] = nested if nested else value.hex()
+        elif wt == 5:
+            offset += 4
+        elif wt == 1:
+            offset += 8
+        else:
+            break
+    return result
+
+def encode_varint(n):
+    if n < 0:
+        return b''
+    out = bytearray()
+    while True:
+        b = n & 127
+        n >>= 7
+        if n:
+            b |= 128
+        out.append(b)
+        if not n:
+            break
+    return bytes(out)
+
+def build_proto(fields):
+    parts = []
+    for k, v in fields.items():
+        if isinstance(v, dict):
+            nested = build_proto(v)
+            parts.append(encode_varint(k << 3 | 2) + encode_varint(len(nested)) + nested)
+        elif isinstance(v, int):
+            parts.append(encode_varint(k << 3 | 0) + encode_varint(v))
+        elif isinstance(v, (str, bytes)):
+            ev = v.encode() if isinstance(v, str) else v
+            parts.append(encode_varint(k << 3 | 2) + encode_varint(len(ev)) + ev)
+    return b''.join(parts)
+
+def encrypt_api(plain_hex):
+    return AES.new(AES_KEY, AES.MODE_CBC, AES_IV).encrypt(pad(bytes.fromhex(plain_hex), AES.block_size)).hex()
+
+def encrypt_api_bytes(plain_bytes):
+    return AES.new(AES_KEY, AES.MODE_CBC, AES_IV).encrypt(pad(plain_bytes, AES.block_size))
+encrypt_aes = encrypt_api
+
+def _pb_varint(fn, val):
+    return encode_varint(fn << 3 | 0) + encode_varint(val)
+
+def _pb_length(fn, val):
+    enc = val.encode('utf-8') if isinstance(val, str) else val
+    return encode_varint(fn << 3 | 2) + encode_varint(len(enc)) + enc
+
+def create_proto(fields):
+    packet = bytearray()
+    for field, value in fields.items():
+        if isinstance(field, str):
+            field = int(field)
+        if isinstance(value, dict):
+            packet.extend(_pb_length(field, bytes(create_proto(value))))
+        elif isinstance(value, list):
+            for item in value:
+                if isinstance(item, dict):
+                    packet.extend(_pb_length(field, bytes(create_proto(item))))
+                elif isinstance(item, str):
+                    packet.extend(_pb_length(field, item))
+                elif isinstance(item, (bytes, bytearray)):
+                    packet.extend(_pb_length(field, bytes(item)))
+                elif isinstance(item, bool):
+                    packet.extend(_pb_varint(field, 1 if item else 0))
+                elif isinstance(item, int):
+                    packet.extend(_pb_varint(field, item))
+        elif isinstance(value, bool):
+            packet.extend(_pb_varint(field, 1 if value else 0))
+        elif isinstance(value, int):
+            packet.extend(_pb_varint(field, value))
+        elif isinstance(value, str):
+            packet.extend(_pb_length(field, value))
+        elif isinstance(value, (bytes, bytearray)):
+            packet.extend(_pb_length(field, bytes(value)))
+    return bytes(packet)
+
+def create_packet(Pk, N, K, V):
+    if isinstance(K, str):
+        K = bytes.fromhex(K) if len(K) == 32 else K.encode()
+    if isinstance(V, str):
+        V = bytes.fromhex(V) if len(V) == 32 else V.encode()
+    PkEnc = AES.new(K, AES.MODE_CBC, V).encrypt(pad(bytes.fromhex(Pk), 16)).hex()
+    L = len(PkEnc) // 2
+    hexlen = hex(L)[2:]
+    if len(hexlen) % 2 != 0:
+        hexlen = '0' + hexlen
+    pad_len = 12 - len(N) - len(hexlen)
+    if pad_len < 0:
+        pad_len = 0
+    return bytes.fromhex(N + '0' * pad_len + hexlen + PkEnc)
+
+def _sq_prefix(base, region='BD'):
+    reg = str(region).upper() if region else 'BD'
+    if reg in ('ID', 'BD'):
+        return base + '19'
+    if reg == 'IND':
+        return base + '14'
+    return base + '15'
+OB55_MAP_RESOURCES = [{1: 3, 2: 394}, {1: 4, 2: 391}, {1: 5, 2: 192}, {1: 29, 2: 204}, {1: 22, 2: 120}, {1: 14, 2: 175}, {1: 21}]
+
+def create_team(key, iv, region='BD', game_version='1.132.21', mode=1, match_mode=1):
+    region = str(region).upper() if region else 'BD'
+    cmd = _sq_prefix('05', region)
+    fields = {1: 1, 2: {2: bytes.fromhex('01'), 3: int(mode), 4: 3, 5: 'en', 8: {1: 'IDC3', 2: 123, 3: region}, 9: 2, 10: bytes.fromhex('01090a0b1219202729'), 11: 1, 13: int(match_mode), 14: {1: '08FBA33B4BABE2790205390333330000009700050092005F72697EB2134DCBB2467625142201040e38e848dc0e748c3f6aa04d81000000ff1113090dcacfa16d', 2: 478, 3: '7e585d55', 4: 'y[Z]', 6: 12, 7: '15686677735a7506101c', 8: str(game_version), 9: 3, 10: 1, 11: '03626253513637754174'}, 19: 329, 21: bytes.fromhex('374f521955'), 24: OB55_MAP_RESOURCES, 27: 'a_6534489873065906362'}}
+    return create_packet(create_proto(fields).hex(), cmd, key, iv)
+
+def team_fresh(account_id, key, iv, region='BD'):
+    cmd = _sq_prefix('05', region)
+    return create_packet(create_proto({1: 72, 2: {1: int(account_id)}}).hex(), cmd, key, iv)
+
+def invite_player_in_team(target_uid, key, iv, region='BD'):
+    reg = str(region).upper() if region else 'BD'
+    return create_packet(create_proto({1: 2, 2: {1: int(target_uid), 2: reg, 4: 1}}).hex(), _sq_prefix('05', region), key, iv)
+
+def accept_team_invite(target_uid, group_id, key, iv, region='BD', game_version='1.132.21'):
+    reg = str(region).upper() if region else 'BD'
+    fields = {1: 4, 2: {1: int(target_uid), 3: int(target_uid), 4: bytes.fromhex('0107090a0b120f19202729'), 8: 1, 9: {1: '08FBA33B0522052002041B0222220007000C00010004000547E265AE1080779546762514110104076fa2e8770e748c3f6a68ed75000000ff08080500cacfa16d', 2: 235, 3: {14: 80, 11: 86}, 4: '{Y\\R', 6: 13, 7: {2: 4}, 8: str(game_version or '1.132.21'), 9: 2, 10: 1, 11: '0362625351'}, 10: str(group_id), 11: {'1': 'IDC3', '2': 107, '3': reg}, 13: 'en', 16: '374f5219', 20: {1: 21}, 23: 'a_6534489873065906362', 24: 'https://dl-sg-production.freefiremobile.com/', 27: {1: 2, 2: 4}}}
+    return create_packet(create_proto(fields).hex(), _sq_prefix('05', region), key, iv)
+
+def start_match_team(account_id, key, iv, region='BD', mode=1, match_mode=1):
+    cmd = _sq_prefix('05', region)
+    reg = str(region).upper() if region else 'BD'
+    fields = {1: 9, 2: {1: int(account_id), 3: int(mode), 4: 3, 7: {1: 'IDC3', 2: 410, 3: reg}, 8: int(match_mode), 13: int(match_mode), 14: int(match_mode)}}
+    return create_packet(create_proto(fields).hex(), cmd, key, iv)
+
+def ready_for_game(uid, key, iv, region='BD'):
+    cmd = _sq_prefix('05', region)
+    return create_packet(create_proto({1: 15, 2: {1: int(uid), 2: 1}}).hex(), cmd, key, iv)
+REGION_PROFILES: Dict[str, Dict[str, Any]] = {'IND': {'pkg_name': 'com.garena.game.ffi', 'apk_hash': 'dd9d4c174e0472d34b7fd34bd5924bc9', 'app_dir': '/data/app/~~OlJmIW-Yzl-44x2WnJP4Nw==/com.garena.game.ffi-_eDk_pQQMiFk1YUeqwJBvQ==', 'lib_arch': 'arm64', 'lib_field_73': 3, 'lib_field_76': 3, 'cpu_arch_field_81': '64', 'cpu_details': 'ARM64 FP ASIMD AES | 2200 | 8', 'screen_w': 2340, 'screen_h': 1080, 'dpi': '295', 'mem_field_16': 5586, 'gpu_renderer': 'Mali-G57 MC2', 'gpu_version': 'OpenGL ES 3.2 v1.r38p1', 'model': 'samsung SM-A155F', 'os_version': 'Android OS 14 / API-34 (UP1A.231005.007/E156BXXS6AYD4)', 'carrier': 'airtel', 'net_type': 'CarrierDataNetwork', 'net_apn': 'airtel', 'net_gen': '4G', 'city': 'Coimbatore', 'state': 'TN', 'client_version_code': '2019121269', 'memory_sig_94': 'KqsHT54jON6bxITmlrRyOrXWBqKqZ4BoqPzT/mhtriAfRt2dt7gC8pnAJfj11alcEUA5sD8BshSYQhxXT9RFmU6YzcI1FKK4MwxJcF4+kvelPD1H', 'storage_95': 111207, 'hotfix_106': 'https://dl-tata.freefireind.in/live/ABHotUpdates/|https://core-tata.freefireind.in/live/ABHotUpdates/|dff941d41e6e3a9e76f05ed71fdc8d87', 'hotfix_hash_107': '1.6168622e0868ddbd', 'mem_60': 108009, 'mem_61': 3859, 'mem_62': 5023, 'mem_64': 3987, 'mem_65': 108009, 'mem_66': 3987, 'mem_67': 108009, 'field_70': 4, 'region_code_26': 'IND', 'field_104': 11921, 'default_client_version': '1.134.14', 'play_pkg': 'com.garena.game.ffi'}, 'DEFAULT': {'pkg_name': 'com.dts.freefireth', 'apk_hash': 'b8e0cd5e295eee42f5860d3c86e483dd', 'app_dir': '/data/app/~~yACsV8QOk9OexgajWQP30A==/com.dts.freefireth-Bi_wPVrrhYM2nYncc29q7Q==', 'lib_arch': 'arm', 'lib_field_73': 2, 'lib_field_76': 1, 'cpu_arch_field_81': '32', 'cpu_details': 'ARMv7 VFPv3 NEON | 2002 | 8', 'screen_w': 1672, 'screen_h': 750, 'dpi': '338', 'mem_field_16': 3702, 'gpu_renderer': 'Mali-G52', 'gpu_version': 'OpenGL ES 3.2 v1.r38p1-01bet0-mbs2v41_0.6d20ec041e51b2f2d25dfc265586ebe8', 'model': 'samsung SM-E135F', 'os_version': 'Android OS 14 / API-34 (UP1A.231005.007/E135FXXSEEZE2)', 'carrier': 'airtel', 'net_type': 'CarrierDataNetwork', 'net_apn': 'airtel', 'net_gen': 'Cellular', 'city': 'Khulna', 'state': 'D', 'client_version_code': '2019121229', 'memory_sig_94': 'KqsHT3Yeqo3RLRl8efNiL3aL/1SHwlSrtK0DwNAqdkNBQz70TeVy+icaIwuR3UK4b65Uf3IG5xBFEv0uu+jQZI+rOYCmNCsXjJT4QcZaYgoaaUGG', 'storage_95': 111107, 'hotfix_106': 'https://dl-bs.ggpolarbear.com/live/ABHotUpdates/|https://core-bs.ggpolarbear.com/live/ABHotUpdates/|6b2078db9d22dd98f8e9386a39af8462', 'hotfix_hash_107': 'c8e41b7a93f02d56e1a94c7b8203f5d1', 'mem_60': 52037, 'mem_61': 5355, 'mem_62': 3723, 'mem_64': 5483, 'mem_65': 52037, 'mem_66': 5483, 'mem_67': 52037, 'field_70': 2, 'region_code_26': 'ID', 'field_104': 53792, 'default_client_version': '1.132.21', 'play_pkg': 'com.dts.freefireth'}}
+
+def _get_region_profile(region: str) -> Dict[str, Any]:
+    return REGION_PROFILES.get((region or 'ID').upper(), REGION_PROFILES['DEFAULT'])
+
+def get_app_version(region: str='ID') -> str:
+    prof = _get_region_profile(region)
+    try:
+        return play_scraper(prof['play_pkg']).get('version') or prof['default_client_version']
+    except Exception:
+        return prof['default_client_version']
+_BRR_14_1 = '088B823F5EADA61E020101000000000000130002001100014F7328B60F0000004676251400000000000000000000000000000000000000ff00000000cacfa16d'
+_BRR_14_3 = '7e585b531407064e5c060f5c545605510454060e0f565a0855000f5700035a530501545107070f061109074b7d5c47424e1e061e091f1409034b0651787401576e46627e7d644e407464567f730e770f637c047f7f051506447b5a645670557f4279637f76515773704f597657585a5b565764410b115e59594c1e647e1a714642094a606a66470644425348544360134b7f4e400f6f7d705d426a1e410e0a150701447c7d404954417d7c43047e42537d64797c07467f780c5c6e0e797e0b140e4a460f6618536265196d0f7241625c4453437e5d4e1d7819574e44790c14044b1d704a5c70461740565e78586c404f455a5a03070f634e0640517f0a1b084b734f02707b5b4f79080300447a664575624c725b7d5552565b5c02051506004d060f475f4e737f7d5f0c677342414c7066536701705f70615d4c510f1b054b701a0652646507764e1d055e055f600257431957057013771c61070b150644504e7f50407c6e770763610345696871036442551d4b4c007f74720b1404064e49710113505e4479517a405363634a434207004e78014d5f784f700a15024a59444b5f7f5e5f5c774554435f1362705041547c6641190b6c6c4005'
+_BRR_14_7 = '1c07444b420505050507161c627f716373697b5f547150535453'
+_BRR_14_11 = 'bbSQ68RnTqvPAtV2KyoVlUpGpMXJXdsTiFVIfJ+7BSOgmZQUjUvIfl0abSNF8A1HaobXTtLCKIlke271rUesYIqWs6tBxcqptWSENyp+OpIiHEebgPPkp8mJfTKx7/xyTOd5+r5nUtDiWOsvk4x70kFRzYYsXslFyxgcs7i+Gd8pistEh4oIKBhK/pqObAPonP2MRfykXVlwr2aqYNWaiKvwg160yg5QMrxBhKPEktDUEREOLOOqTn7BgyPCchOSmO3O8665pTjHzZx4wKV+Hz7KcuPNqZMWBrsFwcw8/eACZfvSWDZKhXivvchspGQatFjdQV83z+czsP+ALOPx2Rvf1Yw1LAp5PgOw2clCOQ9hOxyyv8mq4RDK1cJDGOT/L8xrv08eZpExjA7g5P6uf0B8To3U8sKTKHevbdoRAC/lUfWL9PaS6jLp9cN9VLgpe1/xpLkc8dw9X4PpGswKOeeuR2Vm8oX15lhOWj3oLMfzgXssimHxrAQrRG/nHre5Nn4cXhnA/MAG3SrDErspw+lquHeq4ZGjUpxo+fjKk2SymcYgAO2RW0IsyV9b9vJ5j771OZd2PJs05ThGtVgFA/hWg/tAmYv5S0y4y52b1AOiaqtkmp6HNjguqYIaE90v5uOmlBOBeMwMD/Lb3mRs9vQRTZNxN3nsQ/2FZwMbt52n3pUNmSvfLyacmJ1nZy2LDTIXAbRXgk561x4='
+
+def jxe_br_create_team(key, iv, game_version='1.132.21', region='BD'):
+    reg = str(region or 'BD').upper()
+    fields = {1: 1, 2: {2: bytes.fromhex('01'), 3: 1, 4: 3, 5: 'en', 8: [{1: 'IDC2', 3: reg}, {1: 'IDC3', 3: reg}, {1: 'IDC1', 3: reg}], 9: 2, 10: bytes.fromhex('01090a0b1219202729'), 11: 1, 13: 1, 14: {1: _BRR_14_1, 2: 181, 3: bytes.fromhex(_BRR_14_3), 4: 'vYY]', 6: 12, 7: bytes.fromhex(_BRR_14_7), 8: str(game_version or '1.132.21'), 9: 6, 10: 1, 11: b'\x03' + _BRR_14_11.encode()}, 19: 329, 21: bytes.fromhex('374f521955'), 24: OB55_MAP_RESOURCES}}
+    return jxe_br_create_packet(jxe_br_create_proto(fields).hex(), _jxe_br_prefix(reg), key, iv)
+
+def jxe_br_create_proto(fields):
+    return create_proto(fields)
+
+def jxe_br_create_packet(hex_data, prefix, key, iv):
+    return create_packet(hex_data, prefix, key, iv)
+
+def _jxe_br_prefix(region='BD'):
+    reg = str(region).upper() if region else 'BD'
+    if reg == 'IND':
+        return '0514'
+    if reg == 'BD':
+        return '0519'
+    return '0515'
+
+def jxe_br_join_match(account_id, group_id, key, iv, region='BD', game_version='1.132.21'):
+    reg = str(region or 'BD').upper()
+    fields = {1: 4, 2: {1: int(account_id), 3: int(account_id), 4: bytes.fromhex('0107090a0b120f19202729'), 8: 1, 9: {1: '08FBA33B0522052002041B0222220007000C00010004000547E265AE1080779546762514110104076fa2e8770e748c3f6a68ed75000000ff08080500cacfa16d', 2: 235, 3: {14: 80, 11: 86}, 4: '{Y\\R', 6: 13, 7: {2: 4}, 8: str(game_version), 9: 2, 10: 1, 11: '0362625351'}, 10: str(group_id), 11: {1: 'IDC3', 2: 107, 3: reg}, 13: 'en', 16: '374f5219', 20: {1: 21}, 23: 'a_6534489873065906362', 24: 'https://dl-sg-production.freefiremobile.com/', 27: {1: 2, 2: 4}}}
+    return jxe_br_create_packet(jxe_br_create_proto(fields).hex(), _jxe_br_prefix(reg), key, iv)
+
+def jxe_br_start_match(account_id, key, iv, region='BD'):
+    reg = str(region or 'BD').upper()
+    fields = {1: 9, 2: {1: int(account_id), 7: {1: 'IDC3', 2: 410, 3: reg}}}
+    return jxe_br_create_packet(jxe_br_create_proto(fields).hex(), _jxe_br_prefix(reg), key, iv)
+
+def jxe_br_get_team(account_id, key, iv):
+    return jxe_br_create_packet(jxe_br_create_proto({1: 72, 2: {1: int(account_id)}}).hex(), '0515', key, iv)
+KaWsAr_create_team = jxe_br_create_team
+KaWsAr_create_proto = jxe_br_create_proto
+KaWsAr_create_packet = jxe_br_create_packet
+_KaWsAr_br_prefix = _jxe_br_prefix
+KaWsAr_join_match = jxe_br_join_match
+KaWsAr_start_match = jxe_br_start_match
+KaWsAr_get_team = jxe_br_get_team
+_REAL_CLIENT_PROFILE = {8: 'Android OS 14 / API-34 (UP1A.231005.007/E135FXXSEEZE2)', 9: 'Handheld', 12: 1672, 13: 750, 14: '338', 15: 'ARMv7 VFPv3 NEON | 2002 | 8', 16: 3702, 17: 'Mali-G52', 18: 'OpenGL ES 3.2 v1.r38p1-01bet0-mbs2v41_0.6d20ec041e51b2f2d25dfc265586ebe8', 24: 'Handheld', 25: 'samsung SM-E135F', 57: '7428b253defc164018c604a1ebbfebdf', 60: 52037, 61: 5355, 62: 3723, 63: 3, 64: 5483, 65: 52037, 66: 5483, 67: 52037, 74: '/data/app/~~yACsV8QOk9OexgajWQP30A==/com.dts.freefireth-Bi_wPVrrhYM2nYncc29q7Q==/lib/arm', 77: '7428b253defc164018c604a1ebbfebdf|/data/app/~~yACsV8QOk9OexgajWQP30A==/com.dts.freefireth-Bi_wPVrrhYM2nYncc29q7Q==/base.apk', 90: 'Khulna', 91: 'D', 94: 'KqsHT3Yeqo3RLRl8efNiL3aL/1SHwlSrtK0DwNAqdkNBQz70TeVy+icaIwuR3UK4b65Uf3IG5xBFEv0uu+jQZI+rOYCmNCsXjJT4QcZaYgoaaUGG', 96: '{"cur_rate":null,"support_etc2":false}', 104: 53792, 105: 1, 106: 'https://dl-bs.ggpolarbear.com/live/ABHotUpdates/|https://core-bs.ggpolarbear.com/live/ABHotUpdates/|6b2078db9d22dd98f8e9386a39af8462', 107: DEFAULT_VERCFG_SIGN}
+
+def _pb_encode_ordered(fields: Dict[int, Any]) -> bytes:
+    buf = bytearray()
+    for num in sorted((int(k) for k in fields.keys())):
+        val = fields[num] if num in fields else fields.get(str(num))
+        if val is None:
+            continue
+        if isinstance(val, bool):
+            val = int(val)
+        if isinstance(val, int):
+            buf.extend(_pb_varint(num, val))
+        elif isinstance(val, (bytes, bytearray)):
+            buf.extend(_pb_length(num, bytes(val)))
+        else:
+            buf.extend(_pb_length(num, str(val)))
+    return bytes(buf)
+_FIELD_102_BYTES = bytes.fromhex('4503454457550c0766')
+
+def _build_real_login_fields(access_token, open_id, platform, client_version, dev=None, lang_code='en', region='BD') -> Dict[int, Any]:
+    plat_str = str(platform)
+    plat_int = int(platform) if str(platform).isdigit() else 4
+    reg = str(region or 'BD').upper()
+    f = dict(_REAL_CLIENT_PROFILE)
+    f[107] = _VERCFG_SIGN_CACHE.get(reg, DEFAULT_VERCFG_SIGN)
+    if isinstance(dev, dict):
+        if dev.get('system_software'):
+            f[8] = str(dev['system_software'])
+        if dev.get('screen_width'):
+            try:
+                f[12] = int(dev['screen_width'])
+            except Exception:
+                pass
+        if dev.get('screen_height'):
+            try:
+                f[13] = int(dev['screen_height'])
+            except Exception:
+                pass
+        if f.get(12, 0) < f.get(13, 0):
+            f[12], f[13] = (f[13], f[12])
+        if dev.get('screen_dpi'):
+            f[14] = str(dev['screen_dpi'])
+        if dev.get('processor_details'):
+            f[15] = str(dev['processor_details'])
+        if dev.get('memory'):
+            try:
+                f[16] = int(dev['memory'])
+            except Exception:
+                pass
+        if dev.get('gpu_renderer'):
+            f[17] = str(dev['gpu_renderer'])
+        if dev.get('gpu_version'):
+            f[18] = str(dev['gpu_version'])
+        if dev.get('model'):
+            br = str(dev.get('brand') or '').strip()
+            md = str(dev['model']).strip()
+            f[25] = md if not br or md.lower().startswith(br.lower()) else f'{br} {md}'
+    is_arm64 = 'ARM64' in str(f.get(15, '')).upper()
+    f.update({3: str(datetime.now())[:-7], 4: 'free fire', 5: 1 if plat_str in ('1', '4') else plat_int, 7: str(client_version or '1.132.21'), 11: 'CarrierDataNetwork', 19: (dev or {}).get('unique_device_id') or f'Google|{uuid.uuid4()}', 20: (dev or {}).get('client_ip') or '103.145.112.210', 21: lang_code, 22: str(open_id), 23: plat_str, 26: reg, 29: str(access_token), 30: 1, 42: 'Cellular', 73: 3 if is_arm64 else 2, 74: '/data/app/~~yACsV8QOk9OexgajWQP30A==/com.dts.freefireth-Bi_wPVrrhYM2nYncc29q7Q==/lib/' + ('arm64' if is_arm64 else 'arm'), 76: 1, 78: 3, 79: 2 if is_arm64 else 1, 81: '64' if is_arm64 else '32', 83: '2019121229', 86: 'OpenGLES2', 87: 8191, 88: plat_int, 92: random.randint(8000, 18000), 93: 'android', 95: 111107, 97: 1, 98: 1, 99: plat_str, 100: plat_str, 102: _FIELD_102_BYTES, 103: 1})
+    return f
+
+async def get_payload(access_token, open_id, platform, version, lang_code='en', region='ID', uid_hint=None):
+    dev = get_device_for_account(str(uid_hint or open_id))
+    major_login = _build_real_login_fields(access_token, open_id, platform, version, dev=dev, lang_code=lang_code, region=region)
+    get_login_data = dict(major_login)
+    get_login_data[99] = '0'
+    get_login_data[103] = 1
+    proto1 = _pb_encode_ordered(major_login).hex()
+    proto2 = _pb_encode_ordered(get_login_data).hex()
+    return (bytes.fromhex(encrypt_aes(proto1)), bytes.fromhex(encrypt_aes(proto2)))
+
+async def build_majorlogin_payload(open_id, access_token, platform, client_version, dev, region='BD'):
+    try:
+        f = _build_real_login_fields(access_token, open_id, platform, client_version, dev=dev, region=region)
+        return encrypt_api_bytes(_pb_encode_ordered(f))
+    except Exception as e:
+        print_error(f'build_majorlogin_payload: {e}')
+        return None
+
+async def gl_major_login(payload, login_url, release_version):
+    url = f"{login_url.rstrip('/')}/MajorLogin"
+    req_headers = {'Host': 'loginbp.ppmainecoonghj.com', 'Accept': '*/*', 'Accept-Encoding': 'deflate, gzip', 'Authorization': 'Bearer ', 'Content-Type': 'application/x-www-form-urlencoded', 'ReleaseVersion': f'{release_version}', 'User-Agent': 'UnityPlayer/2018.4.12f1 (UnityWebRequest/1.0, libcurl/8.5.0-DEV)', 'X-GA': 'v1 1', 'X-GA-SV': str(int(time.time())), 'X-Unity-Version': '2018.4.12f1'}
+    try:
+        import aiohttp, ssl
+        ssl_context = ssl.create_default_context()
+        ssl_context.check_hostname = False
+        ssl_context.verify_mode = ssl.CERT_NONE
+        conn = aiohttp.TCPConnector(family=socket.AF_INET, ssl=ssl_context)
+        async with aiohttp.ClientSession(connector=conn, timeout=aiohttp.ClientTimeout(total=15)) as session:
+            async with session.post(url, headers=req_headers, data=payload) as response:
+                response_content = await response.read()
+                print_info(f'MAJOR-LOGIN status={response.status} len={len(response_content)}')
+                if _check_majorlogin_ban(None, response_content):
+                    return 'BANNED'
+                if response.status != 200 or len(response_content) < 40:
+                    return None
+                best = None
+                best_score = -1
+                best_off = 0
+                for offset in [0, 64, 48, 32, 80, 16, 128, 8, 96, 60, 56, 40, 24, 20, 12, 4]:
+                    if offset >= len(response_content):
+                        continue
+                    cb = response_content[offset:]
+                    cand = None
+                    try:
+                        cand = decode_protobuf_dict(cb)
+                    except Exception:
+                        cand = None
+                    if not cand:
+                        try:
+                            c2 = decode_protobuf_2(cb)
+                            if c2:
+                                cand = {str(k): {'data': v} for k, v in c2.items()}
+                        except Exception:
+                            cand = None
+                    if not cand:
+                        continue
+                    keys = set(cand.keys())
+                    has_jwt = '8' in keys or 8 in keys
+                    has_url = '10' in keys or 10 in keys
+                    score = len(cand) + (100 if has_jwt else 0) + (50 if has_url else 0)
+                    if score > best_score:
+                        best = cand
+                        best_score = score
+                        best_off = offset
+                    if has_jwt and has_url:
+                        break
+                if not best or ('8' not in best and 8 not in best):
+                    version_config_invalidate()
+                    return None
+                best['__RAW_HEX__'] = response_content.hex()
+                best['__OFFSET__'] = best_off
+                return best
+    except Exception as e:
+        print_error(f'MAJOR-LOGIN {e}')
+        return None
+
+async def gl_get_login_data(payload, jwt_token, server_url, release_version):
+    url = f"{server_url.rstrip('/')}/GetLoginData"
+    _host = server_url.replace('https://', '').replace('http://', '').split('/')[0] or 'clientbp.ppmainecoonghj.com'
+    hdrs = {'Host': _host, 'Accept': '*/*', 'Accept-Encoding': 'deflate, gzip', 'Authorization': f'Bearer {jwt_token}', 'Content-Type': 'application/x-www-form-urlencoded', 'ReleaseVersion': f'{release_version}', 'User-Agent': 'UnityPlayer/2018.4.12f1 (UnityWebRequest/1.0, libcurl/8.5.0-DEV)', 'X-GA': 'v1 1', 'X-GA-SV': str(int(time.time())), 'X-Unity-Version': '2018.4.12f1'}
+    try:
+        import aiohttp, ssl
+        ssl_ctx = ssl.create_default_context()
+        ssl_ctx.check_hostname = False
+        ssl_ctx.verify_mode = ssl.CERT_NONE
+        conn = aiohttp.TCPConnector(family=socket.AF_INET, ssl=ssl_ctx)
+        async with aiohttp.ClientSession(connector=conn, timeout=aiohttp.ClientTimeout(total=10)) as s:
+            async with s.post(url, headers=hdrs, data=payload) as r:
+                if r.status != 200:
+                    return None
+                content = await r.read()
+                for off in [0, 64, 48, 32, 80, 16, 128, 8, 96]:
+                    if off >= len(content):
+                        continue
+                    try:
+                        from protobuf_decoder.protobuf_decoder import Parser
+                        c = {str(f.id): f for f in Parser().parse(content[off:])}
+                        if c and len(c) >= 3:
+                            return c
+                    except Exception:
+                        pass
+        return None
+    except Exception:
+        return None
+
+def _check_majorlogin_ban(proto, raw_bytes: bytes=b'') -> bool:
+    _BAN_STATUS = {2, 3, 8, 9, 10, 14, 15}
+    status = getattr(proto, 'status', None) or getattr(proto, 'error_code', None)
+    if status in _BAN_STATUS:
+        return True
+    _BAN_WORDS = ('protection bypass', 'ban', 'suspend', 'frozen', 'terminat', 'block', 'disabled', 'restricted')
+    msg = str(getattr(proto, 'error_msg', '') or getattr(proto, 'msg', '') or '').lower()
+    if any((w in msg for w in _BAN_WORDS)):
+        return True
+    if raw_bytes:
+        low_raw = raw_bytes.decode('latin1', errors='ignore').lower()
+        if any((w in low_raw for w in ('protection bypass', 'suspended', 'account banned', 'frozen'))):
+            return True
+    return False
+
+async def send_majorlogin(data, release_version, server_url):
+    try:
+        url = f'{server_url}MajorLogin' if server_url.endswith('/') else f'{server_url}/MajorLogin'
+        hdrs = headers.copy()
+        hdrs['ReleaseVersion'] = str(release_version)
+        hdrs['X-GA-SV'] = str(int(time.time()))
+        hdrs['Host'] = 'loginbp.ppmainecoonghj.com'
+        r = await client.post(url, headers=hdrs, data=data)
+        if r.status_code != 200:
+            print_error(f'[MAJORLOGIN] HTTP {r.status_code}')
+            return None
+        c = r.content
+        if _check_majorlogin_ban(None, c):
+            return 'BANNED'
+        if len(c) < 40:
+            return None
+        for off in [0, 64] + list(range(128)):
+            try:
+                m = thunderFF_pb2.MajorLoginRes()
+                m.ParseFromString(c[off:])
+                if _check_majorlogin_ban(m, c):
+                    return 'BANNED'
+                if m.region and m.token:
+                    return m
+            except Exception:
+                continue
+        version_config_invalidate()
+        return None
+    except Exception as e:
+        print_error(f'[MAJORLOGIN] {e}')
+        if 'DecodeError' in repr(e):
+            version_config_invalidate()
+        return None
+
+async def send_getlogin(data, base_url, token, release_version):
+    try:
+        url = f"{base_url.rstrip('/')}/GetLoginData"
+        hdrs = headers.copy()
+        hdrs['ReleaseVersion'] = release_version
+        hdrs['X-GA-SV'] = str(int(time.time()))
+        hdrs['Authorization'] = f'Bearer {token}'
+        try:
+            from urllib.parse import urlparse as _urlp
+            hdrs['Host'] = _urlp(base_url).hostname or 'clientbp.ppmainecoonghj.com'
+        except Exception:
+            hdrs['Host'] = 'clientbp.ppmainecoonghj.com'
+        r = await client.post(url, headers=hdrs, data=data)
+        if r.status_code != 200:
+            return None
+        c = r.content
+        rp = thunderFF_pb2.GetLoginDataRes()
+        ok = False
+        try:
+            rp.ParseFromString(c)
+            if rp.functional_addrs or rp.informational_addrs:
+                ok = True
+        except Exception:
+            pass
+        if not ok:
+            for off in range(min(128, len(c))):
+                try:
+                    cand = thunderFF_pb2.GetLoginDataRes()
+                    cand.ParseFromString(c[off:])
+                    if cand.functional_addrs or cand.informational_addrs:
+                        rp = cand
+                        break
+                except Exception:
+                    continue
+        dd = {}
+        try:
+            man = _decode_proto_manual(c)
+            if man:
+                dd = {str(k): {'data': v} for k, v in man.items()}
+            else:
+                parsed = Parser().parse(c.hex())
+                dd = await parse_results(parsed)
+        except Exception:
+            pass
+        return (rp, dd)
+    except Exception:
+        return None
+
+async def send_ping(account_id, token, release_version, ping_url=None):
+    try:
+        try:
+            acc = int(account_id)
+        except Exception:
+            acc = 0
+        now_ms = int(time.time() * 1000)
+        payload = struct.pack('<Q', acc & 18446744073709551615) + struct.pack('<Q', now_ms & 18446744073709551615)
+        req_id = secrets.token_urlsafe(18)[:22]
+        hdrs = {'accept': '*/*', 'accept-encoding': 'deflate, gzip', 'authorization': f'Bearer {token}', 'content-type': 'application/x-www-form-urlencoded', 'releaseversion': release_version, 'user-agent': 'UnityPlayer/2018.4.12f1 (UnityWebRequest/1.0, libcurl/8.5.0-DEV)', 'x-ga': 'v1 1', 'x-unity-version': '2018.4.12f1'}
+        r = await client.post(str(ping_url or PING_URL), headers=hdrs, content=payload, timeout=PING_TIMEOUT)
+        return r.status_code == 200
+    except Exception:
+        return False
+
+async def ping_worker(account_id, token, release_version, region='ID', ping_url=None):
+    if not ENABLE_HTTP_PING:
+        return
+    _purl = str(ping_url or PING_URL)
+    uid_str = str(account_id)
+    ok_count = 0
+    fails = 0
+    try:
+        await asyncio.sleep(5.0 + random.uniform(0, 2.0))
+        while True:
+            ok = await send_ping(uid_str, token, release_version, _purl)
+            if ok:
+                ok_count += 1
+                fails = 0
+                if DEBUG_TEAM_PACKETS and ok_count % 10 == 0:
+                    print_info(f'[PING] {uid_str} OK total={ok_count}')
+            else:
+                fails += 1
+                if DEBUG_TEAM_PACKETS and fails <= 3:
+                    print_warning(f'[PING] {uid_str} fail #{fails}')
+            await asyncio.sleep(max(5.0, PING_INTERVAL + random.uniform(-3.0, 3.0)))
+    except asyncio.CancelledError:
+        pass
+    finally:
+        if DEBUG_TEAM_PACKETS:
+            print_info(f'[PING] Stopped {uid_str} OK={ok_count}')
+
+async def build_tcp_startup_packet(account_id, token, server_time, key, iv, region='ID', typ='OnLine'):
+    if isinstance(key, str) and key:
+        try:
+            key = bytes.fromhex(key)
+        except Exception:
+            key = AES_KEY
+    elif isinstance(key, dict) and '__bytes_hex__' in key:
+        try:
+            key = bytes.fromhex(key['__bytes_hex__'])
+        except Exception:
+            key = AES_KEY
+    elif not isinstance(key, (bytes, bytearray)):
+        key = AES_KEY
+    if isinstance(iv, str) and iv:
+        try:
+            iv = bytes.fromhex(iv)
+        except Exception:
+            iv = AES_IV
+    elif isinstance(iv, dict) and '__bytes_hex__' in iv:
+        try:
+            iv = bytes.fromhex(iv['__bytes_hex__'])
+        except Exception:
+            iv = AES_IV
+    elif not isinstance(iv, (bytes, bytearray)):
+        iv = AES_IV
+    uid_hex = f'{int(account_id):016x}'
+    ts_hex = f'{int(server_time):08x}'
+    enc = (await aes_encrypt(token.encode(), key, iv)).hex()
+    enc_len = f'{len(enc) // 2:08x}'
+    reg = str(region).upper() if region else 'BD'
+    if typ == 'OnLine':
+        pfx = '7219' if reg in ('ID', 'BD') else '7214' if reg == 'IND' else '7215'
+        return f'{pfx}{uid_hex}{ts_hex}00000000{enc_len}{enc}'
+    pfx = '9219' if reg in ('ID', 'BD') else '9214' if reg == 'IND' else '9215'
+    return f'{pfx}{uid_hex}{ts_hex}{enc_len}{enc}'
+
+async def send_keep_alive(region='BD'):
+    try:
+        reg = str(region).upper() if region else 'BD'
+        return bytes.fromhex('0219' if reg in ('ID', 'BD') else '0214' if reg == 'IND' else '0215')
+    except Exception:
+        return bytes.fromhex('0219')
+BR_HEX = '080112800a0a010110013a110a044944433110aa011a064555524f50453a100a044944433210311a064555524f504540014a0801090a0b1219202758016291090a8001303838463832424630324139363736373032303130313030303030303030303030303031363030303130303135303030323232463937454545304630303030303034363736323531343030303030303030303030303030303030303030303030303030303030303030303030303066663030303030303030636163666131366410241afb02735d5e571400024a775d45414d1a041b1c001f11010449715f4243481a001e1d071c1703004b1a4066785c524570735c51486775421b5c5a4c07504042685a63610816054e19025e75196001477c015165406370195f5547404e4550640103020f1304064863754268676c755f65576e40467e5f0a417a4701026d675d6e73670b1108495a4c6a0b78470b740065645e525a057258425f584a447d4e6759440c11044e7c596d7f4b625f7d04055a47505c4e1d6b5b4107447d7201057d7f0f14084e430457674f7e517d72015172415d027473577c4d615f79535256780911030f4d5e027a797f614165067806505d53777750475e75064257076500460817014e741e7e5078487e7a7c465e7669767153497064605a7376677773550d160148037e18675966787f4c42607a645f577e7b441b460776026b18685d0b110205490060020f70676175654674706671797f41067346677c4e06585e780f15074c57047b40517075415f6364027259674b5b0166407f7340600407770a22047a5d5c52300b3a0a167305067162727516134208312e3133302e3232480350015ae90403626253513635686e556f4e36416456324b796f566c636f477776484f624e56526c4d727073504b4f43654177616848494176795556497273743752737149734a7a786b3247525268377a2f637664626d504f6a73552f79626d38547a4c69586d2f474351696d494b53486833447955726f39515152756c34545350626d6d624b7949565937545671577059455372323646572f59624578507338514f706d317372785455736c30796a434144444d4f34616a654b615753366361496c554b4963797a494e396d52516f715277687939797257476d337a644345337a6a61436f492f5a585233656f65365a42647a64677654636b6b665733356e4d4c6a6a565072564b6433523172756174394e50514150724a5546627859696c4c5a3859707336654d5447666b6649793574666a526c314d4648706b51774c6373374439656378566c41636f374e664f6d2b30654756466c4434744478706771385533595973587645384842502f70666c767a737138316a32524f4d7857437556445442492f684735625462773166456e4249725162762b636144775147696f74554e316d4c4b77734379456f4766706746614251457645672b736a764c4c78704743334c304a5344532f74526169504354553344374e6249306547516651622f5a466f4c36455630775a324d6f583932414c572f5049752f56634663584e70596b356f7966326151416a536971486a2f363276354843644f525551303578754e6171795251625653704654303137655237675255636b4966366c6f447476342b514e4a4670766d74757077707774396a5a5974437a4b56743657726d6e36785837706658456251555434684f3758a201050803108703a201050804108103a20105080510c001a20105081d10cc01a2010408161078a20105080e10af01a201020815'
+
+async def start_game_battle_royale(region, client_version, writer, key, iv):
+    packet = bytes.fromhex(BR_HEX)
+    try:
+        proto = JXE_X.StartMatch()
+        proto.ParseFromString(packet)
+        if hasattr(proto.main, 'region_list') and len(proto.main.region_list) > 0:
+            proto.main.region_list[0].region = region
+            if len(proto.main.region_list) > 1:
+                proto.main.region_list[1].region = region
+        if hasattr(proto.main, 'client_version'):
+            proto.main.client_version.remote_version = client_version
+        packet = proto.SerializeToString()
+    except Exception:
+        pass
+    enc = (await aes_encrypt(packet, key, iv)).hex()
+    plen = len(enc) // 2
+    hl = hex(plen)[2:]
+    hl = hl if len(hl) > 1 else '0' + hl
+    reg = str(region).upper() if region else 'BD'
+    pfx = '031900' if reg in ('BD', 'ID') else '031400' if reg == 'IND' else '031500'
+    final = pfx + '0' * (6 - len(hl)) + hl + enc
+    writer.write(bytes.fromhex(final))
+    await writer.drain()
+    print_info(f'[BR] search sent ({plen}B) R={reg}')
+
+def _udp_send(loop, sock_or_transport, data: bytes, addr):
+    if hasattr(sock_or_transport, 'sendto') and not isinstance(sock_or_transport, socket.socket):
+        sock_or_transport.sendto(data, addr)
+        return None
+    return loop.sock_sendto(sock_or_transport, data, addr)
+
+def _sync_has_ssan_zig(n):
+    z = (n << 1) & 18446744073709551615
+    out = bytearray()
+    while z >= 128:
+        out.append((z & 127) | 128)
+        z >>= 7
+    out.append(z)
+    return bytes(out)
+
+async def has_ssan_zig(n):
+    return _sync_has_ssan_zig(n)
+
+def _uleb_raw(n):
+    out = bytearray()
+    while True:
+        b = n & 127
+        n >>= 7
+        if n:
+            out.append(b | 128)
+        else:
+            out.append(b)
+            break
+    return bytes(out)
+
+_ULEB_SMALL = tuple(_uleb_raw(i) for i in range(4096))
+
+def _sync_uleb_encode(n):
+    if 0 <= n < 4096:
+        return _ULEB_SMALL[n]
+    return _uleb_raw(n)
+
+async def uleb_encode(n):
+    return _sync_uleb_encode(n)
+
+def _sync_zigzag_encode_signed(n):
+    try:
+        n = int(n)
+    except Exception:
+        n = 0
+    zz = (n << 1) ^ (n >> 63)
+    if zz < 0:
+        zz = -zz
+    out = bytearray()
+    while True:
+        b = zz & 127
+        zz >>= 7
+        if zz:
+            b |= 128
+        out.append(b)
+        if not zz:
+            break
+    return bytes(out)
+
+async def zigzag_encode_signed(n):
+    return _sync_zigzag_encode_signed(n)
+
+def _sync_tea_enc(v0, v1, k0, k1, k2, k3):
+    s = 0
+    delta = _DELTA
+    for _ in range(_ROUNDS):
+        s = (s + delta) & 4294967295
+        v0 = (v0 + ((((v1 << 4) & 4294967295) + k0) & 4294967295 ^ (v1 + s) & 4294967295 ^ ((v1 >> 5) + k1) & 4294967295)) & 4294967295
+        v1 = (v1 + ((((v0 << 4) & 4294967295) + k2) & 4294967295 ^ (v0 + s) & 4294967295 ^ ((v0 >> 5) + k3) & 4294967295)) & 4294967295
+    return (v0, v1)
+
+async def tea_enc(v0, v1, k0, k1, k2, k3):
+    return _sync_tea_enc(v0, v1, k0, k1, k2, k3)
+
+def _sync_tea_dec(v0, v1, k0, k1, k2, k3):
+    delta = _DELTA
+    s = (delta * _ROUNDS) & 4294967295
+    for _ in range(_ROUNDS):
+        v1 = (v1 - ((((v0 << 4) & 4294967295) + k2) & 4294967295 ^ (v0 + s) & 4294967295 ^ ((v0 >> 5) + k3) & 4294967295)) & 4294967295
+        v0 = (v0 - ((((v1 << 4) & 4294967295) + k0) & 4294967295 ^ (v1 + s) & 4294967295 ^ ((v1 >> 5) + k1) & 4294967295)) & 4294967295
+        s = (s - delta) & 4294967295
+    return (v0, v1)
+
+async def tea_dec(v0, v1, k0, k1, k2, k3):
+    return _sync_tea_dec(v0, v1, k0, k1, k2, k3)
+
+def _sync_tea_cbc_encrypt(padded, key_bytes):
+    k0, k1, k2, k3 = struct.unpack_from('<4I', key_bytes, 0)
+    n = len(padded)
+    out = bytearray(n)
+    unpack_2I = struct.unpack_from
+    pack_2I = struct.pack_into
+    pc0 = pc1 = 0
+    pi0 = pi1 = 0
+    delta = _DELTA
+    rounds = _ROUNDS
+    M = 4294967295
+    for i in range(0, n, 8):
+        p0, p1 = unpack_2I('<2I', padded, i)
+        x0 = p0 ^ pc0
+        x1 = p1 ^ pc1
+        v0, v1 = x0, x1
+        s = 0
+        for _ in range(rounds):
+            s = (s + delta) & M
+            v0 = (v0 + ((((v1 << 4) & M) + k0) & M ^ (v1 + s) & M ^ ((v1 >> 5) + k1) & M)) & M
+            v1 = (v1 + ((((v0 << 4) & M) + k2) & M ^ (v0 + s) & M ^ ((v0 >> 5) + k3) & M)) & M
+        o0 = v0 ^ pi0
+        o1 = v1 ^ pi1
+        pack_2I('<2I', out, i, o0, o1)
+        pc0, pc1 = o0, o1
+        pi0, pi1 = x0, x1
+    return bytes(out)
+
+async def tea_cbc_encrypt(padded, key_bytes):
+    return _sync_tea_cbc_encrypt(padded, key_bytes)
+
+def _sync_tea_cbc_decrypt(body, key_bytes):
+    k0, k1, k2, k3 = struct.unpack_from('<4I', key_bytes, 0)
+    n = len(body)
+    out = bytearray(n)
+    unpack_2I = struct.unpack_from
+    pack_2I = struct.pack_into
+    pi0 = pi1 = 0
+    pc0 = pc1 = 0
+    delta = _DELTA
+    rounds = _ROUNDS
+    M = 4294967295
+    s_init = (delta * rounds) & M
+    for i in range(0, n, 8):
+        b0, b1 = unpack_2I('<2I', body, i)
+        v0 = b0 ^ pi0
+        v1 = b1 ^ pi1
+        s = s_init
+        for _ in range(rounds):
+            v1 = (v1 - ((((v0 << 4) & M) + k2) & M ^ (v0 + s) & M ^ ((v0 >> 5) + k3) & M)) & M
+            v0 = (v0 - ((((v1 << 4) & M) + k0) & M ^ (v1 + s) & M ^ ((v1 >> 5) + k1) & M)) & M
+            s = (s - delta) & M
+        pack_2I('<2I', out, i, v0 ^ pc0, v1 ^ pc1)
+        pc0, pc1 = b0, b1
+        pi0, pi1 = v0, v1
+    return bytes(out)
+
+async def tea_cbc_decrypt(body, key_bytes):
+    return _sync_tea_cbc_decrypt(body, key_bytes)
+
+def _sync_build_padded(content):
+    pad_len = (8 - (len(content) + 10) % 8) % 8
+    return bytes([pad_len, 0, 0]) + b'\x00' * pad_len + content + b'\x00' * 7
+
+async def build_padded(content):
+    return _sync_build_padded(content)
+
+def _sync_encode_header(layout, so, cmd, oid, flags, length, k, v80):
+    out = bytearray()
+    for code in layout:
+        if code == 0:
+            val = so
+        elif code == 1:
+            val = cmd
+        elif code == 2:
+            val = oid
+        elif code == 3:
+            val = flags
+        else:
+            val = length
+        if _FIELD_SIZES[code] == 1:
+            out.append((val & 255) ^ k)
+        else:
+            v = ((val & 65535) ^ v80) & 65535
+            out.append(v & 255)
+            out.append((v >> 8) & 255)
+    return bytes(out)
+
+async def encode_header(layout, so, cmd, oid, flags, length, k, v80):
+    return _sync_encode_header(layout, so, cmd, oid, flags, length, k, v80)
+
+def _sync_crc7_buff(crc, buf):
+    c = crc & 127
+    tbl = CRC7_TABLE
+    for b in buf:
+        c = tbl[((c << 1) ^ b) & 255]
+    return c & 127
+
+async def crc7_buff(crc, buf):
+    return _sync_crc7_buff(crc, buf)
+
+def _sync_sv_frame(msg_key, layout, so, cmd, oid, flags, content, key, encrypted=True):
+    k = key[0]
+    v80 = (k << 8 | k) & 65535
+    body = _sync_tea_cbc_encrypt(_sync_build_padded(content), key) if encrypted else content
+    hdr = _sync_encode_header(layout, so, cmd, oid, flags, len(body), k, v80)
+    pkt = bytearray(2 + len(hdr) + len(body))
+    pkt[0] = msg_key
+    pkt[2:2 + len(hdr)] = hdr
+    pkt[2 + len(hdr):] = body
+    pkt[1] = _sync_crc7_buff(0, memoryview(pkt)[2:]) & 127
+    return bytes(pkt)
+
+async def sv_frame(msg_key, layout, so, cmd, oid, flags, content, key, encrypted=True):
+    return _sync_sv_frame(msg_key, layout, so, cmd, oid, flags, content, key, encrypted=encrypted)
+
+def _sync_build_packet(msg_key, layout, so, cmd, oid, flags, content, key, encrypted=True):
+    k = key[0]
+    v80 = (k << 8 | k) & 65535
+    body = _sync_tea_cbc_encrypt(_sync_build_padded(content), key) if encrypted else content
+    hdr = _sync_encode_header(layout, so, cmd, oid, flags, len(body), k, v80)
+    pkt = bytearray(2 + len(hdr) + len(body))
+    pkt[0] = msg_key
+    pkt[2:2 + len(hdr)] = hdr
+    pkt[2 + len(hdr):] = body
+    pkt[1] = _sync_crc7_buff(0, memoryview(pkt)[2:]) & 127
+    return bytes(pkt)
+
+async def build_packet(msg_key, layout, so, cmd, oid, flags, content, key, encrypted=True):
+    return _sync_build_packet(msg_key, layout, so, cmd, oid, flags, content, key, encrypted=encrypted)
+
+_LAYOUT_CACHE: Dict[str, Tuple[list, list]] = {}
+
+def _sync_layouts_from_mask(mask):
+    ms = str(mask).strip()
+    cached = _LAYOUT_CACHE.get(ms)
+    if cached is not None:
+        return cached
+    ru = [int(c) for c in ms]
+    nr = [c for c in ru if c != 2]
+    res = (ru, nr)
+    if len(_LAYOUT_CACHE) < 1024:
+        _LAYOUT_CACHE[ms] = res
+    return res
+
+async def layouts_from_mask(mask):
+    return _sync_layouts_from_mask(mask)
+
+def _sync_build_hello_packet(text, key, layout):
+    data = text.encode('utf-8')
+    if len(data) > 25:
+        raise ValueError('too long')
+    content = b'\x10\x00\x00\x00' + data + b'\x00' * (29 - 4 - len(data))
+    k = key[0] if key else 10
+    v80 = (k << 8 | k) & 65535
+    layout = [int(c) for c in str(layout).strip()] if isinstance(layout, str) else list(layout)
+    padded = _sync_build_padded(content)
+    enc_body = _sync_tea_cbc_encrypt(padded, key)
+    hdr = _sync_encode_header(layout, 1, 1, 0, 1, len(enc_body), k, v80)
+    pkt = bytearray(2 + len(hdr) + len(enc_body))
+    pkt[0] = 99
+    pkt[2:2 + len(hdr)] = hdr
+    pkt[2 + len(hdr):] = enc_body
+    pkt[1] = _sync_crc7_buff(0, memoryview(pkt)[2:]) & 127
+    return bytes(pkt).hex()
+
+async def build_hello_packet(text, key, layout):
+    return _sync_build_hello_packet(text, key, layout)
+
+def _sync_classify(frame):
+    cmd = frame['cmd']
+    name = MESSAGE_ID_TO_NAME.get(cmd, f'UNKNOWN_{cmd}')
+    if name == 'UDP_HELLO':
+        return 'HELLO'
+    if name == 'UDP_ACK':
+        return 'ACK'
+    if name == 'UDP_PING':
+        return 'PING'
+    if name == 'RUDP_JOIN_MATCH':
+        return 'JOIN_MATCH'
+    if name.startswith('RUDP_'):
+        return name
+    if name.startswith('UDP_'):
+        return name
+    return 'DATA'
+
+async def classify(frame):
+    return _sync_classify(frame)
+
+def _sync_reply_for(frame, key, mask, ack_key=104, ping_key=109, hello_key=91, ack_style='short'):
+    _, nr = _sync_layouts_from_mask(mask)
+    typ = _sync_classify(frame)
+    if typ == 'HELLO':
+        if ack_style == 'echo':
+            content = frame['content'] if frame['content'] else b'\x10\x00\x00\x00'
+            return (typ, _sync_build_packet(hello_key, nr, 1, 1, None, 1, content, key))
+        return (typ, _sync_build_packet(ack_key, nr, 0, 2, None, 1, b'\x01\x00', key))
+    if typ == 'ACK':
+        content = frame['content'] if frame['content'] else b'\x01\x00'
+        return (typ, _sync_build_packet(ack_key, nr, 0, 2, None, 1, content, key))
+    if typ == 'PING':
+        c = frame['content']
+        counter = c[:4] if len(c) >= 4 else c
+        return (typ, _sync_build_packet(ping_key, nr, 0, 3, None, 0, counter + b'\x00\x00\x00', key, encrypted=False))
+    if typ == 'JOIN_MATCH':
+        return (typ, _sync_build_packet(ack_key, nr, 0, 2, None, 1, b'\x02\x00', key))
+    return (typ, None)
+
+async def reply_for(frame, key, mask, ack_key=104, ping_key=109, hello_key=91, ack_style='short'):
+    return _sync_reply_for(frame, key, mask, ack_key=ack_key, ping_key=ping_key, hello_key=hello_key, ack_style=ack_style)
+
+_PROC_T0 = time.monotonic()
+
+async def keepalive_ping(sock, ip, port, key_bytes, mask, stop_event):
+    nr = _sync_layouts_from_mask(mask)[1]
+    ping_keys = [102, 109, 105, 108, 107, 110, 111, 112]
+    loop = asyncio.get_running_loop()
+    i = 0
+    while not stop_event.is_set():
+        pk = ping_keys[i % len(ping_keys)]
+        counter = (int((time.monotonic() - _PROC_T0) * 1000) + 120000) & 4294967295
+        pkt = _sync_build_packet(pk, nr, 0, 3, None, 0, struct.pack('<I', counter) + b'\x00\x00', key_bytes, encrypted=False)
+        try:
+            res = _udp_send(loop, sock, pkt, (ip, port))
+            if res is not None:
+                await res
+        except Exception:
+            pass
+        i += 1
+        try:
+            await asyncio.wait_for(stop_event.wait(), timeout=bypass_packet_jitter(3.0, 0.4))
+        except asyncio.TimeoutError:
+            pass
+
+def _sync_try_header(buf, layout, k, v80):
+    off = 2
+    n = len(buf)
+    out = {}
+    for code in layout:
+        size = _FIELD_SIZES[code]
+        if off + size > n:
+            return None
+        out[_FIELD_NAMES[code]] = (buf[off] ^ k) if size == 1 else (((buf[off] | (buf[off + 1] << 8)) ^ v80) & 65535)
+        off += size
+    out['headerLen'] = off
+    return out
+
+async def try_header(buf, layout, k, v80):
+    return _sync_try_header(buf, layout, k, v80)
+
+def _sync_oicq_unpad(padded):
+    if not padded or len(padded) < 8:
+        return None
+    if padded[-7:] != b'\x00\x00\x00\x00\x00\x00\x00':
+        return None
+    pad_len = padded[0] & 7
+    s = 3 + pad_len
+    e = len(padded) - 7
+    return padded[s:e] if s < e else b''
+
+async def oicq_unpad(padded):
+    return _sync_oicq_unpad(padded)
+
+def _sync_decode_packet(packet, key, mask=None, needed_cmds=None):
+    data = bytes(packet) if isinstance(packet, (bytes, bytearray, memoryview)) else bytes.fromhex(packet)
+    n = len(data)
+    if n < 8:
+        return None
+    k = key[0]
+    v80 = (k << 8 | k) & 65535
+    crc_ok = None
+    candidates = []
+    if mask:
+        ru, nr = _sync_layouts_from_mask(mask)
+        layouts = (('RUDP', ru), ('nonRUDP', nr))
+    else:
+        layouts = [('RUDP', list(p)) for p in itertools.permutations([0, 1, 2, 3, 4])]
+        layouts += [('nonRUDP', list(p)) for p in itertools.permutations([0, 1, 3, 4])]
+    for kind, layout in layouts:
+        f = _sync_try_header(data, layout, k, v80)
+        if not f:
+            continue
+        if f['flags'] > 7 or f['sendOption'] > 7:
+            continue
+        if f['flags'] & 4:
+            if f['headerLen'] + 3 > n:
+                continue
+            ack_ext = 3 + (data[f['headerLen'] + 2] ^ k)
+        else:
+            ack_ext = 0
+        hdr_len = f['headerLen'] + ack_ext
+        if hdr_len + f['length'] != n:
+            continue
+        cmd = f['cmd']
+        if needed_cmds is not None:
+            if cmd not in needed_cmds:
+                return {'kind': kind, 'layout': layout, 'headerLen': hdr_len, 'msgKey': data[0], 'cmd': cmd, 'flags': f['flags'], 'sendOption': f['sendOption'], 'orderId': f.get('orderId'), 'length': f['length'], 'content': b'', 'crcOk': True, 'score': 2, 'total': n}
+            if cmd == MSG_PLAYER_STATE_SYNC and not (f['flags'] & 1):
+                flen = f['length']
+                if flen < 16 or data[hdr_len] != 0 or data[hdr_len + 1] != 2:
+                    return {'kind': kind, 'layout': layout, 'headerLen': hdr_len, 'msgKey': data[0], 'cmd': cmd, 'flags': f['flags'], 'sendOption': f['sendOption'], 'orderId': f.get('orderId'), 'length': flen, 'content': b'', 'crcOk': True, 'score': 2, 'total': n}
+        if crc_ok is None:
+            crc_ok = (data[1] & 127) == _sync_crc7_buff(0, memoryview(data)[2:])
+        body = data[hdr_len:hdr_len + f['length']]
+        if f['flags'] & 1:
+            if needed_cmds is not None and cmd not in needed_cmds:
+                content = b''
+            else:
+                if len(body) < 8 or len(body) % 8 != 0:
+                    continue
+                padded = _sync_tea_cbc_decrypt(body, key)
+                content = _sync_oicq_unpad(padded)
+                if content is None:
+                    continue
+        else:
+            content = body
+        score = (1 if crc_ok else 0) + (1 if content is not None else 0)
+        cand = {'kind': kind, 'layout': layout, 'headerLen': hdr_len, 'msgKey': data[0], 'cmd': cmd, 'flags': f['flags'], 'sendOption': f['sendOption'], 'orderId': f.get('orderId'), 'length': f['length'], 'content': content, 'crcOk': crc_ok, 'score': score, 'total': n}
+        if mask and crc_ok:
+            return cand
+        candidates.append(cand)
+    if not candidates:
+        return None
+    if len(candidates) > 1:
+        candidates.sort(key=lambda c: c['score'], reverse=True)
+    return candidates[0]
+
+async def decode_packet(packet, key, mask=None):
+    return _sync_decode_packet(packet, key, mask=mask)
+
+async def build_match_startup_packets(token, udp_key, match_code, account_id, block_val, server_ip='', region='ID', client_version='1.132.21', client_version_code='2019121229', access_token='', mode_id=BR_MODE_ID, map_id=BR_MAP_ID, client_launch_ticks=None):
+    token = token.strip()
+    udp_key = bytes.fromhex(udp_key)
+    match_code = [int(ch) for ch in str(match_code).strip()]
+    thunder_jwt = token[:660] if len(token) > 660 else token
+    sharma_jwt = token[660:] if len(token) > 660 else ''
+    eth = thunder_jwt.encode() if isinstance(thunder_jwt, str) else thunder_jwt
+    esh = sharma_jwt.encode() if isinstance(sharma_jwt, str) else sharma_jwt
+    garena420 = _sync_has_ssan_zig(len(eth)) + eth
+    reg = str(region).upper() if region else 'ID'
+    if client_launch_ticks is None:
+        client_launch_ticks = int((time.time() - random.uniform(25.0, 90.0)) * 10000000) + 621355968000000000
+    csoversea_block = bytes.fromhex('ca0163736f7665727365612e7374726f6e67686f6c642e66726565666972656d6f62696c652e636f6d3b302e302e302e303b33342e3132362e37362e34353b33342e38372e3137372e31343b33342e38372e3137302e3233303b33352e3138352e3138332e3537000000000000010000000000000000000000000100000000000100000000030200') + _sync_has_ssan_zig(int(client_launch_ticks)) + b'\x02\x00'
+    mid = bytes.fromhex('0000000001010101030101') + _sync_has_ssan_zig(len(reg)) + reg.encode()
+    mid += bytes.fromhex('0001030001000004')
+    mid += _sync_has_ssan_zig(len(client_version)) + client_version.encode()
+    mid += _sync_has_ssan_zig(len(client_version_code)) + client_version_code.encode()
+    mid += csoversea_block
+    clean_ip = server_ip.split(':')[0] if server_ip else '0.0.0.0'
+    mid += _sync_has_ssan_zig(len(clean_ip)) + clean_ip.encode()
+    if access_token:
+        clean_acc = access_token.strip()
+        mid += _sync_has_ssan_zig(len(clean_acc)) + clean_acc.encode()
+    mid += _sync_has_ssan_zig(len(esh)) + esh
+    tg = _sync_uleb_encode(int(account_id)) + _sync_uleb_encode(int(block_val)) + _sync_uleb_encode(1) + _sync_uleb_encode(int(mode_id)) + _sync_uleb_encode(int(block_val)) + _sync_uleb_encode(int(map_id)) + mid
+    process = _sync_sv_frame(94, match_code, 2, 447, 0, 1, garena420, udp_key)
+    loading = _sync_sv_frame(90, match_code, 2, 448, 1, 1, tg, udp_key)
+    return (process.hex(), loading.hex())
+
+async def build_movement_packet_2001(key_bytes, msg_key, player_state, x, y, z, tick, counter, move_state, account_uid, room_code, phase='arena'):
+    if phase == 'game':
+        TAIL = b'\x00' * 7 + b'\x93\xca\xd5\xf9\x0b' + b'\x8e\xfe\xfc\xf7\x0b' + b'\xf4\xe0\xfe\xf7\x03' + b'\x00\x00'
+    else:
+        TAIL = b'\x00' * 7 + b'\xbd\xb6\xe1\xf3\x03' + b'\x00' + b'\xc4\xb6\xe1\xfb\x0b' + b'\x00\x00'
+    body = bytearray()
+    body += await uleb_encode(int(account_uid))
+    body += await uleb_encode(int(player_state))
+    body += await zigzag_encode_signed(int(x))
+    body += await zigzag_encode_signed(int(y))
+    body += await zigzag_encode_signed(int(z))
+    body += b'\x00'
+    body += await uleb_encode(int(move_state))
+    body += TAIL
+    body += await uleb_encode(int(tick))
+    body += b'\x00\x00\x00'
+    body += await uleb_encode(int(counter))
+    body = bytes(body)
+    k = key_bytes[0]
+    v80 = (k << 8 | k) & 65535
+    h = bytearray()
+    h.append(msg_key & 255)
+    h.append(0)
+    h.append(0 ^ k)
+    h += ((2001 ^ v80) & 65535).to_bytes(2, 'little')
+    h += ((len(body) ^ v80) & 65535).to_bytes(2, 'little')
+    h.append(0 ^ k)
+    h[1] = await crc7_buff(0, bytes(h[2:]) + body) & 127
+    return bytes(h) + body
+
+class MovementTracker:
+    PLAYER_STATE = {'idle': 0, 'walk': 1, 'run': 2, 'sprint': 3, 'jump': 4, 'crouch': 5, 'prone': 6}
+
+    def __init__(self, pattern='circle', radius=180):
+        self.pattern = pattern
+        self.radius = int(radius)
+        self.tick = 0
+        self.counter = 0
+        self.angle = random.uniform(0, 6.2832)
+        self.speed_multiplier = 1.0
+        self.dir_flip = 1
+        self._next_speed_roll = time.time()
+        self.state = 'walk'
+        self.state_start = time.time()
+        self.state_duration = random.uniform(2.0, 4.0)
+        self._roll_new_speed()
+
+    def _roll_new_speed(self):
+        try:
+            lo, hi = (float(MOVEMENT_SPEED_MIN), float(MOVEMENT_SPEED_MAX))
+            if hi < lo:
+                lo, hi = (hi, lo)
+            self.speed_multiplier = round(random.uniform(lo, hi), 2)
+        except Exception:
+            self.speed_multiplier = 1.0
+        self._next_speed_roll = time.time() + MOVEMENT_UPDATE_SPEED_EVERY
+
+    def _pick_next_state(self):
+        r = random.random()
+        ci = MOVEMENT_STATE_IDLE_CHANCE
+        cw = ci + MOVEMENT_STATE_WALK_CHANCE
+        cr = cw + MOVEMENT_STATE_RUN_CHANCE
+        cs = cr + MOVEMENT_STATE_SPRINT_CHANCE
+        cj = cs + MOVEMENT_STATE_JUMP_CHANCE
+        cc = cj + MOVEMENT_STATE_CROUCH_CHANCE
+        if r < ci:
+            return ('idle', random.uniform(0.6, 1.6))
+        elif r < cw:
+            return ('walk', random.uniform(1.6, 3.0))
+        elif r < cr:
+            return ('run', random.uniform(2.0, 4.0))
+        elif r < cs:
+            return ('sprint', random.uniform(1.2, 2.5))
+        elif r < cj:
+            return ('jump', random.uniform(0.35, 0.65))
+        elif r < cc:
+            return ('crouch', random.uniform(1.2, 2.5))
+        else:
+            return ('prone', random.uniform(1.5, 3.5))
+
+    def _generate_movement(self):
+        p = (self.pattern or 'circle').lower()
+        x = y = z = 0
+        ms = 0
+        if p == 'circle':
+            self.angle += 0.35 * self.dir_flip
+            if self.angle > 6.2832:
+                self.angle -= 6.2832
+            elif self.angle < 0:
+                self.angle += 6.2832
+            x = int(self.radius * random.uniform(0.9, 1.1) * (1.0 if self.angle % 3.14 < 1.57 else -1.0))
+            y = int(self.radius * random.uniform(0.4, 0.6))
+            z = int(self.radius * random.uniform(0.9, 1.1) * (1.0 if self.angle % 6.28 < 3.14 else -1.0))
+            ms = 15
+        else:
+            x = random.randint(-self.radius, self.radius)
+            y = random.randint(-40, 40)
+            z = random.randint(-self.radius, self.radius)
+            ms = random.choice([1, 2, 4, 8, 15])
+        return (x, y, z, ms)
+
+    def next(self):
+        now = time.time()
+        if now >= self._next_speed_roll:
+            self._roll_new_speed()
+        if now - self.state_start > self.state_duration:
+            old = self.state
+            self.state, self.state_duration = self._pick_next_state()
+            self.state_start = now
+            if old != self.state:
+                print_info(f'[MOVE] {old} -> {self.state} ({self.state_duration:.2f}s)')
+        self.tick = self.tick + 1 & 4294967295
+        self.counter = self.counter + 1 & 4294967295
+        ps = self.PLAYER_STATE.get(self.state, 1)
+        if self.state in ('idle', 'crouch', 'prone'):
+            x = y = z = 0
+            move_state = 0
+        else:
+            x, y, z, move_state = self._generate_movement()
+        return (ps, x, y, z, move_state, self.tick, self.counter, self.speed_multiplier, self.state)
+
+async def movement_worker(sock, ip, port, udp_key_bytes, match_code, account_id, stop_event, match_index):
+    loop = asyncio.get_event_loop()
+    addr = (ip, port)
+    tracker = MovementTracker(pattern=MOVEMENT_PATTERN, radius=MOVEMENT_RADIUS)
+    sent = 0
+    try:
+        await asyncio.sleep(bypass_jitter(3.0, 0.5))
+        while not stop_event.is_set():
+            try:
+                ps, x, y, z, ms, tick, cnt, sm, st = tracker.next()
+                pkt = await build_movement_packet_2001(udp_key_bytes, 107, ps, x, y, z, tick, cnt, ms, account_id, match_code, phase='arena')
+                await loop.sock_sendto(sock, pkt, addr)
+                sent += 1
+                if sent % 30 == 0:
+                    print_info(f'[MOVE] #{match_index} sent={sent} {st}({ps}) rate={sm}x')
+                base = MOVEMENT_TICK_MS / 1000.0
+                try:
+                    smx = max(0.7, min(float(sm), 1.6))
+                except Exception:
+                    smx = 1.0
+                wait = max(0.1, min(base / smx, 0.4))
+                wait = bypass_packet_jitter(wait, 0.2)
+                try:
+                    await asyncio.wait_for(stop_event.wait(), timeout=wait)
+                    break
+                except asyncio.TimeoutError:
+                    pass
+            except asyncio.CancelledError:
+                break
+            except Exception:
+                await asyncio.sleep(0.5)
+    except asyncio.CancelledError:
+        pass
+    finally:
+        print_info(f'[MOVE] #{match_index} stopped sent={sent}')
+
+async def send_anti_afk_fire(sock, addr, udp_key_bytes, match_code, account_id):
+    try:
+        _, nr = _sync_layouts_from_mask(match_code)
+        try:
+            pid = int(account_id)
+        except Exception:
+            pid = 0
+        ts = int(time.time() * 1000) & 4294967295
+        wid = random.choice([101, 102, 103, 201, 202])
+        fire = struct.pack('<IIHB', pid & 4294967295, ts, wid, 1)
+        fp = _sync_build_packet(104, nr, 0, 104, None, 0, fire, udp_key_bytes, encrypted=False)
+        loop = asyncio.get_running_loop()
+        res = _udp_send(loop, sock, fp, addr)
+        if res is not None:
+            await res
+        await asyncio.sleep(bypass_jitter(random.uniform(0.15, 0.3), 0.05))
+        stop = struct.pack('<IIHB', pid & 4294967295, ts + 200, wid, 0)
+        sp = _sync_build_packet(104, nr, 0, 105, None, 0, stop, udp_key_bytes, encrypted=False)
+        res2 = _udp_send(loop, sock, sp, addr)
+        if res2 is not None:
+            await res2
+        return True
+    except Exception:
+        return False
+
+async def anti_afk_worker(sock, ip, port, udp_key_bytes, match_code, account_id, stop_event, match_index):
+    addr = (ip, port)
+    fires = 0
+    try:
+        await asyncio.sleep(bypass_jitter(6.0, 0.8))
+        while not stop_event.is_set():
+            try:
+                if await send_anti_afk_fire(sock, addr, udp_key_bytes, match_code, account_id):
+                    fires += 1
+                w = random.uniform(ANTI_AFK_MIN_INTERVAL, ANTI_AFK_MAX_INTERVAL)
+                w = bypass_packet_jitter(w, 0.25)
+                try:
+                    await asyncio.wait_for(stop_event.wait(), timeout=w)
+                    break
+                except asyncio.TimeoutError:
+                    pass
+            except asyncio.CancelledError:
+                break
+            except Exception:
+                await asyncio.sleep(1.0)
+    except asyncio.CancelledError:
+        pass
+    finally:
+        if DEBUG_TEAM_PACKETS and fires > 0:
+            print_info(f'[AFK] #{match_index} Fires={fires}')
+
+def read_varint(data: bytes, offset: int) -> Tuple[int, int]:
+    r, s = (0, 0)
+    while True:
+        if offset >= len(data):
+            raise IndexError('offset out of bounds')
+        b = data[offset]
+        offset += 1
+        r |= (b & 127) << s
+        if not b & 128:
+            break
+        s += 7
+    return (r, offset)
+MSG_PLAYER_STATE_SYNC = next((mid for mid, name in MESSAGE_ID_TO_NAME.items() if name == 'UDP_PLAYER_STATE_SYNC'), 2001)
+
+_ZIGZAG_SMALL = tuple(_sync_uleb_encode(((i << 1) ^ (i >> 63)) & 18446744073709551615) for i in range(-2048, 2048))
+
+def _sync_zigzag_encode(n):
+    if -2048 <= n < 2048:
+        return _ZIGZAG_SMALL[n + 2048]
+    z = ((n << 1) ^ (n >> 63)) & 18446744073709551615
+    return _sync_uleb_encode(z)
+
+async def zigzag_encode(n):
+    return _sync_zigzag_encode(n)
+
+def zigzag_decode(n):
+    return n >> 1 ^ -(n & 1)
+
+def read_varints(buf):
+    out = []
+    off = 0
+    while off < len(buf):
+        v, off = read_varint(buf, off)
+        out.append(v)
+    return out
+
+def float_to_u32(f):
+    return struct.unpack('<I', struct.pack('<f', float(f) + 0.0))[0]
+AUTO_MOVE_SPAWN_TIMEOUT = 15.0
+AUTO_MOVE_TICK_INTERVAL = 0.16
+AUTO_MOVE_DEFAULT_RTT = 45
+AUTO_MOVE_MSG_KEYS = [100, 101, 102, 103, 104, 105, 106, 107, 108, 109]
+AUTO_MOVE_RUN_SPEED = 450.0
+AUTO_MOVE_TURN_PER_TICK = 18.0
+AUTO_MOVE_RADIUS = 2500.0
+ENABLE_LEGACY_ANTI_AFK_FIRE = False
+
+class MoveState:
+
+    def __init__(self):
+        self.session_start = time.time()
+        self.slot = None
+        self.server_pos = None
+        self.server_physx_state = None
+        self.server_vel_y = 0
+        self.server_update_seq = 0
+        self.pending_ack = None
+        self.rtt_ms = None
+        self.ping_sent = {}
+        self.cmd_counts = collections.Counter()
+        self.undecoded = 0
+        self.last_2001_head = None
+        self.owner_uid = None
+
+    def diagnostics(self):
+        top = ', '.join((f'{c}x{n}' for c, n in self.cmd_counts.most_common(10))) or 'none'
+        return f'cmds[{top}] | undecoded {self.undecoded} | 2001 seq {self.server_update_seq} | slot {self.slot}'
+
+    def on_server_frame(self, frame):
+        self.cmd_counts[frame['cmd']] += 1
+        if frame.get('kind') == 'RUDP' and frame.get('orderId') is not None:
+            oid = frame['orderId']
+            if self.pending_ack is None or oid - self.pending_ack & 65535 < 32768:
+                self.pending_ack = oid
+        if frame['cmd'] == MSG_PLAYER_STATE_SYNC:
+            self._on_own_state(frame['content'] or b'')
+        elif frame['cmd'] == 3:
+            c = frame['content'] or b''
+            if len(c) >= 4:
+                sent = self.ping_sent.pop(struct.unpack_from('<I', c, 0)[0], None)
+                if sent is not None:
+                    self.rtt_ms = int((time.time() - sent) * 1000)
+
+    def _on_own_state(self, content):
+        if not content or len(content) < 16 or content[0] != 0 or content[1] != 2:
+            return
+        try:
+            v = read_varints(content)
+        except Exception:
+            self.last_2001_head = f'unparseable {content[:12].hex()}'
+            return
+        self.last_2001_head = v[:4]
+        if len(v) < 16 or v[0] != 0 or v[1] != 2:
+            return
+        self.slot = v[2]
+        self.server_pos = (zigzag_decode(v[3]), zigzag_decode(v[4]), zigzag_decode(v[5]))
+        self.server_vel_y = zigzag_decode(v[12])
+        self.server_physx_state = v[14]
+        self.server_update_seq += 1
+
+_LIVE_UDP_GAMES = 0
+_UDP_NEEDED_CMDS = frozenset((1, 2, 3, 100, 101, 103, 107, MSG_PLAYER_STATE_SYNC))
+
+def _adaptive_move_interval() -> float:
+    n = _LIVE_UDP_GAMES
+    if _IS_LOW_CORE_ENV:
+        if n <= 14:
+            return AUTO_MOVE_TICK_INTERVAL
+        return min(0.36, AUTO_MOVE_TICK_INTERVAL + (n - 14) * 0.005)
+    if n <= 24:
+        return AUTO_MOVE_TICK_INTERVAL
+    return min(0.32, AUTO_MOVE_TICK_INTERVAL + (n - 24) * 0.004)
+
+def _sync_build_player_state_sync_2001(key_bytes, mask, msg_key, slot, pos, stick, move_input, vel, physx_state, physx_pose, facing, net_tick, counter_ms, ack_order=None):
+    body = bytearray()
+    body += _sync_uleb_encode((5 << 24) | int(slot))
+    for value in (*pos, *stick, *move_input, *vel):
+        body += _sync_zigzag_encode(int(round(value)))
+    body += _sync_uleb_encode(int(physx_state))
+    body += _sync_uleb_encode(int(physx_pose))
+    body += struct.pack('<I', float_to_u32(facing[0]))
+    body += struct.pack('<I', float_to_u32(facing[2]))
+    body += _sync_uleb_encode(int(net_tick))
+    body += b'\x00\x00\x00'
+    body += _sync_uleb_encode(int(counter_ms))
+    k = key_bytes[0]
+    v80 = (k << 8 | k) & 65535
+    flags = 4 if ack_order is not None else 0
+    nr = _sync_layouts_from_mask(mask)[1]
+    hdr = bytearray([msg_key & 255, 0])
+    hdr += _sync_encode_header(nr, 0, MSG_PLAYER_STATE_SYNC, None, flags, len(body), k, v80)
+    if ack_order is not None:
+        a = ((int(ack_order) & 65535) ^ v80) & 65535
+        hdr += bytes([a & 255, a >> 8, k])
+    packet = bytearray(hdr) + body
+    packet[1] = _sync_crc7_buff(0, memoryview(packet)[2:]) & 127
+    return bytes(packet)
+
+async def build_player_state_sync_2001(key_bytes, mask, msg_key, slot, pos, stick, move_input, vel, physx_state, physx_pose, facing, net_tick, counter_ms, ack_order=None):
+    return _sync_build_player_state_sync_2001(key_bytes, mask, msg_key, slot, pos, stick, move_input, vel, physx_state, physx_pose, facing, net_tick, counter_ms, ack_order=ack_order)
+
+async def phase_tick_2000_worker(sock, ip, port, key_bytes, mask, state, stop_event):
+    loop = asyncio.get_running_loop()
+    nr = _sync_layouts_from_mask(mask)[1]
+    tick_val = 60
+    prev_physx = None
+    try:
+        while not stop_event.is_set():
+            if state.slot is not None:
+                cur_px = state.server_physx_state
+                if prev_physx is not None and prev_physx != cur_px and (cur_px in (3, 4)):
+                    tick_val = 60
+                prev_physx = cur_px
+                tick_val += 60
+                body = _sync_uleb_encode(tick_val)
+                ack_ord = None
+                if state.pending_ack is not None:
+                    ack_ord, state.pending_ack = (state.pending_ack, None)
+                flags = 4 if ack_ord is not None else 0
+                k = key_bytes[0]
+                v80 = (k << 8 | k) & 65535
+                hdr = bytearray([random.choice(AUTO_MOVE_MSG_KEYS) & 255, 0])
+                hdr += _sync_encode_header(nr, 0, 2000, None, flags, len(body), k, v80)
+                if ack_ord is not None:
+                    a = ((int(ack_ord) & 65535) ^ v80) & 65535
+                    hdr += bytes([a & 255, a >> 8, k])
+                pkt = bytearray(hdr) + body
+                pkt[1] = _sync_crc7_buff(0, memoryview(pkt)[2:]) & 127
+                try:
+                    res = _udp_send(loop, sock, bytes(pkt), (ip, port))
+                    if res is not None:
+                        await res
+                except Exception:
+                    pass
+            try:
+                await asyncio.wait_for(stop_event.wait(), timeout=bypass_packet_jitter(1.85, 0.15))
+                return
+            except asyncio.TimeoutError:
+                pass
+    except asyncio.CancelledError:
+        pass
+
+async def auto_move_loop(sock, ip, port, key_bytes, mask, state, stop_event, label=''):
+    loop = asyncio.get_running_loop()
+
+    async def wait(seconds):
+        try:
+            await asyncio.wait_for(stop_event.wait(), timeout=seconds)
+            return True
+        except asyncio.TimeoutError:
+            return False
+    next_report = time.time() + AUTO_MOVE_SPAWN_TIMEOUT
+    while state.slot is None or state.server_pos is None:
+        if time.time() > next_report and DEBUG_TEAM_PACKETS:
+            print_warning(f'[MOVE]{label} waiting own-state: {state.diagnostics()}')
+            next_report = time.time() + AUTO_MOVE_SPAWN_TIMEOUT
+        if await wait(0.15):
+            return
+    pos = list(state.server_pos)
+    seen_seq = state.server_update_seq
+    heading = random.uniform(-math.pi, math.pi)
+    anchor = list(pos)
+    target = None
+    target_set_at = 0.0
+    last_send = time.time()
+    while not stop_event.is_set():
+        now = time.time()
+        dt_ms = max(10.0, (now - last_send) * 1000.0)
+        last_send = now
+        if state.server_update_seq != seen_seq and state.server_pos:
+            seen_seq = state.server_update_seq
+            sx, sy, sz = state.server_pos
+            if (state.server_physx_state or 0) != 0 or math.hypot(sx - pos[0], sz - pos[2]) > 800.0 or abs(sy - pos[1]) > 300.0:
+                pos = [sx, sy, sz]
+                if (state.server_physx_state or 0) == 0:
+                    anchor = list(pos)
+        px_state = int(state.server_physx_state or 0)
+        ux, uz = (math.sin(heading), math.cos(heading))
+        stick = (round(ux * 100), 0.0, round(uz * 100))
+        if px_state != 0:
+            move_input = (-71, 71) if px_state in (2, 4) else (0, 0)
+            vel = (0, int(state.server_vel_y or 0), 0)
+            pose = 5 if px_state == 4 else 0
+            heading += random.uniform(-0.08, 0.08)
+        else:
+            if target is None or now - target_set_at > 8.0:
+                ang = random.uniform(-math.pi, math.pi)
+                dist = random.uniform(400.0, AUTO_MOVE_RADIUS)
+                target = (anchor[0] + math.sin(ang) * dist, pos[1], anchor[2] + math.cos(ang) * dist)
+                target_set_at = now
+            dx = target[0] - pos[0]
+            dz = target[2] - pos[2]
+            if math.hypot(dx, dz) < 120.0:
+                target = None
+                move_input = (0, 0)
+                vel = (0, 0, 0)
+                pose = 0
+            else:
+                want = math.atan2(dx, dz)
+                diff = (want - heading + math.pi) % (2 * math.pi) - math.pi
+                max_turn = math.radians(AUTO_MOVE_TURN_PER_TICK)
+                heading += max(-max_turn, min(max_turn, diff))
+                ux, uz = (math.sin(heading), math.cos(heading))
+                stick = (ux * 100, 0.0, uz * 100)
+                move_input = (stick[0], stick[2])
+                speed = AUTO_MOVE_RUN_SPEED * random.uniform(0.85, 1.05)
+                step = speed * dt_ms / 100.0
+                vel = (ux * speed, 0, uz * speed)
+                pose = 2
+                pos[0] += ux * step
+                pos[2] += uz * step
+        facing = (math.sin(heading), 0.0, math.cos(heading))
+        rtt = state.rtt_ms if state.rtt_ms is not None else AUTO_MOVE_DEFAULT_RTT
+        ack = None
+        if state.pending_ack is not None:
+            ack, state.pending_ack = (state.pending_ack, None)
+        try:
+            pkt = _sync_build_player_state_sync_2001(key_bytes, mask, random.choice(AUTO_MOVE_MSG_KEYS), state.slot, pos, stick, move_input, vel, px_state, pose, facing, max(10, min(1000, rtt)), int((now - state.session_start) * 1000), ack_order=ack)
+            res = _udp_send(loop, sock, pkt, (ip, port))
+            if res is not None:
+                await res
+        except Exception as e:
+            if DEBUG_TEAM_PACKETS:
+                print_warning(f'[MOVE]{label} send err: {e}')
+        if await wait(bypass_packet_jitter(_adaptive_move_interval(), 0.2)):
+            return
+
+class _MatchUDPProtocol(asyncio.DatagramProtocol):
+    def __init__(self, on_pkt, on_err):
+        self.on_pkt = on_pkt
+        self.on_err = on_err
+        self.transport = None
+
+    def connection_made(self, transport):
+        self.transport = transport
+
+    def datagram_received(self, data, addr):
+        self.on_pkt(data, addr)
+
+    def error_received(self, exc):
+        self.on_err(exc)
+
+async def play_game(server_ip_port, thunder, sharma, udp_key, match_code, account_id, player_region, client_version, key, iv, match_index, on_match_complete=None, bot_uid=None):
+    global _LIVE_UDP_GAMES
+    _LIVE_UDP_GAMES += 1
+    t0 = time.time()
+    ping_task = anti_task = move_task = tick_task = None
+    transport = None
+    ping_stop = asyncio.Event()
+    anti_stop = asyncio.Event()
+    move_stop = asyncio.Event()
+    wake_event = asyncio.Event()
+    uid_str = str(account_id)
+    stat_uid = str(bot_uid or account_id)
+    move_state = MoveState()
+    move_state.owner_uid = uid_str
+    completed = False
+    try:
+        ip, port = server_ip_port.split(':')
+        port = int(port)
+        rip = await resolve_host_cloudflare(ip)
+        loop = asyncio.get_running_loop()
+        udp_key_bytes = bytes.fromhex(udp_key)
+        _, nr_mask = _sync_layouts_from_mask(match_code)
+        ack_state = 'waiting_for_hello_reply'
+        thunder_sent = False
+        join_match_rcv = False
+        local_closed = False
+        send_lock = asyncio.Lock()
+        anti_started = False
+        last_activity = time.time()
+        consecutive_resets = 0
+        thunder_bytes = bytes.fromhex(thunder)
+        sharma_bytes = bytes.fromhex(sharma)
+
+        def _on_datagram(resp, saddr):
+            nonlocal last_activity, consecutive_resets, ack_state, join_match_rcv, completed, local_closed
+            if local_closed or not resp:
+                return
+            last_activity = time.time()
+            consecutive_resets = 0
+            frame = _sync_decode_packet(resp, udp_key_bytes, match_code, needed_cmds=_UDP_NEEDED_CMDS)
+            if not frame:
+                return
+            try:
+                move_state.on_server_frame(frame)
+            except Exception:
+                pass
+            cmd = frame['cmd']
+            if cmd in (103, 107):
+                print_success(f'[MATCH #{match_index}] END cmd={cmd}')
+                completed = True
+                local_closed = True
+                anti_stop.set()
+                move_stop.set()
+                ping_stop.set()
+                if transport is not None:
+                    try:
+                        transport.close()
+                    except Exception:
+                        pass
+                wake_event.set()
+                return
+            if cmd == 101:
+                try:
+                    a = _sync_build_packet(104, nr_mask, 0, 2, None, 1, b'\x01\x00', udp_key_bytes)
+                    if transport is not None:
+                        transport.sendto(a, saddr)
+                except Exception:
+                    pass
+                return
+            pt = _sync_classify(frame)
+            if pt in ('ACK', 'PING', 'HELLO', 'JOIN_MATCH'):
+                if pt == 'HELLO' and ack_state == 'waiting_for_hello_reply':
+                    _, r = _sync_reply_for(frame, udp_key_bytes, match_code, ack_style='short')
+                    if r and transport is not None:
+                        transport.sendto(r, saddr)
+                    ack_state = 'ack_sent_waiting'
+                elif pt == 'ACK':
+                    if ack_state == 'waiting_for_hello_reply':
+                        _, r = _sync_reply_for(frame, udp_key_bytes, match_code)
+                        if r and transport is not None:
+                            transport.sendto(r, saddr)
+                        ack_state = 'ready_to_send_thunder'
+                        wake_event.set()
+                    elif ack_state == 'ack_sent_waiting':
+                        ack_state = 'ready_to_send_thunder'
+                        wake_event.set()
+                    else:
+                        _, r = _sync_reply_for(frame, udp_key_bytes, match_code)
+                        if r and transport is not None:
+                            transport.sendto(r, saddr)
+                elif pt == 'PING':
+                    _, r = _sync_reply_for(frame, udp_key_bytes, match_code)
+                    if r and transport is not None:
+                        transport.sendto(r, saddr)
+                elif pt == 'JOIN_MATCH' and (not join_match_rcv):
+                    _, r = _sync_reply_for(frame, udp_key_bytes, match_code)
+                    if r and transport is not None:
+                        transport.sendto(r, saddr)
+                        join_match_rcv = True
+
+        def _on_udp_err(exc):
+            nonlocal consecutive_resets
+            is_reset = isinstance(exc, ConnectionResetError) or getattr(exc, 'winerror', 0) in (10054, 10053, 10052) or getattr(exc, 'errno', 0) in (111, 104)
+            if is_reset:
+                consecutive_resets += 1
+                if ack_state == 'thunder_sharma_sent' and consecutive_resets >= 3 and (time.time() - t0 >= 20.0):
+                    wake_event.set()
+                elif consecutive_resets >= 6 and (time.time() - t0 >= 20.0):
+                    wake_event.set()
+
+        transport, _ = await loop.create_datagram_endpoint(lambda: _MatchUDPProtocol(_on_datagram, _on_udp_err), local_addr=('0.0.0.0', 0))
+        raw_udp_sock = transport.get_extra_info('socket')
+        if raw_udp_sock:
+            optimize_udp_socket(raw_udp_sock)
+
+        await asyncio.sleep(bypass_hello_delay())
+        hello_tag = f'{account_id}_{random.randint(1000, 9999)}'
+        hello = _sync_build_hello_packet(hello_tag, udp_key_bytes, match_code)
+        transport.sendto(bytes.fromhex(hello), (rip, port))
+        ping_task = asyncio.create_task(keepalive_ping(transport, rip, port, udp_key_bytes, match_code, ping_stop))
+        last_activity = time.time()
+        print_info(f'[MATCH #{match_index}] UDP Handshake -> {server_ip_port}')
+
+        async def start_workers():
+            nonlocal anti_task, move_task, tick_task, anti_started
+            if anti_started:
+                return
+            anti_started = True
+            tick_task = asyncio.create_task(phase_tick_2000_worker(transport, rip, port, udp_key_bytes, match_code, move_state, move_stop))
+            move_task = asyncio.create_task(auto_move_loop(transport, rip, port, udp_key_bytes, match_code, move_state, move_stop, label=f' #{match_index}'))
+            if ENABLE_LEGACY_ANTI_AFK_FIRE:
+                anti_task = asyncio.create_task(anti_afk_worker(transport, rip, port, udp_key_bytes, match_code, account_id, anti_stop, match_index))
+                if DEBUG_TEAM_PACKETS:
+                    print_success(f'[AFK] Worker #{match_index}')
+
+        async def send_startup():
+            nonlocal ack_state, thunder_sent
+            if thunder_sent:
+                return
+            async with send_lock:
+                if thunder_sent:
+                    return
+                try:
+                    transport.sendto(thunder_bytes, (rip, port))
+                    thunder_sent = True
+                    await asyncio.sleep(bypass_jitter(0.02, 0.01))
+                    ack = _sync_build_packet(104, nr_mask, 0, 2, None, 1, b'\x01\x00', udp_key_bytes)
+                    transport.sendto(ack, (rip, port))
+                    await asyncio.sleep(bypass_jitter(0.04, 0.01))
+                    transport.sendto(sharma_bytes, (rip, port))
+                    ack_state = 'thunder_sharma_sent'
+                    print_success(f'[MATCH #{match_index}] Startup delivered')
+                    await start_workers()
+                except Exception as e:
+                    print_error(f'[MATCH #{match_index}] startup: {e}')
+
+        while not local_closed:
+            now = time.time()
+            if now - t0 > MAX_MATCH_DURATION:
+                break
+            if bot_state.is_paused(stat_uid):
+                break
+            if ack_state == 'ready_to_send_thunder' and (not thunder_sent):
+                await start_startup_safe(send_startup)
+            elif ack_state == 'waiting_for_hello_reply':
+                if now - last_activity > 5.0:
+                    try:
+                        hp = _sync_build_hello_packet(hello_tag, udp_key_bytes, match_code)
+                        transport.sendto(bytes.fromhex(hp), (rip, port))
+                    except Exception:
+                        pass
+                    last_activity = now
+                if now - t0 > 25.0:
+                    print_warning(f'[MATCH #{match_index}] Handshake timeout')
+                    break
+            elif ack_state == 'thunder_sharma_sent':
+                if (consecutive_resets >= 3 and (now - t0 >= 20.0)) or (now - last_activity > MATCH_IDLE_TIMEOUT):
+                    reason = f'UDP closed {int(now - t0)}s' if consecutive_resets >= 3 else 'UDP idle'
+                    print_success(f'[MATCH #{match_index}] Finished naturally ({reason})')
+                    completed = True
+                    break
+            elif consecutive_resets >= 6 and (now - t0 >= 20.0):
+                break
+
+            wake_event.clear()
+            if local_closed:
+                break
+            if ack_state == 'ready_to_send_thunder' and (not thunder_sent):
+                continue
+            try:
+                await asyncio.wait_for(wake_event.wait(), timeout=1.0)
+            except asyncio.TimeoutError:
+                pass
+
+        if completed:
+            try:
+                await add_glory(1)
+            except Exception:
+                pass
+        return f'match #{match_index} finished'
+    except Exception as e:
+        print_error(f'[MATCH #{match_index}] {e}')
+        return f'match #{match_index} error'
+    finally:
+        _LIVE_UDP_GAMES = max(0, _LIVE_UDP_GAMES - 1)
+        if completed:
+            try:
+                bot_state.increment_match(stat_uid)
+            except Exception:
+                pass
+            if on_match_complete:
+                try:
+                    asyncio.create_task(on_match_complete())
+                except Exception:
+                    pass
+        if transport is not None:
+            try:
+                transport.close()
+            except Exception:
+                pass
+        anti_stop.set()
+        move_stop.set()
+        ping_stop.set()
+        _to_cancel = [t for t in (anti_task, move_task, tick_task, ping_task) if t and not t.done()]
+        for t in _to_cancel:
+            t.cancel()
+        if _to_cancel:
+            try:
+                await asyncio.gather(*_to_cancel, return_exceptions=True)
+            except Exception:
+                pass
+        rem = await _dec_match(stat_uid)
+        _cap_txt = f'{rem}/{MAX_CONCURRENT_MATCHES}' if MAX_CONCURRENT_MATCHES > 0 else f'{rem} live'
+        if completed:
+            print_success(f'[MATCH #{match_index}] Complete | UID: {stat_uid} | Active: {_cap_txt} · Next slot ready')
+        else:
+            total = await _get_total_match_count()
+            print_success(f'[MATCH #{match_index}] Match Closed | Active: {_cap_txt} | Total Live: {total}')
+        try:
+            bot_state.update_status(stat_uid, 'IN_MATCH' if rem > 0 else 'ONLINE', rem)
+        except Exception:
+            pass
+
+async def start_startup_safe(fn):
+    try:
+        await fn()
+    except Exception:
+        pass
+
+def _get_region_from_jwt(jwt_token):
+    try:
+        p = jwt_token.split('.')[1]
+        p += '=' * (-len(p) % 4)
+        d = json.loads(base64.urlsafe_b64decode(p))
+        return (d.get('lock_region') or d.get('noti_region') or 'ID').upper()
+    except Exception:
+        return 'ID'
+
+def _get_region_url(region):
+    r = str(region or '').upper()
+    if r == 'IND':
+        return 'https://clientbp.freefireind.in'
+    if r in ('BR', 'US', 'NA'):
+        return 'https://client.us.freefiremobile.com'
+    return 'https://clientbp.ppmainecoonghj.com'
+
+def _normalize_server_url(url, region=''):
+    r = str(region or '').upper()
+    u = str(url or '').strip().rstrip('/')
+    if r == 'IND':
+        if not u or 'client.ind.freefiremobile.com' in u or 'ppmainecoonghj.com' in u:
+            return 'https://clientbp.freefireind.in'
+    return u or _get_region_url(r)
+
+def _create_clan_payload(clan_id):
+    try:
+        raw = encode_varint(8) + encode_varint(int(clan_id))
+        return AES.new(AES_KEY, AES.MODE_CBC, AES_IV).encrypt(pad(raw, AES.block_size))
+    except Exception:
+        return None
+
+async def join_clan(jwt_token, clan_id, region_hint=None, server_url=None):
+    try:
+        region = (str(region_hint or '').strip() or _get_region_from_jwt(jwt_token)).upper()
+        base_url = _normalize_server_url(server_url or _get_region_url(region), region)
+        payload = _create_clan_payload(clan_id)
+        if not payload:
+            return (False, 'payload build failed')
+        hdrs = {'Expect': '100-continue', 'Authorization': f'Bearer {jwt_token}', 'X-Unity-Version': '2018.4.12f1', 'X-GA': 'v1 1', 'ReleaseVersion': 'OB55', 'Content-Type': 'application/octet-stream', 'User-Agent': 'UnityPlayer/2018.4.12f1 (UnityWebRequest/1.0, libcurl/8.5.0-DEV)', 'Host': base_url.replace('https://', '').split('/')[0], 'Connection': 'Keep-Alive', 'Accept-Encoding': 'gzip'}
+        r = await client.post(base_url.rstrip('/') + '/RequestJoinClan', headers=hdrs, content=payload, timeout=15.0)
+        print_info(f'[CLAN] Join status: {r.status_code} | Region: {region} | Host: {base_url}')
+        if r.status_code == 200:
+            print_success(f'[CLAN] Join request sent for clan {clan_id}')
+            return (True, '')
+        return (False, r.text.strip()[:120])
+    except Exception as e:
+        print_error(f'[CLAN] Join error: {e}')
+        return (False, str(e))
+
+async def _process_social_packet(raw_bytes, account_data, tag='MAIN'):
+    try:
+        hex_data = raw_bytes.hex()
+        candidates = []
+        if len(raw_bytes) >= 6:
+            plen = raw_bytes[4]
+            if 0 < plen <= len(raw_bytes) - 5:
+                try:
+                    inner = bytes(raw_bytes[5:5 + plen])
+                    d0 = decode_protobuf_dict_safe(inner) or _wrap_manual(inner)
+                    if d0:
+                        candidates.append((5, d0))
+                except Exception:
+                    pass
+        for off in [5, 6, 10, 8, 12, 4, 0]:
+            if off >= len(hex_data):
+                continue
+            try:
+                inner = bytes.fromhex(hex_data[off:])
+            except Exception:
+                continue
+            decoded = decode_protobuf_dict_safe(inner) or _wrap_manual(inner)
+            if decoded:
+                candidates.append((off, decoded))
+        if not candidates:
+            return
+        candidates.sort(key=lambda x: len(x[1]) if isinstance(x[1], dict) else 0, reverse=True)
+        best_off, decoded = candidates[0]
+
+        def _v(c, k):
+            if not isinstance(c, dict):
+                return None
+            v = c.get(k) if k in c else c.get(str(k))
+            if isinstance(v, dict) and 'data' in v:
+                return v['data']
+            return v
+        f5w = decoded.get('5') or decoded.get(5) if isinstance(decoded, dict) else None
+        f5 = f5w['data'] if isinstance(f5w, dict) and 'data' in f5w else f5w
+        target = None
+        if isinstance(f5, dict):
+            for fk in [1, 2, 3, 4, 6]:
+                c = _v(f5, fk)
+                if c and str(c).isdigit() and (6 <= len(str(c)) <= 15):
+                    target = str(c)
+                    break
+        if not target:
+            return
+        own = str(account_data.get('account_id', '')) if account_data else ''
+        if own and target == own:
+            return
+        if not _accept_friend_request or not account_data:
+            return
+        jwt = account_data.get('token')
+        srv = account_data.get('server_url')
+        rel = account_data.get('release_version')
+        own_id = account_data.get('account_id')
+        if not (jwt and srv and rel and own_id):
+            return
+        url = f"{srv.rstrip('/')}/ConfirmFriendRequest"
+        fields = {'1': int(target), '2': int(own_id)}
+        try:
+            payload = bytes.fromhex(encrypt_api(create_proto(fields).hex()))
+            hdrs = {'authorization': f'Bearer {jwt}', 'host': srv.replace('https://', '').replace('http://', '').split('/')[0], 'x-ga': 'v1 1', 'content-type': 'application/x-www-form-urlencoded', 'accept-encoding': 'deflate, gzip', 'releaseversion': f'{rel}', 'user-agent': 'UnityPlayer/2022.3.47f1', 'accept': '*/*', 'x-unity-version': '2022.3.47f1'}
+            r = await client.post(url, headers=hdrs, content=payload, timeout=8.0)
+            if r.status_code == 200 and len(r.content) > 0:
+                print_success(f'[FRIEND-{tag}]  {target}')
+        except Exception:
+            pass
+    except Exception:
+        pass
+
+def _wrap_manual(inner):
+    try:
+        alt = _decode_proto_manual(inner)
+        if alt and len(alt) > 0:
+            return {str(k): {'data': v} for k, v in alt.items()}
+    except Exception:
+        pass
+    return None
+
+def _raw_fields_multi(data: bytes) -> dict:
+    out = {}
+    offset = 0
+    data_len = len(data)
+    while offset < data_len:
+        header = 0
+        shift = 0
+        while offset < data_len:
+            b = data[offset]
+            offset += 1
+            header |= (b & 127) << shift
+            if not b & 128:
+                break
+            shift += 7
+            if shift > 28:
+                break
+        if header == 0:
+            break
+        fn = header >> 3
+        wt = header & 7
+        if wt == 0:
+            v = 0
+            shift = 0
+            while offset < data_len:
+                b = data[offset]
+                offset += 1
+                v |= (b & 127) << shift
+                if not b & 128:
+                    break
+                shift += 7
+        elif wt == 2:
+            ln = 0
+            shift = 0
+            while offset < data_len:
+                b = data[offset]
+                offset += 1
+                ln |= (b & 127) << shift
+                if not b & 128:
+                    break
+                shift += 7
+            if ln > data_len - offset:
+                break
+            v = bytes(data[offset:offset + ln])
+            offset += ln
+        elif wt == 5:
+            v = bytes(data[offset:offset + 4])
+            offset += 4
+        elif wt == 1:
+            v = bytes(data[offset:offset + 8])
+            offset += 8
+        else:
+            break
+        out.setdefault(fn, []).append(v)
+    return out
+
+def _parse_team_roster(inner: bytes):
+    team_code = None
+    uids = set()
+    try:
+        top = _raw_fields_multi(inner)
+        subcmd = top.get(4, [None])[0]
+        team_objs = []
+        for f5 in top.get(5, []):
+            if not isinstance(f5, (bytes, bytearray)):
+                continue
+            mf = _raw_fields_multi(bytes(f5))
+            team_objs.append(mf)
+            for f1 in mf.get(1, []):
+                if isinstance(f1, (bytes, bytearray)):
+                    sub_f1 = _raw_fields_multi(bytes(f1))
+                    if subcmd == 12:
+                        for v in sub_f1.get(1, []):
+                            if isinstance(v, int) and v > 100000:
+                                uids.add(str(v))
+                    else:
+                        team_objs.append(sub_f1)
+        for obj in team_objs:
+            for code_b in obj.get(11, []):
+                if isinstance(code_b, (bytes, bytearray)):
+                    s = bytes(code_b).decode('utf-8', 'ignore').strip()
+                    if s.isdigit() and len(s) == 7:
+                        team_code = s
+            for m in obj.get(6, []):
+                if isinstance(m, (bytes, bytearray)):
+                    mm = _raw_fields_multi(bytes(m))
+                    for v in mm.get(1, []):
+                        if isinstance(v, int) and v > 100000:
+                            uids.add(str(v))
+                            break
+    except Exception:
+        pass
+    return (team_code, uids)
+
+async def _handle_team_invite(hex_data, pl, uid_str, current_account_data, current_key, current_iv, writer, ts=None):
+    ts = ts or _team_state
+    try:
+        if DEBUG_TEAM_PACKETS:
+            print_info(f'[TEAM-IN {uid_str}] len={pl} hex={hex_data[:80]}')
+        try:
+            for _roff in (10, 8, 6):
+                if len(hex_data) <= _roff + 8:
+                    continue
+                try:
+                    _tc, _uids = _parse_team_roster(bytes.fromhex(hex_data[_roff:]))
+                except Exception:
+                    continue
+                if _tc:
+                    async with ts['lock']:
+                        if not ts.get('team_code'):
+                            ts['team_code'] = _tc
+                for _u in _uids:
+                    await _team_member_join(_u, ts=ts, confirmed=True)
+                if _tc or _uids:
+                    break
+        except Exception:
+            pass
+        candidates = []
+        for off in [10, 8, 6, 12, 14, 4, 16, 0, 20, 2]:
+            if off >= len(hex_data) or len(hex_data) - off < 4:
+                continue
+            try:
+                inner = bytes.fromhex(hex_data[off:])
+            except Exception:
+                continue
+            alt = _decode_proto_manual(inner)
+            if alt and len(alt) >= 2:
+                candidates.append((off, 'manual', {str(k): {'data': v} for k, v in alt.items()}))
+                break
+            dec = decode_protobuf_dict_safe(inner)
+            if dec and isinstance(dec, dict) and (len(dec) > 0):
+                candidates.append((off, 'parser', dec))
+                if len(dec) >= 2:
+                    break
+        if not candidates:
+            return False
+        candidates.sort(key=lambda x: len(x[2]) if isinstance(x[2], dict) else 0, reverse=True)
+        best_off, decoder, dec = candidates[0]
+        if DEBUG_TEAM_PACKETS:
+            print_info(f'[TEAM-IN {uid_str}] decoded@{best_off}/{decoder} fields={list(dec.keys())[:20]}')
+
+        def _unwrap(d, keys):
+            if not isinstance(d, dict):
+                return None
+            for k in keys:
+                v = d.get(k) if k in d else d.get(str(k))
+                if isinstance(v, dict) and 'data' in v:
+                    return v['data']
+                if isinstance(v, dict):
+                    return v
+            return None
+        target_dict = None
+        for kp in [['5'], ['4'], ['6'], ['2'], ['1']]:
+            u = _unwrap(dec, kp)
+            if isinstance(u, dict) and len(u) >= 3:
+                target_dict = u
+                if DEBUG_TEAM_PACKETS:
+                    print_info(f'[TEAM-IN {uid_str}] nested@{kp[0]}')
+                break
+        if target_dict is None:
+            target_dict = dec
+
+        def _g(d, k):
+            if not isinstance(d, dict):
+                return None
+            v = d.get(k) if k in d else d.get(str(k))
+            if isinstance(v, dict) and 'data' in v:
+                return v['data']
+            if isinstance(v, dict):
+                for kk in ['1', '2', '3', '4', '5', '6', '7', '8']:
+                    vv = v.get(kk) if kk in v else v.get(int(kk))
+                    if isinstance(vv, dict) and 'data' in vv:
+                        return vv['data']
+            return v
+        async with ts['members_lock']:
+            confirmed_in_team = uid_str in ts.get('confirmed_members', set())
+
+        def _is_valid_group_id(val):
+            if not isinstance(val, str):
+                return False
+            s = val.strip()
+            if not 16 <= len(s) <= 48:
+                return False
+            if s.startswith(('a_', 'http', 'OB', 'IDC', 'com.')):
+                return False
+            return True
+        group_id = None
+        for k in list(target_dict.keys()):
+            c = _g(target_dict, k)
+            if _is_valid_group_id(c):
+                group_id = c
+                if DEBUG_TEAM_PACKETS or not confirmed_in_team:
+                    print_success(f'[TEAM-IN {uid_str}]  group_id@f{k}: {c[:24]}...')
+                break
+        if not group_id:
+            for k in list(dec.keys()):
+                c = _g(dec, k)
+                if _is_valid_group_id(c):
+                    group_id = c
+                    if DEBUG_TEAM_PACKETS or not confirmed_in_team:
+                        print_success(f'[TEAM-IN {uid_str}]  group_id@root.f{k}: {c[:24]}...')
+                    break
+        all_f = list(target_dict.keys()) + list(dec.keys())
+        tc = None
+        for k in all_f:
+            c = _g(target_dict, k) or _g(dec, k)
+            if c and str(c).isdigit() and (len(str(c)) == 7):
+                tc = str(c)
+                break
+        if tc:
+            async with ts['lock']:
+                prev_tc = ts.get('team_code')
+                ts['team_code'] = tc
+            if prev_tc != tc or DEBUG_TEAM_PACKETS:
+                print_success(f'[TEAM-IN {uid_str}]  Team Code: {tc}')
+        own_acc = str(current_account_data.get('account_id')) if current_account_data else None
+        async with ts['lock']:
+            known_peers = set(ts.get('peers', {}).keys()) | set(ts.get('known_uids', set()))
+            ldr_uid = ts.get('leader_uid')
+        inviter = None
+        candidates_uid = []
+        for k in all_f:
+            c = _g(target_dict, k) or _g(dec, k)
+            cs = str(c) if c is not None else ''
+            if cs.isdigit() and 8 <= len(cs) <= 15 and (cs != uid_str) and (cs != own_acc) and (cs != tc):
+                candidates_uid.append(cs)
+        if ldr_uid and ldr_uid in candidates_uid:
+            inviter = ldr_uid
+        else:
+            for cs in candidates_uid:
+                if cs in known_peers:
+                    inviter = cs
+                    break
+        if not inviter and ldr_uid and (ldr_uid != uid_str):
+            inviter = ldr_uid
+        elif not inviter and candidates_uid:
+            inviter = candidates_uid[0]
+        is_member = ldr_uid != uid_str
+        if inviter and group_id and is_member:
+            if confirmed_in_team:
+                return True
+            cur_ep = int(ts.get('epoch', 0))
+            last_map = ts.setdefault('last_accept', {})
+            prev_ts = last_map.get((uid_str, cur_ep, group_id), 0.0)
+            if time.time() - prev_ts < 2.5:
+                return True
+            last_map[uid_str, cur_ep, group_id] = time.time()
+            print_success(f'[TEAM-IN {uid_str}]  ACCEPT: inviter={inviter} group={group_id[:16]}...')
+            accepted = False
+            _reg = str(current_account_data.get('region', 'BD')) if isinstance(current_account_data, dict) else 'BD'
+            _gv = str(current_account_data.get('client_version', '1.132.21')) if isinstance(current_account_data, dict) else '1.132.21'
+            for attempt in range(3):
+                try:
+                    acc = accept_team_invite(int(inviter), group_id, current_key, current_iv, region=_reg, game_version=_gv)
+                    if writer and (not writer.is_closing()):
+                        writer.write(acc)
+                        await writer.drain()
+                        try:
+                            own_id = current_account_data.get('account_id', uid_str) if isinstance(current_account_data, dict) else uid_str
+                            rdy = ready_for_game(int(own_id), current_key, current_iv, region=_reg)
+                            writer.write(rdy)
+                            await writer.drain()
+                        except Exception:
+                            pass
+                        print_success(f'[SQUAD] {uid_str} accepted invite')
+                        accepted = True
+                        break
+                except Exception as e:
+                    print_warning(f'[SQUAD] {uid_str} accept err #{attempt + 1}: {e}')
+                await asyncio.sleep(0.1)
+            if accepted:
+                await _team_member_join(uid_str, ts=ts, confirmed=False)
+            return True
+        return False
+    except Exception as e:
+        print_warning(f'[TEAM-IN {uid_str}] error: {e}')
+        return False
+
+async def _close_writer_fast(writer):
+    if not writer:
+        return
+    try:
+        writer.close()
+        await asyncio.wait_for(writer.wait_closed(), timeout=0.35)
+    except Exception:
+        pass
+
+async def functional_battle_royale(addrs, starter_packet, account_region, client_version, key, iv, account_id='', account_data=None, account_level=2, max_reconnects=10, group_id=None):
+    ts = _get_team_state(group_id)
+    reconnects = 0
+    if not addrs or ':' not in str(addrs):
+        addrs = '202.81.106.94:39699'
+    ip, port = addrs.split(':')
+    play_matches: List[asyncio.Task] = []
+    no_response_count = 0
+    search_attempts = 0
+    last_start_time = 0.0
+    uid_str = str(account_id)
+    current_level = int(account_level or 2)
+    consecutive_parse_failures = 0
+    current_token = starter_packet
+    current_key = key
+    current_iv = iv
+    current_account_data = account_data
+    reconnect_count_total = 0
+    region_index = 0
+    current_search_region = str(account_region or 'BD').upper()
+    _writer_ref = {'w': None}
+    _team_active = {'flag': True}
+    _search_started_at = {'t': None}
+    session_loaded_at = time.time()
+    instant_drops = 0
+    conn_opened_at = 0.0
+    _tcp_pkt_cache = None
+    _tcp_pkt_bytes = bytes.fromhex(current_token) if current_token else b''
+
+    _last_pm_refresh = {'t': 0.0}
+
+    async def trigger_post_match_refresh():
+        try:
+            now_r = time.time()
+            if now_r - _last_pm_refresh['t'] < 15.0:
+                return
+            _last_pm_refresh['t'] = now_r
+            await asyncio.sleep(4.0)
+            cd = bot_state.account_credentials.get(uid_str)
+            if cd:
+                await refresh_account_profile(cd)
+            cb = getattr(bot_state, 'on_match_complete_cb', None)
+            if cb:
+                try:
+                    await cb(uid_str)
+                except Exception:
+                    pass
+        except Exception:
+            pass
+
+    async def _team_coordinator(my_epoch: int):
+        try:
+            wait_log_at = time.time()
+            while _team_active['flag']:
+                if bot_state.is_paused(uid_str) or ts.get('epoch') != my_epoch:
+                    return
+                async with ts['lock']:
+                    n = len(ts['peers'])
+                    is_leader = ts['leader_uid'] == uid_str
+                if is_leader and n >= TEAM_BOTS:
+                    await asyncio.sleep(0.1)
+                    async with ts['lock']:
+                        n = len(ts['peers'])
+                        is_leader = ts['leader_uid'] == uid_str
+                    if is_leader and n >= TEAM_BOTS:
+                        break
+                elif is_leader and time.time() - wait_log_at >= 15.0:
+                    print_info(f'[SQUAD] Waiting for full squad ({n}/{TEAM_BOTS} online) before creating team...')
+                    wait_log_at = time.time()
+                await asyncio.sleep(0.05 if is_leader else 0.1)
+            if not _team_active['flag'] or ts.get('epoch') != my_epoch:
+                return
+            hold_logged = False
+            while MAX_CONCURRENT_MATCHES > 0 and _team_active['flag'] and (ts.get('epoch') == my_epoch):
+                if bot_state.is_paused(uid_str):
+                    return
+                async with ts['lock']:
+                    is_leader = ts['leader_uid'] == uid_str
+                if not is_leader:
+                    await asyncio.sleep(1.5)
+                    continue
+                _am = await _get_match_count(uid_str)
+                if _am < MAX_CONCURRENT_MATCHES:
+                    sync_wait_end = time.time() + 4.0
+                    while _team_active['flag'] and ts.get('epoch') == my_epoch and (time.time() < sync_wait_end):
+                        async with ts['lock']:
+                            peer_ids = [p for p in ts['peers'].keys() if p != uid_str]
+                        if not peer_ids:
+                            break
+                        all_peers_ready = True
+                        for _p in peer_ids:
+                            if await _get_match_count(_p) >= MAX_CONCURRENT_MATCHES:
+                                all_peers_ready = False
+                                break
+                        if all_peers_ready:
+                            break
+                        await asyncio.sleep(0.4)
+                    break
+                if not hold_logged:
+                    print_info(f'[SQUAD] {uid_str} holding at {_am}/{MAX_CONCURRENT_MATCHES} live matches')
+                    hold_logged = True
+                await asyncio.sleep(2.0)
+            if not _team_active['flag'] or ts.get('epoch') != my_epoch:
+                return
+            async with ts['lock']:
+                n = len(ts['peers'])
+                if ts['leader_uid'] != uid_str or n < TEAM_BOTS:
+                    return
+            await asyncio.sleep(TEAM_READY_DELAY)
+            print_info(f'[SQUAD] Forming team ({n}/{TEAM_BOTS} online) · Leader: {uid_str}')
+            async with ts['lock']:
+                ts['team_code'] = None
+                ts['pk_code'] = None
+                ts['searching'] = False
+                ts['search_started_at'] = None
+                ts['last_accept'] = {}
+            own_id_num = None
+            if current_account_data:
+                own_id_num = current_account_data.get('account_id')
+            if not own_id_num:
+                try:
+                    own_id_num = int(uid_str)
+                except Exception:
+                    own_id_num = 0
+            try:
+                pkt = create_team(current_key, current_iv, region=account_region, game_version=client_version)
+                if _writer_ref['w'] and (not _writer_ref['w'].is_closing()):
+                    _writer_ref['w'].write(pkt)
+                    await _writer_ref['w'].drain()
+                    await _team_member_reset(keep_leader=False, ts=ts)
+                    await _team_member_join(uid_str, ts=ts, confirmed=True)
+            except Exception as e:
+                print_error(f'[SQUAD] create_team error: {e}')
+            _cw_deadline = time.time() + 1.0
+            await asyncio.sleep(0.15)
+            while time.time() < _cw_deadline:
+                if not _team_active['flag'] or ts.get('epoch') != my_epoch:
+                    break
+                async with ts['lock']:
+                    if ts.get('team_code'):
+                        break
+                await asyncio.sleep(0.05)
+            heartbeat_stop = asyncio.Event()
+            ready_ev = asyncio.Event()
+            ts['ready_event'] = ready_ev
+
+            async def heartbeat_loop():
+                while not heartbeat_stop.is_set():
+                    try:
+                        if _writer_ref['w'] and (not _writer_ref['w'].is_closing()):
+                            pkt = team_fresh(int(own_id_num), current_key, current_iv, region=account_region)
+                            _writer_ref['w'].write(pkt)
+                            await _writer_ref['w'].drain()
+                    except Exception:
+                        pass
+                    try:
+                        await asyncio.wait_for(heartbeat_stop.wait(), timeout=TEAM_HEARTBEAT_INTERVAL)
+                    except asyncio.TimeoutError:
+                        pass
+            hb_task = asyncio.create_task(heartbeat_loop())
+            invite_start = time.time()
+            cycle = 0
+            while time.time() - invite_start < TEAM_INVITE_MAX_TIME:
+                if not _team_active['flag'] or ts.get('epoch') != my_epoch or bot_state.is_paused(uid_str):
+                    break
+                cnt = await _team_member_count(ts=ts)
+                if cnt >= TEAM_SIZE:
+                    print_success(f'[SQUAD] Full team ({cnt}/{TEAM_SIZE}) ready!')
+                    break
+                async with ts['lock']:
+                    live_peers = dict(ts['peers'])
+                invite_targets = []
+                for peer_uid, info in live_peers.items():
+                    if peer_uid == uid_str:
+                        continue
+                    pa = None
+                    try:
+                        pa = info['data'].get('account_id')
+                    except Exception:
+                        pass
+                    invite_targets.append(int(pa or peer_uid))
+                if USER_GAME_UID:
+                    invite_targets.append(int(USER_GAME_UID))
+                cycle += 1
+                sent_any = False
+                for tuid in invite_targets:
+                    async with ts['members_lock']:
+                        joined = str(tuid) in ts.get('confirmed_members', set()) or (str(tuid) in ts['members'] and cycle == 1)
+                    if joined:
+                        continue
+                    try:
+                        inv = invite_player_in_team(tuid, current_key, current_iv, region=account_region)
+                        if _writer_ref['w'] and (not _writer_ref['w'].is_closing()):
+                            _writer_ref['w'].write(inv)
+                            await _writer_ref['w'].drain()
+                            sent_any = True
+                    except Exception as e:
+                        if DEBUG_TEAM_PACKETS:
+                            print_warning(f'[SQUAD] invite err: {e}')
+                    await asyncio.sleep(0.02)
+                if sent_any and (cycle == 1 or cycle % 4 == 0):
+                    print_info(f'[SQUAD] Sent invites -> {cnt}/{TEAM_SIZE} joined (cycle #{cycle})')
+                try:
+                    await asyncio.wait_for(ready_ev.wait(), timeout=TEAM_INVITE_CYCLE_WAIT)
+                except asyncio.TimeoutError:
+                    pass
+                if heartbeat_stop.is_set():
+                    break
+            final_cnt = await _team_member_count(ts=ts)
+            heartbeat_stop.set()
+            try:
+                hb_task.cancel()
+                await asyncio.gather(hb_task, return_exceptions=True)
+            except Exception:
+                pass
+            if final_cnt < TEAM_SIZE:
+                if _team_active['flag'] and ts.get('epoch') == my_epoch:
+                    await _trigger_squad_restart(ts, f'Incomplete squad ({final_cnt}/{TEAM_SIZE}) -> auto-rebuilding team')
+                return
+            await asyncio.sleep(TEAM_FINAL_WAIT)
+            search_logged = False
+            incomplete_since = None
+            last_start_sent_at = 0.0
+            while _team_active['flag'] and ts.get('epoch') == my_epoch:
+                try:
+                    if bot_state.is_paused(uid_str):
+                        break
+                    if MAX_CONCURRENT_MATCHES > 0 and await _get_match_count(uid_str) >= MAX_CONCURRENT_MATCHES:
+                        _search_started_at['t'] = None
+                        search_logged = False
+                        last_start_sent_at = 0.0
+                        await asyncio.sleep(1.0)
+                        continue
+                    async with ts['lock']:
+                        if ts['leader_uid'] != uid_str:
+                            break
+                    _tcnt = await _team_member_count(ts=ts)
+                    if _tcnt < TEAM_SIZE:
+                        if incomplete_since is None:
+                            incomplete_since = time.time()
+                        elif time.time() - incomplete_since >= 2.0:
+                            await _trigger_squad_restart(ts, f'Member dropped ({_tcnt}/{TEAM_SIZE}) -> auto-rebuilding team')
+                            break
+                        await asyncio.sleep(0.5)
+                        continue
+                    incomplete_since = None
+                    now_t = time.time()
+                    if not ts.get('searching') or now_t - last_start_sent_at >= 12.0:
+                        oid = current_account_data.get('account_id', own_id_num) if current_account_data else own_id_num
+                        try:
+                            rdy = ready_for_game(int(oid), current_key, current_iv, region=account_region)
+                            if _writer_ref['w'] and (not _writer_ref['w'].is_closing()):
+                                _writer_ref['w'].write(rdy)
+                                await _writer_ref['w'].drain()
+                        except Exception as e:
+                            if DEBUG_TEAM_PACKETS:
+                                print_warning(f'[SQUAD] ready err: {e}')
+                        await asyncio.sleep(0.15)
+                        if await _team_member_count(ts=ts) < TEAM_SIZE:
+                            continue
+                        sm = start_match_team(int(oid), current_key, current_iv, region=account_region)
+                        if _writer_ref['w'] and (not _writer_ref['w'].is_closing()):
+                            _writer_ref['w'].write(sm)
+                            await _writer_ref['w'].drain()
+                            last_start_sent_at = time.time()
+                            now_s = asyncio.get_running_loop().time()
+                            if _search_started_at['t'] is None:
+                                _search_started_at['t'] = now_s
+                            async with ts['lock']:
+                                ts['searching'] = True
+                                if ts.get('search_started_at') is None:
+                                    ts['search_started_at'] = now_s
+                            if not search_logged:
+                                print_info(f'[SEARCH] Searching BR Ranked match ({current_search_region}, 4/4 squad, {int(MATCH_SEARCH_TIMEOUT)}s timeout)...')
+                                search_logged = True
+                            try:
+                                for _puid in list(ts['peers'].keys()):
+                                    _pam = await _get_match_count(_puid)
+                                    if MAX_CONCURRENT_MATCHES <= 0 or _pam < MAX_CONCURRENT_MATCHES:
+                                        bot_state.update_status(_puid, 'SEARCHING', _pam)
+                            except Exception:
+                                pass
+                except Exception as e:
+                    if DEBUG_TEAM_PACKETS:
+                        print_warning(f'[SQUAD] start err: {e}')
+                await asyncio.sleep(0.5)
+        except asyncio.CancelledError:
+            raise
+        except Exception as e:
+            print_error(f'[SQUAD] coordinator error: {e}')
+
+    async def _member_match_trigger(my_epoch: int):
+        try:
+            await asyncio.sleep(TEAM_READY_DELAY + TEAM_MEMBER_START_DELAY)
+            while _team_active['flag'] and ts.get('epoch') == my_epoch:
+                async with ts['lock']:
+                    is_ldr = ts['leader_uid'] == uid_str
+                _am = await _get_match_count(uid_str)
+                if not is_ldr and (MAX_CONCURRENT_MATCHES <= 0 or _am < MAX_CONCURRENT_MATCHES):
+                    break
+                await asyncio.sleep(0.2 if is_ldr else 0.3)
+            if not _team_active['flag'] or ts.get('epoch') != my_epoch:
+                return
+            my_id = current_account_data.get('account_id', uid_str) if current_account_data else uid_str
+            last_ready_sent_at = 0.0
+            while _team_active['flag'] and ts.get('epoch') == my_epoch:
+                try:
+                    if bot_state.is_paused(uid_str):
+                        break
+                    async with ts['lock']:
+                        if ts['leader_uid'] == uid_str:
+                            await asyncio.sleep(0.5)
+                            continue
+                    if MAX_CONCURRENT_MATCHES > 0 and await _get_match_count(uid_str) >= MAX_CONCURRENT_MATCHES:
+                        _search_started_at['t'] = None
+                        last_ready_sent_at = 0.0
+                        await asyncio.sleep(0.5)
+                        continue
+                    if await _team_member_count(ts=ts) < TEAM_SIZE:
+                        last_ready_sent_at = 0.0
+                        await asyncio.sleep(0.25)
+                        continue
+                    now_m = time.time()
+                    if not ts.get('searching') and last_ready_sent_at == 0.0 or now_m - last_ready_sent_at >= 12.0:
+                        if _writer_ref['w'] and (not _writer_ref['w'].is_closing()):
+                            try:
+                                rdy = ready_for_game(int(my_id), current_key, current_iv, region=account_region)
+                                _writer_ref['w'].write(rdy)
+                                await _writer_ref['w'].drain()
+                                last_ready_sent_at = now_m
+                                if ts.get('searching') and ts.get('search_started_at'):
+                                    _search_started_at['t'] = ts.get('search_started_at')
+                                try:
+                                    bot_state.update_status(uid_str, 'SEARCHING', await _get_match_count(uid_str))
+                                except Exception:
+                                    pass
+                            except Exception as e:
+                                if DEBUG_TEAM_PACKETS:
+                                    print_warning(f'[SQUAD] member ready err: {e}')
+                except Exception:
+                    pass
+                await asyncio.sleep(0.5)
+        except asyncio.CancelledError:
+            raise
+        except Exception:
+            pass
+    try:
+        while True:
+            writer = None
+            gateway_ping_task = None
+            team_coord_task = None
+            member_trigger_task = None
+            try:
+                if bot_state.is_paused(uid_str):
+                    try:
+                        bot_state.update_status(uid_str, 'PAUSED', await _get_match_count(uid_str))
+                    except Exception:
+                        pass
+                    await asyncio.sleep(2.0)
+                    continue
+                if current_account_data:
+                    fresh = None
+                    lookup_uid = str(current_account_data.get('auth_uid') or current_account_data.get('uid') or '')
+                    if lookup_uid:
+                        fresh = cache_get(lookup_uid)
+                    if not fresh and current_account_data.get('auth_token'):
+                        fresh = cache_get(f"tok_{current_account_data['auth_token'][:20]}")
+                    if not fresh and current_account_data.get('account_id'):
+                        fresh = cache_get(str(current_account_data['account_id']))
+                    if fresh:
+                        if time.time() - session_loaded_at >= TOKEN_CACHE_TTL:
+                            print_warning(f'[FUNC] Session age >{TOKEN_CACHE_TTL}s for {uid_str} -> forcing fresh MajorLogin')
+                            try:
+                                if current_account_data.get('auth_uid'):
+                                    cache_invalidate(str(current_account_data['auth_uid']))
+                                if current_account_data.get('auth_token'):
+                                    cache_invalidate(f"tok_{current_account_data['auth_token'][:20]}")
+                                if current_account_data.get('account_id'):
+                                    cache_invalidate(str(current_account_data['account_id']))
+                            except Exception:
+                                pass
+                            raise ConnectionError('Cache expired')
+                        current_account_data = fresh
+                        if fresh.get('functional_addrs') and ':' in str(fresh['functional_addrs']):
+                            ip, port = str(fresh['functional_addrs']).split(':', 1)
+                        current_key = fresh['aes_ak']
+                        current_iv = fresh['iv_i']
+                        _pkt_k = (str(fresh['account_id']), str(fresh['token']), int(fresh['server_time']), bytes(current_key), bytes(current_iv), str(fresh.get('region', account_region)))
+                        if _tcp_pkt_cache and _tcp_pkt_cache[0] == _pkt_k:
+                            current_token = _tcp_pkt_cache[1]
+                            _tcp_pkt_bytes = _tcp_pkt_cache[2]
+                        else:
+                            current_token = await build_tcp_startup_packet(fresh['account_id'], fresh['token'], fresh['server_time'], current_key, current_iv, region=fresh.get('region', account_region), typ='OnLine')
+                            _tcp_pkt_bytes = bytes.fromhex(current_token)
+                            _tcp_pkt_cache = (_pkt_k, current_token, _tcp_pkt_bytes)
+                        session_loaded_at = time.time()
+                        try:
+                            lv = int(fresh.get('level', current_level) or current_level)
+                            if lv != current_level:
+                                current_level = lv
+                        except Exception:
+                            pass
+                    elif not current_token or (reconnect_count_total > 0 and time.time() - session_loaded_at >= TOKEN_CACHE_TTL):
+                        print_warning(f'[FUNC] Cache miss/expired {uid_str} -> re-login')
+                        try:
+                            if current_account_data.get('auth_uid'):
+                                cache_invalidate(str(current_account_data['auth_uid']))
+                            if current_account_data.get('auth_token'):
+                                cache_invalidate(f"tok_{current_account_data['auth_token'][:20]}")
+                        except Exception:
+                            pass
+                        raise ConnectionError('Cache expired')
+                try:
+                    if uid_str in bot_state.accounts:
+                        ll = int(bot_state.accounts[uid_str].get('level', current_level) or current_level)
+                        if ll != current_level:
+                            print_info(f'[LEVEL] {uid_str}: {current_level} -> {ll}')
+                            current_level = ll
+                except Exception:
+                    pass
+                rip = await resolve_host_cloudflare(ip, fallback_tcp=True)
+                reader, writer = await asyncio.wait_for(asyncio.open_connection(rip, int(port), family=socket.AF_INET), timeout=8.0)
+                conn_opened_at = time.time()
+                _writer_ref['w'] = writer
+                raw_sock = writer.get_extra_info('socket')
+                if raw_sock:
+                    optimize_tcp_socket(raw_sock)
+                await asyncio.sleep(bypass_hello_delay())
+                writer.write(_tcp_pkt_bytes or bytes.fromhex(current_token))
+                await writer.drain()
+                try:
+                    ka = await send_keep_alive(account_region)
+                    if ka and (not writer.is_closing()):
+                        writer.write(ka)
+                        await asyncio.wait_for(writer.drain(), timeout=3)
+                except Exception:
+                    pass
+
+                async def func_gateway_keepalive():
+                    ka_bytes = await send_keep_alive(account_region)
+                    while True:
+                        await asyncio.sleep(bypass_ka_jitter(3.0))
+                        try:
+                            if writer and (not writer.is_closing()):
+                                writer.write(ka_bytes)
+                                await writer.drain()
+                        except Exception:
+                            break
+                gateway_ping_task = asyncio.create_task(func_gateway_keepalive())
+                connection_start_time = asyncio.get_running_loop().time()
+                last_watchdog_check = connection_start_time
+                _search_started_at['t'] = None
+                search_attempts = 0
+                if account_region:
+                    current_search_region = str(account_region).upper()
+                elif reconnect_count_total > 0 and reconnect_count_total % REGION_ROTATE_EVERY_N == 0:
+                    region_index = (region_index + 1) % len(REGION_ROTATION_LIST)
+                    current_search_region = REGION_ROTATION_LIST[region_index]
+                    print_warning(f'[REGION ROTATE] {uid_str} -> {current_search_region}')
+                else:
+                    current_search_region = REGION_ROTATION_LIST[region_index]
+                async with ts['lock']:
+                    my_epoch = int(ts.get('epoch', 0))
+                    ts['peers'][uid_str] = {'writer': writer, 'data': current_account_data, 'key': current_key, 'iv': current_iv}
+                    ts.setdefault('known_uids', set()).add(uid_str)
+                    if len(ts['known_uids']) >= TEAM_BOTS:
+                        ts['fixed_leader'] = min(ts['known_uids'])
+                        ts['leader_uid'] = ts['fixed_leader']
+                    elif ts.get('fixed_leader'):
+                        ts['leader_uid'] = ts['fixed_leader']
+                    elif ts['leader_uid'] is None or uid_str < str(ts['leader_uid']):
+                        ts['leader_uid'] = uid_str
+                print_success(f'[ONLINE] {uid_str} connected (Lv.{current_level} · {current_search_region})')
+                if TEAM_MODE:
+                    team_coord_task = asyncio.create_task(_team_coordinator(my_epoch))
+                    member_trigger_task = asyncio.create_task(_member_match_trigger(my_epoch))
+                else:
+                    await start_game_battle_royale(current_search_region, client_version, writer, current_key, current_iv)
+                    _search_started_at['t'] = asyncio.get_running_loop().time()
+                    print_info(f'[SEARCH] Solo BR Ranked searching ({current_search_region})...')
+                recv_buf = bytearray()
+
+                async def _read_next_frame():
+                    while True:
+                        if len(recv_buf) >= 5:
+                            if recv_buf[1] == 0:
+                                flen = int.from_bytes(recv_buf[2:5], 'big')
+                                total_len = 5 + flen
+                                if 0 < flen <= 65536:
+                                    while len(recv_buf) < total_len:
+                                        more = await asyncio.wait_for(reader.read(8192), timeout=2.0)
+                                        if not more:
+                                            raise ConnectionError('closed')
+                                        recv_buf.extend(more)
+                                    frame = bytes(recv_buf[:total_len])
+                                    del recv_buf[:total_len]
+                                    return frame
+                            frame = bytes(recv_buf)
+                            recv_buf.clear()
+                            return frame
+                        if recv_buf:
+                            try:
+                                more = await asyncio.wait_for(reader.read(8192), timeout=0.15)
+                                if not more:
+                                    raise ConnectionError('closed')
+                                recv_buf.extend(more)
+                                continue
+                            except asyncio.TimeoutError:
+                                frame = bytes(recv_buf)
+                                recv_buf.clear()
+                                return frame
+                        chunk = await asyncio.wait_for(reader.read(8192), timeout=1.0)
+                        if not chunk:
+                            raise ConnectionError('closed')
+                        recv_buf.extend(chunk)
+                while True:
+                    if TEAM_MODE and int(ts.get('epoch', 0)) != my_epoch:
+                        raise ConnectionError('Squad cycle restart')
+                    play_matches[:] = [m for m in play_matches if not m.done()]
+                    active = await _get_match_count(uid_str)
+                    if bot_state.is_paused(uid_str):
+                        try:
+                            bot_state.update_status(uid_str, 'PAUSED', active)
+                        except Exception:
+                            pass
+                        await asyncio.sleep(1.0)
+                        last_watchdog_check = asyncio.get_running_loop().time()
+                        no_response_count = 0
+                        continue
+                    holding_max = MAX_CONCURRENT_MATCHES > 0 and active >= MAX_CONCURRENT_MATCHES
+                    forming_team = TEAM_MODE and await _team_member_count(ts=ts) < TEAM_SIZE
+                    if TEAM_MODE and (not forming_team) and ts.get('searching') and (_search_started_at['t'] is None):
+                        _search_started_at['t'] = ts.get('search_started_at') or asyncio.get_running_loop().time()
+                    if holding_max:
+                        st_label = 'IN_MATCH'
+                    elif _search_started_at['t'] is not None or (TEAM_MODE and ts.get('searching') and (not forming_team)):
+                        st_label = 'SEARCHING'
+                    elif active > 0:
+                        st_label = 'IN_MATCH'
+                    elif TEAM_MODE and forming_team:
+                        st_label = 'IN_TEAM'
+                    else:
+                        st_label = 'ONLINE'
+                    try:
+                        bot_state.update_status(uid_str, st_label, active)
+                    except Exception:
+                        pass
+                    now = asyncio.get_running_loop().time()
+                    any_peer_holding = False
+                    if MAX_CONCURRENT_MATCHES > 0 and TEAM_MODE and (forming_team or _search_started_at['t'] is None) and (not holding_max):
+                        try:
+                            async with ts['lock']:
+                                _pids = list(ts['peers'].keys())
+                            for _pid in _pids:
+                                if await _get_match_count(_pid) >= MAX_CONCURRENT_MATCHES:
+                                    any_peer_holding = True
+                                    break
+                        except Exception:
+                            pass
+                    waiting_peers = TEAM_MODE and len(ts['peers']) < TEAM_BOTS
+                    if holding_max or any_peer_holding or waiting_peers:
+                        connection_start_time = now
+                        last_watchdog_check = now
+                        no_response_count = 0
+                    elif forming_team or _search_started_at['t'] is None:
+                        no_response_count = 0
+                        if now - connection_start_time >= MATCH_SEARCH_TIMEOUT + 30.0:
+                            await _trigger_squad_restart(ts, f'Team wait >{int(MATCH_SEARCH_TIMEOUT + 30)}s -> restarting squad')
+                            raise ConnectionError('Team wait restart')
+                    elif now - last_watchdog_check >= MATCH_WATCHDOG_CHECK:
+                        last_watchdog_check = now
+                        search_attempts += 1
+                        s_start = ts.get('search_started_at') if TEAM_MODE and ts.get('searching') else _search_started_at['t']
+                        sd = now - s_start if s_start is not None else 0.0
+                        is_leader_now = not TEAM_MODE or ts.get('leader_uid') == uid_str
+                        if sd >= MATCH_SEARCH_TIMEOUT and is_leader_now:
+                            print_info(f'[SEARCH] Still searching {int(sd)}s / {int(MATCH_SEARCH_TIMEOUT)}s...')
+                        if is_leader_now and (sd >= MATCH_SEARCH_TIMEOUT or search_attempts >= MAX_SEARCH_ATTEMPTS) or (not is_leader_now and sd >= MATCH_SEARCH_TIMEOUT + 15.0):
+                            async with ts['lock']:
+                                ts['consecutive_search_timeouts'] = int(ts.get('consecutive_search_timeouts', 0)) + 1
+                                c_timeouts = ts['consecutive_search_timeouts']
+                            if c_timeouts >= 2:
+                                print_warning(f'[SEARCH] {c_timeouts}x search timeouts -> refreshing login session for squad')
+                                async with ts['lock']:
+                                    ts['consecutive_search_timeouts'] = 0
+                                    for _pinfo in ts['peers'].values():
+                                        _pd = _pinfo.get('data') or {}
+                                        for _ck in (_pd.get('auth_uid'), _pd.get('account_id')):
+                                            if _ck:
+                                                cache_invalidate(str(_ck))
+                                if current_account_data:
+                                    for _ck in (current_account_data.get('auth_uid'), current_account_data.get('account_id')):
+                                        if _ck:
+                                            cache_invalidate(str(_ck))
+                                await _trigger_squad_restart(ts, f'No match in {int(MATCH_SEARCH_TIMEOUT)}s x{c_timeouts} -> refreshing session')
+                                raise ConnectionError('Cache expired')
+                            await _trigger_squad_restart(ts, f'No match in {int(MATCH_SEARCH_TIMEOUT)}s -> restarting search')
+                            raise ConnectionError('Search timeout 90s - restart')
+                    try:
+                        data = await _read_next_frame()
+                    except asyncio.TimeoutError:
+                        if not holding_max and (not forming_team) and (_search_started_at['t'] is not None):
+                            no_response_count += 1
+                            if TEAM_MODE:
+                                if no_response_count > max(30, int(TEAM_IDLE_ITERS_TEAM * 0.3)):
+                                    raise ConnectionError('Team idle timeout')
+                            elif no_response_count > 36:
+                                raise ConnectionError('idle')
+                        continue
+                    if not data:
+                        raise ConnectionError('closed')
+                    hex_data = data.hex()
+                    pl = len(data)
+                    no_response_count = 0
+                    if DEBUG_TEAM_PACKETS and (not hex_data.startswith('0300')) and (not hex_data.startswith('0600')):
+                        print_info(f'[RAW-IN {uid_str}] len={pl} prefix={hex_data[:24]}')
+                    if hex_data.startswith('0600') and pl > 20:
+                        await _process_social_packet(data, current_account_data, tag='MAIN')
+                        continue
+                    if hex_data.startswith('05') and pl > 10:
+                        await _handle_team_invite(hex_data, pl, uid_str, current_account_data, current_key, current_iv, writer, ts=ts)
+                        continue
+                    if hex_data.startswith('0300') and 10 < pl < 30:
+                        continue
+                    if hex_data.startswith('0300') and pl >= 150:
+                        print_success(f'[MATCH FOUND] {uid_str} ({current_search_region}) -> connecting UDP...')
+                        async with ts['lock']:
+                            ts['searching'] = False
+                            ts['search_started_at'] = None
+                            ts['consecutive_search_timeouts'] = 0
+                        _search_started_at['t'] = None
+                        for tk in (team_coord_task, member_trigger_task):
+                            if tk and (not tk.done()):
+                                tk.cancel()
+                        team_coord_task = None
+                        member_trigger_task = None
+                        _team_active['flag'] = False
+                        try:
+                            res = {}
+                            try:
+                                res = decode_protobuf_dict_safe(hex_data[10:])
+                            except Exception:
+                                res = {}
+                            if not isinstance(res, dict) or ('5' not in res and '42' not in res):
+                                for _moff in (10, 8, 6, 12, 4, 0):
+                                    if _moff >= len(hex_data):
+                                        continue
+                                    try:
+                                        _cand = decode_protobuf_dict_safe(hex_data[_moff:])
+                                        if not (isinstance(_cand, dict) and ('5' in _cand or '42' in _cand)):
+                                            _cand = _recursive_dict(Parser().parse(hex_data[_moff:]))
+                                        if isinstance(_cand, dict) and ('5' in _cand or '42' in _cand):
+                                            res = _cand
+                                            break
+                                    except Exception:
+                                        pass
+                            token = udp_key = match_code = server_ip_port = None
+                            match_account_id = block_val = None
+                            if '42' in res and 'data' in res['42']:
+                                match_code = res['42']['data']
+                            if '5' in res and 'data' in res['5']:
+                                r5 = res['5']['data']
+                                server_ip_port = r5.get('2', {}).get('data')
+                                udp_key = r5.get('3', {}).get('data')
+                                token = r5.get('4', {}).get('data')
+                                if '42' in r5:
+                                    match_code = r5['42']['data']
+                            if '1' in res and 'data' in res['1']:
+                                match_account_id = res['1']['data']
+                            if '5' in res and 'data' in res['5']:
+                                block_val = res['5']['data'].get('1', {}).get('data')
+                            effective = match_account_id or account_id or 'BD_BOT'
+                            if token and udp_key and match_code and server_ip_port:
+                                try:
+                                    async with ts['lock']:
+                                        ts['pk_code'] = str(match_code)
+                                        ts['team_code'] = str(match_code)
+                                    if DEBUG_TEAM_PACKETS:
+                                        print_colored(f'[PK] Room={match_code} Server={server_ip_port} Key={udp_key}', Colors.MAGENTA)
+                                except Exception:
+                                    pass
+                                acc_tok = current_account_data.get('access_token', '') if current_account_data else ''
+                                mid, mp = (BR_MODE_ID, BR_MAP_ID)
+                                tag = 'BATTLE_ROYALE'
+                                thunder, sharma = await build_match_startup_packets(token, udp_key, match_code, effective, block_val or 0, server_ip=server_ip_port, region=account_region, client_version=client_version, access_token=acc_tok, mode_id=mid, map_id=mp)
+                                match_index = await _inc_match(uid_str)
+                                try:
+                                    bot_state.increment_match_started()
+                                except Exception:
+                                    pass
+                                new_match = asyncio.create_task(play_game(server_ip_port, thunder, sharma, udp_key, match_code, effective, current_search_region, client_version, current_key, current_iv, match_index=match_index, on_match_complete=trigger_post_match_refresh, bot_uid=uid_str))
+                                register_match_task(uid_str, new_match)
+                                if current_account_data and current_account_data.get('auth_uid'):
+                                    register_match_task(str(current_account_data['auth_uid']), new_match)
+                                play_matches.append(new_match)
+                                consecutive_parse_failures = 0
+                                active_now = match_index
+                                try:
+                                    bot_state.update_status(uid_str, 'IN_MATCH', active_now)
+                                except Exception:
+                                    pass
+                                _mcap = f'{active_now}/{MAX_CONCURRENT_MATCHES}' if MAX_CONCURRENT_MATCHES > 0 else f'{active_now} live'
+                                print_success(f'[MATCH FOUND] {uid_str} ({current_search_region}) -> {server_ip_port} | Match #{match_index} ({_mcap}) · Instant reconnect')
+                                async with ts['lock']:
+                                    ts['peers'].pop(uid_str, None)
+                                await _team_member_leave(uid_str, ts=ts)
+                                await _close_writer_fast(writer)
+                                await asyncio.sleep(NEW_MATCH_DELAY)
+                                reconnects = 0
+                                reconnect_count_total += 1
+                                break
+                            else:
+                                consecutive_parse_failures += 1
+                                print_warning(f'[FUNC] Non-match big pkt #{consecutive_parse_failures}')
+                                if consecutive_parse_failures >= MAX_CONSECUTIVE_PARSE_FAILURES:
+                                    consecutive_parse_failures = 0
+                                await _close_writer_fast(writer)
+                                await asyncio.sleep(NON_MATCH_RECONNECT_DELAY)
+                                break
+                        except Exception as e:
+                            print_error(f'[FUNC] Match parse: {e}')
+                            consecutive_parse_failures += 1
+                            await _close_writer_fast(writer)
+                            await asyncio.sleep(NON_MATCH_RECONNECT_DELAY)
+                            break
+                    if 30 <= pl <= 40:
+                        continue
+            except asyncio.CancelledError:
+                print_warning(f'[FUNC] Cancelled — cancel {len(play_matches)} UDP')
+                for m in play_matches:
+                    if not m.done():
+                        m.cancel()
+                if play_matches:
+                    await asyncio.gather(*play_matches, return_exceptions=True)
+                play_matches.clear()
+                if gateway_ping_task:
+                    gateway_ping_task.cancel()
+                async with ts['lock']:
+                    ts['peers'].pop(uid_str, None)
+                    if not ts.get('fixed_leader') and ts['leader_uid'] == uid_str:
+                        ts['leader_uid'] = min(ts['peers'].keys()) if ts['peers'] else None
+                        if DEBUG_TEAM_PACKETS and ts['leader_uid']:
+                            print_info(f"[TEAM] new leader: {ts['leader_uid']}")
+                await _team_member_leave(uid_str, ts=ts)
+                raise
+            except Exception as e:
+                if gateway_ping_task:
+                    gateway_ping_task.cancel()
+                err_s = str(e)
+                is_clean_restart = 'restart' in err_s.lower() or 'search timeout' in err_s.lower()
+                if not is_clean_restart:
+                    print_warning(f'[RECONNECT] {uid_str}: {err_s}')
+                play_matches[:] = [m for m in play_matches if not m.done()]
+                await _close_writer_fast(writer)
+                if 'Cache expired' in err_s:
+                    print_warning(f'[LOGIN] Refreshing session for {uid_str}')
+                    break
+                if conn_opened_at and time.time() - conn_opened_at < 4.0 and (not is_clean_restart):
+                    instant_drops += 1
+                    if instant_drops >= 3:
+                        print_warning(f'[LOGIN] {uid_str} dropped immediately {instant_drops}x -> invalidating cache & re-logging in')
+                        try:
+                            if current_account_data:
+                                for ck in (current_account_data.get('auth_uid'), current_account_data.get('account_id')):
+                                    if ck:
+                                        cache_invalidate(str(ck))
+                        except Exception:
+                            pass
+                        break
+                elif conn_opened_at and time.time() - conn_opened_at >= 10.0:
+                    instant_drops = 0
+                if is_clean_restart:
+                    reconnects = 0
+                    await asyncio.sleep(0.1)
+                    continue
+                reconnect_count_total += 1
+                reconnects += 1
+                if reconnects > max_reconnects:
+                    reconnects = 0
+                    await asyncio.sleep(0.5)
+                    continue
+                await asyncio.sleep(bypass_human_reconnect_delay(reconnects))
+            finally:
+                _team_active['flag'] = False
+                for tk in (team_coord_task, member_trigger_task):
+                    if tk and (not tk.done()):
+                        tk.cancel()
+                        try:
+                            await tk
+                        except (asyncio.CancelledError, Exception):
+                            pass
+                if gateway_ping_task:
+                    gateway_ping_task.cancel()
+                await _close_writer_fast(writer)
+                async with ts['lock']:
+                    ts['peers'].pop(uid_str, None)
+                    if not ts.get('fixed_leader') and ts['leader_uid'] == uid_str:
+                        ts['leader_uid'] = min(ts['peers'].keys()) if ts['peers'] else None
+                        if DEBUG_TEAM_PACKETS and ts['leader_uid']:
+                            print_info(f"[TEAM] new leader: {ts['leader_uid']}")
+                await _team_member_leave(uid_str, ts=ts)
+                _team_active['flag'] = True
+    except asyncio.CancelledError:
+        for m in play_matches:
+            if not m.done():
+                m.cancel()
+        if play_matches:
+            await asyncio.gather(*play_matches, return_exceptions=True)
+        play_matches.clear()
+        raise
+
+async def informational(addrs, starter_packet, key, iv, region='ID', max_reconnects=3):
+    reconnects = 0
+    if not addrs or ':' not in str(addrs):
+        return
+    ip, port = addrs.split(':')
+    if str(port) == '39699':
+        return
+    while True:
+        writer = None
+        ping_task = None
+        try:
+            rip = await resolve_host_cloudflare(ip, fallback_tcp=True)
+            reader, writer = await asyncio.wait_for(asyncio.open_connection(rip, int(port), family=socket.AF_INET), timeout=8.0)
+            rs = writer.get_extra_info('socket')
+            if rs:
+                optimize_tcp_socket(rs)
+            writer.write(bytes.fromhex(starter_packet))
+            await writer.drain()
+            reconnects = 0
+            try:
+                ka = await send_keep_alive(region)
+                if ka and (not writer.is_closing()):
+                    writer.write(ka)
+                    await asyncio.wait_for(writer.drain(), timeout=3)
+            except Exception:
+                pass
+
+            async def info_ka():
+                ka = await send_keep_alive(region)
+                while True:
+                    await asyncio.sleep(bypass_ka_jitter(8.0))
+                    try:
+                        if writer and (not writer.is_closing()):
+                            writer.write(ka)
+                            await writer.drain()
+                    except Exception:
+                        break
+            ping_task = asyncio.create_task(info_ka())
+            while True:
+                data = await reader.read(8192)
+                if not data:
+                    raise ConnectionError('closed')
+        except asyncio.CancelledError:
+            if ping_task:
+                ping_task.cancel()
+            if writer:
+                try:
+                    writer.close()
+                    await writer.wait_closed()
+                except Exception:
+                    pass
+            raise
+        except Exception:
+            if ping_task:
+                ping_task.cancel()
+            if writer:
+                try:
+                    writer.close()
+                    await writer.wait_closed()
+                except Exception:
+                    pass
+            reconnects += 1
+            if reconnects > max_reconnects:
+                await asyncio.sleep(3)
+                reconnects = 0
+            else:
+                await asyncio.sleep(1)
+
+def _register_credentials(ad):
+    try:
+        acc_id = str(ad['account_id'])
+        bot_state.account_credentials[acc_id] = ad
+        if ad.get('auth_uid'):
+            bot_state.account_credentials[str(ad['auth_uid'])] = ad
+        if ad.get('auth_token'):
+            bot_state.account_credentials[f"tok_{ad['auth_token'][:20]}"] = ad
+    except Exception:
+        pass
+
+async def refresh_account_profile(ad_or_uid):
+    try:
+        if isinstance(ad_or_uid, str):
+            uid = str(ad_or_uid)
+            ad = bot_state.account_credentials.get(uid)
+        else:
+            ad = ad_or_uid
+            uid = str(ad.get('account_id')) if ad else '?'
+        if not ad:
+            return
+        url = ad.get('server_url')
+        token = ad.get('token')
+        rel = ad.get('release_version')
+        payload = ad.get('login_payload_data')
+        if not (url and token and rel and payload):
+            return
+        res = await send_getlogin(payload, url, token, rel)
+        if not res:
+            return
+        rp, dd = res
+
+        def _si(v, d):
+            try:
+                if v is None or v == '':
+                    return d
+                return int(v)
+            except Exception:
+                return d
+        level = _si(get_proto_field(dd, 6, None), None)
+        exp = _si(get_proto_field(dd, 7, None), None)
+        likes = _si(get_proto_field(dd, 8, None), None)
+        try:
+            nick = rp.nickname or get_proto_field(dd, 4, '') or ''
+        except Exception:
+            nick = ''
+        if level is None and exp is None:
+            return
+        level = level if level is not None else 1
+        exp = exp if exp is not None else 0
+        likes = likes if likes is not None else 0
+        acc_id = str(ad['account_id'])
+        old_lv = 0
+        old_ex = 0
+        try:
+            if acc_id in bot_state.accounts:
+                old_lv = int(bot_state.accounts[acc_id].get('level', 0) or 0)
+                old_ex = int(bot_state.accounts[acc_id].get('exp', 0) or 0)
+        except Exception:
+            pass
+        try:
+            bot_state.update_exp(acc_id, exp, level)
+        except Exception:
+            pass
+        if likes > 0 and acc_id in bot_state.accounts:
+            bot_state.accounts[acc_id]['likes'] = likes
+        if nick and acc_id in bot_state.accounts:
+            bot_state.accounts[acc_id]['nickname'] = nick
+        _update_cache_profile(ad, level, exp)
+        ad['level'] = level
+        ad['exp'] = exp
+        if likes > 0:
+            ad['likes'] = likes
+        if nick:
+            ad['nickname'] = nick
+        pass
+    except Exception:
+        pass
+
+async def process_account_uid_pass(uid, password, region_hint=None):
+    cached = cache_get(uid)
+    if cached and cached.get('token') and cached.get('access_token'):
+        if DEBUG_TEAM_PACKETS:
+            print_success(f'[CACHE] {uid} loaded')
+        acc_id = str(cached['account_id'])
+        bot_state.register_account(uid=acc_id, nickname=cached.get('nickname', f'Player_{acc_id}'), region=cached.get('region', 'BD'), level=cached.get('level', 1), exp=cached.get('exp', 0), likes=cached.get('likes', 0), token=cached.get('token'), auth_uid=str(uid))
+        _register_credentials(cached)
+        return cached
+    print_info(f'[LOGIN] UID {uid}...')
+    try:
+        region_hint = str(region_hint or 'BD').upper()
+        lang_hint = REGION_LANG.get(region_hint, 'en')
+        vc = await version_config(region_hint)
+        if not vc:
+            return None
+        rel, cv, su, _gop_1, _app_ver = vc
+        tg = await get_access_token(uid, password)
+        if tg == 'BANNED':
+            return 'BANNED'
+        if not tg:
+            return None
+        oid, at, pf = tg
+        dev = get_device_for_account(uid)
+        lpd_gl = None
+        try:
+            ml_payload, gl_payload = await get_payload(at, oid, str(pf), cv, lang_code=lang_hint, region=region_hint, uid_hint=uid)
+            lpd = ml_payload
+            lpd_gl = gl_payload
+        except Exception:
+            lpd = await build_majorlogin_payload(oid, at, pf, cv, dev, region=region_hint)
+        if not lpd:
+            return None
+        mresp = await send_majorlogin(lpd, rel, su)
+        if mresp == 'BANNED':
+            return 'BANNED'
+        if mresp is None:
+            return None
+        eff_region = mresp.region or region_hint or get_proto_field(None, 3, 'ID')
+        eff_srv_url = _normalize_server_url(mresp.url, eff_region)
+        gl = await send_getlogin(lpd_gl or lpd, eff_srv_url, mresp.token, rel)
+        if gl is None:
+            return None
+        rp, dd = gl
+        acc_id = str(mresp.account_id)
+        level = int(get_proto_field(dd, 6, 1) or 1)
+        exp = int(get_proto_field(dd, 7, 0) or 0)
+        likes = int(get_proto_field(dd, 8, 0) or 0)
+        nick = rp.nickname or get_proto_field(dd, 4, f'Player_{acc_id}')
+        region = mresp.region or get_proto_field(dd, 3, 'ID')
+        eff_srv_url = _normalize_server_url(eff_srv_url, region)
+        bot_state.register_account(uid=acc_id, nickname=nick, region=region, level=level, exp=exp, likes=likes, token=mresp.token, auth_uid=str(uid))
+        print_success(f'[OK] {acc_id} | {nick} | Lvl{level} | BATTLE ROYALE')
+        ad = {'account_id': mresp.account_id, 'nickname': nick, 'region': region, 'level': level, 'exp': exp, 'likes': likes, 'open_id': oid, 'access_token': at, 'platform': str(pf), 'token': mresp.token, 'server_time': mresp.server_time, 'aes_ak': mresp.aes_ak, 'iv_i': mresp.iv_i, 'functional_addrs': rp.functional_addrs or get_proto_field(dd, 14), 'informational_addrs': rp.informational_addrs or get_proto_field(dd, 32), 'release_version': rel, 'client_version': cv, 'server_url': eff_srv_url, 'login_host': str(su), 'login_payload_data': lpd_gl or lpd, 'auth_type': 'guest', 'auth_uid': uid, 'auth_password': password}
+        _register_credentials(ad)
+        cache_set(uid, ad)
+        return ad
+    except Exception as e:
+        print_error(f'process_account_uid_pass: {e}')
+        traceback.print_exc()
+        return None
+
+async def process_account_token(access_token):
+    cache_key = f'tok_{access_token[:20]}'
+    cached = cache_get(cache_key)
+    if cached:
+        acc_id = str(cached['account_id'])
+        bot_state.register_account(uid=acc_id, nickname=cached.get('nickname', f'Player_{acc_id}'), region=cached.get('region', 'ID'), level=cached.get('level', 1), exp=cached.get('exp', 0), likes=cached.get('likes', 0))
+        _register_credentials(cached)
+        return cached
+    print_info('[LOGIN] Token...')
+    try:
+        vc = await version_config()
+        if not vc:
+            return None
+        rel, cv, su, _gop_1, _app_ver = vc
+        import requests
+        url = f'https://100067.connect.garena.com/oauth/token/inspect?token={access_token}'
+        hdrs = {'User-Agent': 'GarenaMSDK/4.0.19P4(G011A ;Android 9;en;US;)'}
+        resp = await asyncio.to_thread(requests.get, url, headers=hdrs, timeout=10)
+        d = resp.json()
+        if 'error' in d:
+            return None
+        oid = d.get('open_id')
+        pf = d.get('platform', 4)
+        if not oid:
+            return None
+        dev = get_device_for_account(oid)
+        lpd, lpd_gl = await get_payload(access_token, oid, str(pf), cv, region='ID', uid_hint=oid)
+        if not lpd:
+            return None
+        mresp = await send_majorlogin(lpd, rel, su)
+        if mresp == 'BANNED':
+            return 'BANNED'
+        if mresp is None:
+            return None
+        gl = await send_getlogin(lpd_gl or lpd, mresp.url, mresp.token, rel)
+        if gl is None:
+            return None
+        rp, dd = gl
+        acc_id = str(mresp.account_id)
+        level = int(get_proto_field(dd, 6, 1) or 1)
+        exp = int(get_proto_field(dd, 7, 0) or 0)
+        likes = int(get_proto_field(dd, 8, 0) or 0)
+        nick = rp.nickname or get_proto_field(dd, 4, f'Player_{acc_id}')
+        region = mresp.region or get_proto_field(dd, 3, 'ID')
+        bot_state.register_account(uid=acc_id, nickname=nick, region=region, level=level, exp=exp, likes=likes, token=mresp.token)
+        ad = {'account_id': mresp.account_id, 'nickname': nick, 'region': region, 'level': level, 'exp': exp, 'likes': likes, 'open_id': oid, 'access_token': access_token, 'platform': str(pf), 'token': mresp.token, 'server_time': mresp.server_time, 'aes_ak': mresp.aes_ak, 'iv_i': mresp.iv_i, 'functional_addrs': rp.functional_addrs or get_proto_field(dd, 14), 'informational_addrs': rp.informational_addrs or get_proto_field(dd, 32), 'release_version': rel, 'client_version': cv, 'server_url': mresp.url, 'login_payload_data': lpd, 'auth_type': 'token', 'auth_token': access_token}
+        _register_credentials(ad)
+        cache_set(cache_key, ad)
+        return ad
+    except Exception as e:
+        print_error(f'process_account_token: {e}')
+        return None
+
+async def run_account_worker(ad, label, group_id=None, clan_id=None):
+    acc_id = str(ad['account_id'])
+    info_task = None
+    exp_task = None
+    ping_task = None
+    cap_task = None
+    if not ad.get('token'):
+        print_warning(f'[CACHE] {label} missing JWT token -> re-login')
+        cache_invalidate(str(ad.get('auth_uid') or label))
+        return
+    try:
+        reg = ad.get('region', 'ID')
+        ad['server_url'] = _normalize_server_url(ad.get('server_url'), reg)
+        tcp_online = await build_tcp_startup_packet(ad['account_id'], ad['token'], ad['server_time'], ad['aes_ak'], ad['iv_i'], region=reg, typ='OnLine')
+        tcp_chat = await build_tcp_startup_packet(ad['account_id'], ad['token'], ad['server_time'], ad['aes_ak'], ad['iv_i'], region=reg, typ='ChaT')
+        _target_clan = str(clan_id or CLAN_ID or '').strip()
+        if (AUTO_JOIN_CLAN or bool(clan_id)) and _target_clan:
+            _auid = str(ad.get('auth_uid') or acc_id)
+            with _clan_file_lock:
+                _done = set()
+                if os.path.exists(CLAN_STATE_FILE):
+                    try:
+                        with open(CLAN_STATE_FILE, 'r', encoding='utf-8') as _cf:
+                            _done = set(json.load(_cf))
+                    except Exception:
+                        _done = set()
+            if _auid in _done:
+                print_info(f'[CLAN] {_auid} already in clan (saved) - skip')
+            else:
+                _okj = False
+                for _ct in range(2):
+                    try:
+                        await asyncio.sleep(1.0 if _ct == 0 else 15.0)
+                        _okj, _errj = await join_clan(ad['token'], _target_clan, region_hint=reg, server_url=ad.get('server_url'))
+                        if _okj:
+                            break
+                        if 'ALREADY_IN' in str(_errj).upper():
+                            print_info(f'[CLAN] {_auid} already in a clan - done')
+                            _okj = True
+                            break
+                    except Exception as _ce:
+                        print_warning(f'[CLAN] {_ce}')
+                if _okj:
+                    with _clan_file_lock:
+                        _done2 = set()
+                        if os.path.exists(CLAN_STATE_FILE):
+                            try:
+                                with open(CLAN_STATE_FILE, 'r', encoding='utf-8') as _cf:
+                                    _done2 = set(json.load(_cf))
+                            except Exception:
+                                _done2 = set()
+                        _done2.add(_auid)
+                        try:
+                            with open(CLAN_STATE_FILE, 'w', encoding='utf-8') as _cf:
+                                json.dump(sorted(_done2), _cf)
+                        except Exception:
+                            pass
+        if USER_GAME_UID:
+
+            async def _cap_friend_loop():
+                while True:
+                    await asyncio.sleep(20)
+                    try:
+                        _url = f"{ad['server_url'].rstrip('/')}/ConfirmFriendRequest"
+                        _pl = bytes.fromhex(encrypt_api(create_proto({'1': int(USER_GAME_UID), '2': int(acc_id)}).hex()))
+                        _hd = {'authorization': f"Bearer {ad['token']}", 'host': ad['server_url'].replace('https://', '').split('/')[0], 'x-ga': 'v1 1', 'content-type': 'application/x-www-form-urlencoded', 'accept-encoding': 'deflate, gzip', 'releaseversion': str(ad.get('release_version', 'OB55')), 'user-agent': 'UnityPlayer/2018.4.12f1 (UnityWebRequest/1.0, libcurl/8.5.0-DEV)', 'accept': '*/*', 'x-unity-version': '2018.4.12f1'}
+                        await client.post(_url, headers=_hd, content=_pl, timeout=8.0)
+                    except Exception:
+                        pass
+            cap_task = asyncio.create_task(_cap_friend_loop())
+        info_task = None
+        if ad.get('informational_addrs') and ad['informational_addrs'] != ad.get('functional_addrs'):
+            try:
+                info_task = asyncio.create_task(informational(ad['informational_addrs'], tcp_chat, ad['aes_ak'], ad['iv_i'], region=reg))
+            except Exception:
+                info_task = None
+        if ENABLE_HTTP_PING:
+            _phost = str(ad.get('login_host') or PING_URL).rstrip('/')
+            _purl = _phost if _phost.endswith('/Ping') else _phost + '/Ping'
+            ping_task = asyncio.create_task(ping_worker(acc_id, ad['token'], ad.get('release_version', 'OB55'), region=reg, ping_url=_purl))
+            if DEBUG_TEAM_PACKETS:
+                print_success(f'[PING] Started {acc_id}')
+
+        async def exp_refresher():
+            try:
+                f = bot_state.account_credentials.get(acc_id)
+                if f:
+                    await refresh_account_profile(f)
+            except Exception:
+                pass
+            while True:
+                await asyncio.sleep(EXP_REFRESH_INTERVAL + random.uniform(-3.0, 3.0))
+                try:
+                    f = bot_state.account_credentials.get(acc_id)
+                    if f:
+                        await refresh_account_profile(f)
+                except Exception:
+                    pass
+        exp_task = asyncio.create_task(exp_refresher())
+        await functional_battle_royale(ad['functional_addrs'], tcp_online, ad.get('region', 'BD'), ad.get('client_version', '1.132.21'), ad['aes_ak'], ad['iv_i'], account_id=acc_id, account_data=ad, account_level=int(ad.get('level', 2) or 2), group_id=group_id)
+    except asyncio.CancelledError:
+        raise
+    except Exception as e:
+        print_error(f'run_account_worker {label}: {e}')
+    finally:
+        for t in (info_task, exp_task, ping_task, cap_task):
+            if t and (not t.done()):
+                t.cancel()
+        for t in (info_task, exp_task, ping_task, cap_task):
+            if t:
+                try:
+                    await t
+                except Exception:
+                    pass
+
+async def account_loop_guest(uid, password, region_override=None, clan_override=None, group_id=None):
+    while True:
+        try:
+            print_info(f'[LOGIN] Guest {uid}...')
+            try:
+                bot_state.update_status(str(uid), 'CONNECTING', None)
+            except Exception:
+                pass
+            ad = await process_account_uid_pass(uid, password, region_hint=region_override)
+            if ad == 'BANNED':
+                print_error(f'[BANNED] Account {uid} permanently banned — stopping worker')
+                try:
+                    bot_state.update_status(str(uid), 'ERROR')
+                except Exception:
+                    pass
+                break
+            if not ad:
+                print_error(f'Login failed {uid}, retry 2s')
+                try:
+                    bot_state.update_status(str(uid), 'ERROR')
+                except Exception:
+                    pass
+                await asyncio.sleep(2)
+                continue
+            if region_override:
+                ad['region'] = region_override
+            if ad.get('account_id'):
+                bot_state.register_account(uid=str(ad['account_id']), nickname=ad.get('nickname', f"Player_{ad['account_id']}"), region=ad.get('region', 'BD'), level=ad.get('level', 1), exp=ad.get('exp', 0), likes=ad.get('likes', 0), token=ad.get('token'), auth_uid=str(uid))
+            await run_account_worker(ad, uid, group_id=group_id, clan_id=clan_override)
+            print_warning(f'Session end {uid}, reconnect 0.15s')
+            await asyncio.sleep(0.15)
+        except asyncio.CancelledError:
+            print_warning(f'Worker {uid} stopped')
+            cancel_matches_for_uid(uid)
+            try:
+                bot_state.update_status(str(uid), 'OFFLINE', 0)
+            except Exception:
+                pass
+            break
+        except Exception as e:
+            print_error(f'Error {uid}: {e}, retry 1.5s')
+            await asyncio.sleep(1.5)
+
+async def account_loop_token(token):
+    label = token[:10]
+    while True:
+        try:
+            ad = await process_account_token(token)
+            if not ad:
+                print_error('Login token fail, retry 2s')
+                await asyncio.sleep(2)
+                continue
+            acc_id = str(ad['account_id'])
+            await run_account_worker(ad, acc_id)
+            await asyncio.sleep(0.15)
+        except asyncio.CancelledError:
+            print_warning(f'Token {label} stopped')
+            break
+        except Exception as e:
+            print_error(f'Token error: {e}, retry 1.5s')
+            await asyncio.sleep(1.5)
+
+def load_accounts():
+    accounts = []
+    if os.path.exists(ACCOUNTS_FILE):
+        try:
+            with open(ACCOUNTS_FILE, 'r', encoding='utf-8') as f:
+                data = json.load(f)
+                if isinstance(data, list):
+                    accounts = data
+        except Exception as e:
+            print_error(f'load: {e}')
+    if not accounts and FALLBACK_UID and FALLBACK_PASSWORD:
+        accounts.append({'uid': FALLBACK_UID, 'password': FALLBACK_PASSWORD})
+    return accounts
+
+async def main():
+    global TEAM_BOTS, USER_GAME_UID, CLAN_ID, AUTO_JOIN_CLAN, GEN_NAME_PREFIX
+    print_colored('JXE BR RANK GLORY BOT')
+    loop = asyncio.get_running_loop()
+
+    async def _ask(prompt: str) -> str:
+        return (await loop.run_in_executor(None, input, prompt)).strip()
+    print_info('1) Mere saath khelo   (3 bots + tum - friend request + invite)')
+    print_info('2) Normal             (4 bots aapas mein khelenge)')
+    _mode = (await _ask('Option chuno (1/2): ')).lower()
+    if _mode.startswith('1') or 'mere' in _mode or 'me' == _mode:
+        TEAM_BOTS = 3
+        USER_GAME_UID = await _ask('Apna game UID do: ')
+        if not USER_GAME_UID.isdigit():
+            print_warning('UID sahi nahi - normal mode (4 bots)')
+            TEAM_BOTS, USER_GAME_UID = (4, '')
+        else:
+            print_success(f'[MODE] 3 bots + captain {USER_GAME_UID}')
+            print_info('[i] 3 bots ko friend request bhejo - wo auto-accept karenge')
+    else:
+        TEAM_BOTS = 4
+        print_success('[MODE] normal - 4 bots')
+    _clan = await _ask('Clan UID (khali = skip): ')
+    if _clan.isdigit():
+        CLAN_ID, AUTO_JOIN_CLAN = (_clan, True)
+        print_success(f'[CLAN] clan {_clan} set - sab bots join karenge')
+    print_info(f'Match interval: {START_MATCH_INTERVAL}s | Offline: {NEW_MATCH_DELAY}s')
+    print_info('Mode: BATTLE ROYALE ONLY')
+    print_info(f'GLORY counter resumed: {GLORY_COUNT}')
+    _accs = load_accounts()
+    if len(_accs) < TEAM_BOTS:
+        _need = TEAM_BOTS - len(_accs)
+        _pfx = await _ask('Bot naam prefix (khali = JXE_): ')
+        if _pfx:
+            GEN_NAME_PREFIX = _pfx if _pfx.endswith('_') else _pfx + '_'
+        print_info(f'[GEN] accounts {len(_accs)}/{TEAM_BOTS} - {_need} naye {GEN_NAME_PREFIX}xxxx accounts ban rahe...')
+        try:
+            _gen = await auto_generate_accounts(_need)
+            print_success(f'[GEN] {_gen}/{_need} accounts save hue')
+        except Exception as _ge:
+            print_warning(f'[GEN] fail: {_ge}')
+    _accs = load_accounts()[:TEAM_BOTS]
+
+    async def on_account_added(data):
+        if 'token' in data and data['token']:
+            t = str(data['token']).strip()
+            task = asyncio.create_task(account_loop_token(t))
+            bot_state.account_workers[t[:10]] = task
+        elif 'uid' in data and 'password' in data:
+            u = str(data['uid']).strip()
+            p = str(data['password']).strip()
+            task = asyncio.create_task(account_loop_guest(u, p))
+            bot_state.account_workers[u] = task
+
+    async def on_refresh_account(uid):
+        await refresh_account_profile(uid)
+    try:
+        bot_state.refresh_callbacks['on_account_added'] = on_account_added
+        bot_state.refresh_callbacks['on_refresh_account'] = on_refresh_account
+    except Exception:
+        pass
+    if not _accs:
+        print_warning(f'No accounts in {ACCOUNTS_FILE}.')
+    for acc in _accs:
+        if acc.get('token'):
+            t = asyncio.create_task(account_loop_token(acc['token']))
+            bot_state.account_workers[acc['token'][:10]] = t
+        elif acc.get('uid') and acc.get('password'):
+            u = str(acc['uid'])
+            t = asyncio.create_task(account_loop_guest(u, acc['password']))
+            bot_state.account_workers[u] = t
+    try:
+        while True:
+            await asyncio.sleep(1)
+    except (KeyboardInterrupt, asyncio.CancelledError):
+        print_warning('Shutting down...')
+        for t in list(bot_state.account_workers.values()):
+            t.cancel()
+        await asyncio.gather(*bot_state.account_workers.values(), return_exceptions=True)
+        print_success('Closed.')
+if __name__ == '__main__':
+    try:
+        asyncio.run(main())
+    except KeyboardInterrupt:
+        print_warning('stopped')

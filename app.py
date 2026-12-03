@@ -33,6 +33,20 @@ if sys.platform == "win32":
             sys.stderr.reconfigure(encoding="utf-8", errors="replace")
     except Exception:
         pass
+else:
+    try:
+        import resource
+        _soft_fd, _hard_fd = resource.getrlimit(resource.RLIMIT_NOFILE)
+        _target_fd = min(65535, _hard_fd) if _hard_fd and _hard_fd > 0 else 65535
+        if _soft_fd < _target_fd:
+            resource.setrlimit(resource.RLIMIT_NOFILE, (_target_fd, _hard_fd))
+    except Exception:
+        pass
+    try:
+        import uvloop
+        uvloop.install()
+    except Exception:
+        pass
 
 warnings.filterwarnings("ignore")
 try:
@@ -60,7 +74,7 @@ from guest_generator import AccountGenerator, build_login_and_data_payloads
 # ==================== CONFIGURATION ====================
 CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
 WEB_HOST = "0.0.0.0"
-WEB_PORT = 20000
+WEB_PORT = int(os.environ.get("PORT", 20000))
 
 ACCOUNTS_FILE = os.path.join(CURRENT_DIR, "accounts.json")
 TOKEN_CACHE_FILE = os.path.join(CURRENT_DIR, "token_cache.json")
@@ -361,21 +375,30 @@ br_engine.set_bot_state(bot_state)
 
 
 # ==================== GLORY PERSISTENCE ====================
+_glory_memo: Optional[int] = None
+
+
 def _load_glory() -> int:
+    global _glory_memo
+    if _glory_memo is not None:
+        return _glory_memo
     if os.path.exists(GLORY_FILE):
         try:
             with open(GLORY_FILE, "r", encoding="utf-8") as f:
                 data = json.load(f)
-                return int(data.get("glory", 0))
+                _glory_memo = int(data.get("glory", 0))
+                return _glory_memo
         except Exception:
             pass
     return 0
 
 
 def _save_glory(n: int) -> None:
+    global _glory_memo
+    _glory_memo = int(n)
     try:
         with open(GLORY_FILE, "w", encoding="utf-8") as f:
-            json.dump({"glory": n, "updated_at": datetime.now().isoformat()}, f, indent=2)
+            json.dump({"glory": n, "updated_at": datetime.now().isoformat()}, f, separators=(",", ":"))
     except Exception:
         pass
 
@@ -514,6 +537,17 @@ def _next_unique_group_id(clan_id: str) -> str:
     return f"{base}_{idx}"
 
 
+_teams_memo: Optional[list] = None
+_teams_memo_time: float = 0.0
+_TEAMS_MEMO_TTL = 2.5
+
+
+def _invalidate_teams_memo():
+    global _teams_memo, _teams_memo_time
+    _teams_memo = None
+    _teams_memo_time = 0.0
+
+
 def save_team_file(clan_id: str, region: str, accounts: list, group_id: Optional[str] = None) -> str:
     gid = str(group_id).strip() if group_id else _next_unique_group_id(str(clan_id))
     path = os.path.join(TEAMS_DIR, f"group_{gid}.json")
@@ -526,10 +560,15 @@ def save_team_file(clan_id: str, region: str, accounts: list, group_id: Optional
     }
     with open(path, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2)
+    _invalidate_teams_memo()
     return gid
 
 
 def load_all_team_files() -> list:
+    global _teams_memo, _teams_memo_time
+    now = time.time()
+    if _teams_memo is not None and (now - _teams_memo_time) < _TEAMS_MEMO_TTL:
+        return [dict(t) for t in _teams_memo]
     teams = []
     if not os.path.exists(TEAMS_DIR):
         return teams
@@ -546,13 +585,15 @@ def load_all_team_files() -> list:
                         teams.append(d)
             except Exception:
                 pass
-    return teams
+    _teams_memo = teams
+    _teams_memo_time = now
+    return [dict(t) for t in teams]
 
 
 # ==================== TOKEN CACHE & DEVICES (LEVEL-UP-OUT) ====================
 _token_cache_memo: Dict[str, Any] = {}
 _token_cache_memo_time: float = 0.0
-_TOKEN_CACHE_MEMO_TTL = 30.0
+_TOKEN_CACHE_MEMO_TTL = 60.0
 
 def _json_serializer(obj):
     if isinstance(obj, (bytes, bytearray)):
@@ -596,7 +637,7 @@ def _save_token_cache(cache: dict) -> None:
     try:
         tmp = TOKEN_CACHE_FILE + ".tmp"
         with open(tmp, "w", encoding="utf-8") as f:
-            json.dump(cache, f, indent=2, default=_json_serializer)
+            json.dump(cache, f, separators=(",", ":"), default=_json_serializer)
         os.replace(tmp, TOKEN_CACHE_FILE)
         _token_cache_memo = cache
         _token_cache_memo_time = time.time()
@@ -685,24 +726,58 @@ def _get_device_for_uid(uid: str) -> dict:
 
 
 # ==================== NETWORK & DNS HELPERS ====================
+_APP_DNS_CACHE: Dict[str, Tuple[str, float]] = {}
+_APP_DNS_CACHE_TTL = 300.0
+_APP_HTTP_CLIENT: Optional[httpx.AsyncClient] = None
+
+
+def _get_app_http_client() -> httpx.AsyncClient:
+    global _APP_HTTP_CLIENT
+    if _APP_HTTP_CLIENT is None:
+        lim = httpx.Limits(max_connections=60, max_keepalive_connections=20)
+        try:
+            tr = httpx.AsyncHTTPTransport(verify=False, local_address="0.0.0.0", retries=1)
+            _APP_HTTP_CLIENT = httpx.AsyncClient(timeout=8.0, verify=False, limits=lim, transport=tr)
+        except Exception:
+            _APP_HTTP_CLIENT = httpx.AsyncClient(timeout=8.0, verify=False, limits=lim)
+    return _APP_HTTP_CLIENT
+
+
 async def resolve_host_cloudflare(hostname: str) -> str:
     try:
         socket.inet_aton(hostname)
         return hostname
     except Exception:
         pass
-    url = f"https://cloudflare-dns.com/dns-query?name={hostname}&type=A"
-    headers = {"accept": "application/dns-json"}
+    now = time.time()
+    cached = _APP_DNS_CACHE.get(hostname)
+    if cached and now < cached[1]:
+        return cached[0]
     try:
-        async with httpx.AsyncClient(timeout=4.0) as client:
-            resp = await client.get(url, headers=headers)
+        loop = asyncio.get_running_loop()
+        info = await asyncio.wait_for(loop.getaddrinfo(hostname, None, family=socket.AF_INET), timeout=2.0)
+        if info:
+            ip = info[0][4][0]
+            _APP_DNS_CACHE[hostname] = (ip, now + _APP_DNS_CACHE_TTL)
+            return ip
+    except Exception:
+        pass
+    for url, hdrs in (
+        (f"https://1.1.1.1/dns-query?name={hostname}&type=A", {"accept": "application/dns-json", "Host": "cloudflare-dns.com"}),
+        (f"https://8.8.8.8/resolve?name={hostname}&type=A", {"accept": "application/json"}),
+    ):
+        try:
+            cli = _get_app_http_client()
+            resp = await cli.get(url, headers=hdrs, timeout=2.5)
             if resp.status_code == 200:
                 answers = resp.json().get("Answer", [])
                 ips = [a["data"] for a in answers if a.get("type") == 1]
                 if ips:
-                    return random.choice(ips)
-    except Exception:
-        pass
+                    ip = ips[0]
+                    _APP_DNS_CACHE[hostname] = (ip, now + _APP_DNS_CACHE_TTL)
+                    return ip
+        except Exception:
+            pass
     return hostname
 
 
@@ -1168,7 +1243,8 @@ async def join_clan(jwt_token: str, clan_id: str, region: str = "BD", server_url
             "Host": base_url.replace("https://", "").replace("http://", "").split("/")[0],
             "Connection": "Keep-Alive",
         }
-        async with aiohttp.ClientSession(timeout=aiohttp.ClientTimeout(total=12)) as session:
+        conn = aiohttp.TCPConnector(family=socket.AF_INET)
+        async with aiohttp.ClientSession(connector=conn, timeout=aiohttp.ClientTimeout(total=12)) as session:
             async with session.post(url, headers=hdrs, data=payload) as resp:
                 if resp.status == 200:
                     bot_state.log(f"[CLAN] Join Request Sent for Guild {clan_id} ({region})", "success")
@@ -1431,13 +1507,13 @@ async def _get_version_config_cached() -> Tuple[str, str, str]:
     if _VER_CACHE and (time.time() - _VER_CACHE_TIME) < 7200.0:
         return _VER_CACHE
     try:
-        async with httpx.AsyncClient(timeout=8.0, verify=False) as cli:
-            r = await cli.get(
-                "https://version.ggwhitehawk.com/live/ver.php"
-                "?version=1.132.21&lang=hi&device=android&channel=android"
-                "&appstore=googleplay&region=BD&whitelist_version=1.3.0&whitelist_sp_version=1.0.0"
-            )
-            if r.status_code == 200:
+        cli = _get_app_http_client()
+        r = await cli.get(
+            "https://version.ggwhitehawk.com/live/ver.php"
+            "?version=1.132.21&lang=hi&device=android&channel=android"
+            "&appstore=googleplay&region=BD&whitelist_version=1.3.0&whitelist_sp_version=1.0.0"
+        )
+        if r.status_code == 200:
                 d = r.json()
                 rel = d.get("latest_release_version") or "OB55"
                 cv = d.get("remote_version") or "1.132.21"
@@ -1513,8 +1589,9 @@ async def gl_major_login(payload: bytes, login_url: str, release_version: str) -
         ssl_ctx = ssl.create_default_context()
         ssl_ctx.check_hostname = False
         ssl_ctx.verify_mode = ssl.CERT_NONE
-        async with aiohttp.ClientSession(timeout=aiohttp.ClientTimeout(total=12)) as s:
-            async with s.post(url, headers=hdrs, data=payload, ssl=ssl_ctx) as r:
+        conn = aiohttp.TCPConnector(family=socket.AF_INET, ssl=ssl_ctx)
+        async with aiohttp.ClientSession(connector=conn, timeout=aiohttp.ClientTimeout(total=12)) as s:
+            async with s.post(url, headers=hdrs, data=payload) as r:
                 if r.status != 200:
                     return None
                 resp_bytes = await r.read()
@@ -1575,8 +1652,9 @@ async def gl_get_login_data(payload: bytes, jwt_token: str, server_url: str, rel
         ssl_ctx = ssl.create_default_context()
         ssl_ctx.check_hostname = False
         ssl_ctx.verify_mode = ssl.CERT_NONE
-        async with aiohttp.ClientSession(timeout=aiohttp.ClientTimeout(total=10)) as s:
-            async with s.post(url, headers=hdrs, data=payload, ssl=ssl_ctx) as r:
+        conn = aiohttp.TCPConnector(family=socket.AF_INET, ssl=ssl_ctx)
+        async with aiohttp.ClientSession(connector=conn, timeout=aiohttp.ClientTimeout(total=10)) as s:
+            async with s.post(url, headers=hdrs, data=payload) as r:
                 if r.status != 200:
                     return None
                 content = await r.read()
@@ -1649,7 +1727,8 @@ async def process_account_uid_pass(uid: str, password: str, region_override: Opt
         # 1. Grant Token (LEVEL-UP-OUT path with ban check)
         access_token = open_id = None
         platform = 4
-        async with httpx.AsyncClient(timeout=10.0, verify=False) as cli:
+        cli = _get_app_http_client()
+        if True:
             hdrs_grant = {
                 "Host": "100067.connect.garena.com",
                 "User-Agent": "Dalvik/2.1.0 (Linux; U; Android 12; SM-G998B Build/SP1A.210812.016)",
@@ -1895,7 +1974,7 @@ async def run_account_worker(account_data: dict, auth_uid: str, region_override:
             server_port = 39699
 
         rip = await resolve_host_cloudflare(server_host)
-        reader, writer = await asyncio.open_connection(rip, server_port)
+        reader, writer = await asyncio.wait_for(asyncio.open_connection(rip, server_port, family=socket.AF_INET), timeout=8.0)
         bot_state.register_writer(uid_str, writer)
         optimize_tcp_socket(writer.get_extra_info("socket"))
 
@@ -1951,7 +2030,7 @@ async def run_account_worker(account_data: dict, auth_uid: str, region_override:
                     if recv_buf[1] == 0:
                         flen = int.from_bytes(recv_buf[2:5], "big")
                         total_len = 5 + flen
-                        if flen <= 262144:
+                        if 0 < flen <= 65536:
                             while len(recv_buf) < total_len:
                                 more = await asyncio.wait_for(reader.read(8192), timeout=2.0)
                                 if not more:
@@ -1963,6 +2042,17 @@ async def run_account_worker(account_data: dict, auth_uid: str, region_override:
                     frame = bytes(recv_buf)
                     recv_buf.clear()
                     return frame
+                if recv_buf:
+                    try:
+                        more = await asyncio.wait_for(reader.read(8192), timeout=0.15)
+                        if not more:
+                            return b""
+                        recv_buf.extend(more)
+                        continue
+                    except asyncio.TimeoutError:
+                        frame = bytes(recv_buf)
+                        recv_buf.clear()
+                        return frame
                 chunk = await asyncio.wait_for(reader.read(8192), timeout=1.0)
                 if not chunk:
                     return b""
@@ -2890,6 +2980,7 @@ async def api_team_delete(request):
                             bot_state.account_workers.pop(k, None)
                         bot_state.accounts.pop(k, None)
                 os.remove(path)
+                _invalidate_teams_memo()
             except Exception:
                 pass
     return aiohttp.web.json_response({"ok": True, "deleted": len(paths)})
@@ -3055,6 +3146,11 @@ async def api_notices(request):
 
 _clan_info_cache: Dict[str, dict] = {}
 _CLAN_CACHE_TTL = 8.0
+_clan_match_refresh_ts: Dict[str, float] = {}
+_CLAN_MATCH_REFRESH_COOLDOWN = 12.0
+_clan_history_memo: Optional[dict] = None
+_clan_history_memo_time: float = 0.0
+_CLAN_HISTORY_MEMO_TTL = 5.0
 
 
 async def _fast_refresh_clan_for_uid(uid: str):
@@ -3063,6 +3159,10 @@ async def _fast_refresh_clan_for_uid(uid: str):
         cid = str(acc.get("clan_id") or "")
         reg = str(acc.get("region") or "BD").upper()
         if cid and cid.isdigit():
+            now = time.time()
+            if now - _clan_match_refresh_ts.get(cid, 0.0) < _CLAN_MATCH_REFRESH_COOLDOWN:
+                return
+            _clan_match_refresh_ts[cid] = now
             await fetch_clan_info_live(cid, region=reg, force=True)
     except Exception:
         pass
@@ -3072,21 +3172,31 @@ bot_state.on_match_complete_cb = _fast_refresh_clan_for_uid
 
 
 def _load_clan_history() -> dict:
+    global _clan_history_memo, _clan_history_memo_time
+    now = time.time()
+    if _clan_history_memo is not None and (now - _clan_history_memo_time) < _CLAN_HISTORY_MEMO_TTL:
+        return _clan_history_memo
     if os.path.exists(CLAN_HISTORY_FILE):
         try:
             with open(CLAN_HISTORY_FILE, "r", encoding="utf-8") as f:
                 d = json.load(f)
-                return d if isinstance(d, dict) else {}
+                if isinstance(d, dict):
+                    _clan_history_memo = d
+                    _clan_history_memo_time = now
+                    return d
         except Exception:
             pass
     return {}
 
 
 def _save_clan_history(data: dict) -> None:
+    global _clan_history_memo, _clan_history_memo_time
+    _clan_history_memo = data
+    _clan_history_memo_time = time.time()
     try:
         tmp = CLAN_HISTORY_FILE + ".tmp"
         with open(tmp, "w", encoding="utf-8") as f:
-            json.dump(data, f, indent=2)
+            json.dump(data, f, separators=(",", ":"))
         os.replace(tmp, CLAN_HISTORY_FILE)
     except Exception:
         pass
@@ -3249,7 +3359,8 @@ async def fetch_clan_info_live(clan_id: str, region: str = "BD", force: bool = F
             req_msg.guildId = int(cid)
             req_msg.garena = 1
             payload = AES.new(AES_KEY, AES.MODE_CBC, AES_IV).encrypt(pad(req_msg.SerializeToString(), AES.block_size))
-            async with httpx.AsyncClient(timeout=8.0, verify=False) as hc:
+            hc = _get_app_http_client()
+            if True:
                 for tok, base_url, srv_t in cands[:4]:
                     hdrs = {
                         "User-Agent": "UnityPlayer/2018.4.12f1 (UnityWebRequest/1.0, libcurl/8.5.0-DEV)",
